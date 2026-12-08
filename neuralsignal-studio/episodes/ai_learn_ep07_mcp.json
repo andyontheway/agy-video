@@ -1,0 +1,207 @@
+{
+  "id": "ai_learn_ep07_mcp",
+  "title": "Học AI Tập 7: MCP là gì? Chuẩn kết nối USB-C cho AI Agent",
+  "subtitle": "Series Học Tập AI • Tập 07",
+  "channel": "Neural Signal",
+  "episode_number": 7,
+  "topic": "AI Fundamentals • MCP",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 36.071
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glass"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#FFB7C5",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#FFB7C5"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 07",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 209,
+      "on_screen_text": "CỔNG USB-C CỦA THẾ GIỚI AI AGENT",
+      "voiceover": "Trước đây, muốn nối ây-ai với gu-gồ đờ-rai, xờ-lắc hay gít-hắp, bạn phải viết cốt kết nối riêng cho từng nơi. Giờ tất cả đã có chung một chuẩn mang tên em-xi-pi.",
+      "visual_data": {
+        "title": "MCP LÀ GÌ?\nCỔNG USB-C CHO AI",
+        "highlight_words": [
+          "MCP",
+          "USB-C"
+        ]
+      },
+      "media_src": "images/icon_cloud.svg",
+      "duration_sec": 6.766
+    },
+    {
+      "order": 2,
+      "scene_id": "before_after_mcp",
+      "section_label": "So sánh",
+      "kicker": "01 / BÀI TOÁN KẾT NỐI",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 253,
+      "on_screen_text": "Kết nối rời rạc vs Chuẩn MCP",
+      "voiceover": "Không có em-xi-pi, mỗi ứng dụng ây-ai phải tự viết lại hàng chục đoạn cốt nối ây-pi-ai khác nhau. Với em-xi-pi, chỉ cần viết một em-xi-pi xơ-vơ duy nhất, mọi ây-giần đều cắm vào chạy được ngay.",
+      "visual_data": {
+        "left": {
+          "title": "Cách cũ (M x N)",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Viết code nối riêng cho từng app",
+            "Đổi model AI phải viết lại từ đầu",
+            "Khó bảo trì, dễ lỗi API"
+          ]
+        },
+        "right": {
+          "title": "Chuẩn MCP (1 cổng chung)",
+          "image": "images/icon_workflow.svg",
+          "items": [
+            "Viết 1 MCP Server dùng mọi nơi",
+            "Cắm là chạy như cổng USB-C",
+            "Chuẩn mở được cả ngành hỗ trợ"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 8.084
+    },
+    {
+      "order": 3,
+      "scene_id": "mcp_architecture",
+      "section_label": "Kiến trúc MCP",
+      "kicker": "02 / 3 THÀNH PHẦN",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 224,
+      "on_screen_text": "Host → Client → Server",
+      "voiceover": "Em-xi-pi hoạt động qua 3 lớp: Hốt là ứng dụng ây-ai bạn đang dùng; Cờ-lai-ần làm nhiệm vụ gọi kết nối; và Xơ-vơ là nơi cung cấp công cụ và dữ liệu thực tế cho ây-ai sử dụng.",
+      "visual_data": {
+        "title": "KIẾN TRÚC MODEL CONTEXT PROTOCOL",
+        "steps": [
+          {
+            "step": "01",
+            "title": "MCP Host",
+            "desc": "Ứng dụng AI bạn đang mở (IDE, Chat App, Agent)"
+          },
+          {
+            "step": "02",
+            "title": "MCP Client",
+            "desc": "Cầu nối giao tiếp chuẩn hóa nằm bên trong Host"
+          },
+          {
+            "step": "03",
+            "title": "MCP Server",
+            "desc": "Cung cấp Tools, dữ liệu cục bộ hoặc API bên ngoài"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 7.153
+    },
+    {
+      "scene_id": "mcp_diagram",
+      "section_label": "Sơ đồ MCP",
+      "kicker": "03 / LUỒNG DỮ LIỆU MCP",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "1 Giao thức nối mọi công cụ",
+      "voiceover": "Nhìn sơ đồ thực tế: khi bạn hỏi dữ liệu trong ứng dụng, em-xi-pi cờ-lai-ần gửi yêu cầu chuẩn hóa tới em-xi-pi xơ-vơ để đọc gu-gồ đờ-rai hay gít-hắp rồi trả kết quả về ngay lập tức.",
+      "visual_data": {
+        "title": "LUỒNG KẾT NỐI MCP 1 CỔNG",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "HOST",
+            "title": "IDE / AI Chat App",
+            "desc": "Người dùng ra lệnh bằng ngôn ngữ tự nhiên",
+            "code_pill": "Prompt → Cần đọc file Drive",
+            "image_src": "images/icon_ai.svg"
+          },
+          {
+            "tag": "CLIENT",
+            "title": "Giao thức chuẩn JSON-RPC",
+            "desc": "Dịch yêu cầu sang chuẩn chung không phụ thuộc app",
+            "code_pill": "tools/call: read_drive()",
+            "image_src": "images/icon_workflow.svg"
+          },
+          {
+            "tag": "SERVER",
+            "title": "MCP Server kết nối thật",
+            "desc": "Chạm thẳng Google Drive, Slack, GitHub hoặc DB nội bộ",
+            "code_pill": "Drive • Slack • GitHub • SQL",
+            "image_src": "images/icon_cloud.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.997,
+      "duration_in_frames": 220
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 07",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 246,
+      "on_screen_text": "MCP là tiêu chuẩn mới của AI Agent",
+      "voiceover": "Nắm vững em-xi-pi giúp bạn kết nối ây-ai vào toàn bộ dữ liệu công việc trong vài phút. Pho-lâu niu-rồ xích-nồ để đón xem Tập 8 về kỹ thuật prôm nâng cao nhé!",
+      "visual_data": {
+        "cta_text": "Bạn muốn nối AI với công cụ nào nhất qua MCP?",
+        "episode_label": "HỌC AI EP.07 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.072
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "neuralsignal-remotion-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NeuralSignal Studio — Remotion render engine (1080×1920, 30fps, 5 reusable templates)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts NeuralSignal-Studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

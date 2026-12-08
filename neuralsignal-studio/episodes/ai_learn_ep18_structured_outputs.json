@@ -1,0 +1,194 @@
+{
+  "id": "ai_learn_ep18_structured_outputs",
+  "title": "Học AI Tập 18: Structured Outputs — Ép AI trả về đúng 100% JSON",
+  "subtitle": "Series Học Tập AI • Tập 18",
+  "channel": "Neural Signal",
+  "episode_number": 18,
+  "topic": "AI Fundamentals • Structured Outputs",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 31.971
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#070B10",
+    "surface": "#101826",
+    "surface_alt": "#162235",
+    "accent": "#00F0FF",
+    "accent_soft": "#67E8F9",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "cyber_matrix",
+    "surface_effect": "outer_glow"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "cyber_rain",
+    "intensity": 0.38,
+    "color": "#00F0FF",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.38,
+      "color": "#00F0FF"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 18",
+      "template": "hook_title",
+      "sfx": "glitch",
+      "duration_in_frames": 186,
+      "on_screen_text": "HẾT CẢNH APP SẬP VÌ AI TRẢ SAI ĐỊNH DẠNG JSON",
+      "voiceover": "Dặn ây-ai chỉ trả về giây-xần, nhưng nó vẫn hay chèn thêm câu chào ở đầu làm app bị lỗi? Đã đến lúc bạn dùng tính năng xờ-chắc-chơ ao-pút.",
+      "visual_data": {
+        "title": "STRUCTURED OUTPUTS:\nÉP AI RA CHUẨN 100% JSON",
+        "highlight_words": [
+          "STRUCTURED OUTPUTS",
+          "100% JSON"
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 5.978
+    },
+    {
+      "order": 2,
+      "scene_id": "schema_example",
+      "section_label": "Khai báo Schema",
+      "kicker": "01 / KHÓA KHUÔN DỮ LIỆU",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 235,
+      "on_screen_text": "Khai báo Schema bằng Pydantic hoặc Zod",
+      "voiceover": "Thay vì năn nỉ ây-ai bằng lời, bạn truyền thẳng một bản thiết kế xờ-ki-ma vào ây-pi-ai. Mô hình sẽ bị khóa chặt đầu ra: chỉ được phép sinh đúng tên trường và đúng kiểu dữ liệu bạn quy định.",
+      "visual_data": {
+        "window_title": "SCHEMA_LOCK // PYDANTIC",
+        "blocks": [
+          {
+            "tag": "SCHEMA",
+            "color": "#67E8F9",
+            "text": "class VideoScript(BaseModel): title: str; fps: int"
+          },
+          {
+            "tag": "API CALL",
+            "color": "#FDE68A",
+            "text": "response_format = VideoScript"
+          },
+          {
+            "tag": "RESULT",
+            "color": "#F87171",
+            "text": "Đảm bảo 100% JSON hợp lệ, không bao giờ thừa chữ"
+          }
+        ]
+      },
+      "duration_sec": 7.506
+    },
+    {
+      "order": 3,
+      "scene_id": "why_it_matters",
+      "section_label": "Lợi ích",
+      "kicker": "02 / ỨNG DỤNG THỰC TẾ",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 197,
+      "on_screen_text": "Biến AI thành một hàm phần mềm đáng tin cậy",
+      "voiceover": "Nhờ xờ-chắc-chơ ao-pút, bạn có thể bóc tách hóa đơn, phân loại khách hàng hay tự động xuất kịch bản vi-đê-ô nạp thẳng vào hệ thống mà không cần viết cốt lọc chữ thủ công.",
+      "visual_data": {
+        "title": "3 ỨNG DỤNG CỰC MẠNH",
+        "items": [
+          "Trích xuất dữ liệu: Đọc PDF/ảnh hóa đơn ra thẳng bảng tính chuẩn",
+          "Tự động hóa: Nối đầu ra AI thẳng vào Database hoặc phần mềm khác",
+          "Chống crash app: Loại bỏ hoàn toàn lỗi JSON Parse Error"
+        ]
+      },
+      "media_src": "images/badge_check.svg",
+      "duration_sec": 6.222
+    },
+    {
+      "scene_id": "structured_diagram",
+      "section_label": "Sơ đồ Schema",
+      "kicker": "03 / ÉP KHUÔN JSON TUYỆT ĐỐI",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Ràng buộc từng Token theo Schema",
+      "voiceover": "Ở tầng sâu bên trong, ây-pi-ai dùng bộ giải mã có ràng buộc để chặn mọi ký tự sai cú pháp, ép mô hình chỉ được sinh ra đúng các trường đã khai báo trong xờ-ki-ma.",
+      "visual_data": {
+        "title": "LUỒNG ÉP STRUCTURED OUTPUTS",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "SCHEMA",
+            "title": "Định nghĩa Zod / Pydantic",
+            "desc": "Khai báo rõ tên trường, kiểu số, chuỗi hay danh sách",
+            "code_pill": "class Invoice(BaseModel)",
+            "image_src": "images/icon_code.svg"
+          },
+          {
+            "tag": "CONSTRAINED",
+            "title": "Khóa Token hợp lệ khi sinh chữ",
+            "desc": "Chặn hoàn toàn văn bản thừa ngoài dấu ngoặc JSON",
+            "code_pill": "Constrained Decoding Guard",
+            "image_src": "images/icon_security.svg"
+          },
+          {
+            "tag": "100% JSON",
+            "title": "Đẩy thẳng vào Database / UI",
+            "desc": "Zero lỗi json.parse() khi chạy hệ thống thật",
+            "code_pill": "{\"total\": 550000, \"ok\": true}",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.046,
+      "duration_in_frames": 191
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 18",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 220,
+      "on_screen_text": "Tập 19: Kỹ thuật Chunking cắt tài liệu cho RAG",
+      "voiceover": "Đừng bao giờ tin lời hứa của prôm khi cần dữ liệu chuẩn, hãy khóa bằng xờ-ki-ma. Pho-lâu niu-rồ xích-nồ để đón xem Tập 19 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đã từng bị lỗi JSON do AI thêm chữ linh tinh chưa?",
+        "episode_label": "HỌC AI EP.18 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.219
+    }
+  ]
+}

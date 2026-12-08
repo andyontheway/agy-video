@@ -1,0 +1,190 @@
+{
+  "id": "ai_learn_ep12_reasoning",
+  "title": "Học AI Tập 12: Reasoning Models — Cơ chế 'suy nghĩ' của AI thế hệ mới",
+  "subtitle": "Series Học Tập AI • Tập 12",
+  "channel": "Neural Signal",
+  "episode_number": 12,
+  "topic": "AI Fundamentals • Reasoning",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 35.291
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#0D0B14",
+    "surface": "#171324",
+    "surface_alt": "#211C33",
+    "accent": "#A78BFA",
+    "accent_soft": "#C4B5FD",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glow"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#A78BFA",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#A78BFA"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 12",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 209,
+      "on_screen_text": "TẠI SAO CÁC MODEL 'THINKING' LẠI CHỜ VÀI CHỤC GIÂY?",
+      "voiceover": "Bạn có thấy các mô hình ây-ai mới hay hiện chữ đang suy nghĩ vài chục giây trước khi trả lời không? Đó là ri-dần-ning mô-đồ — bước ngoặt lớn nhất của ây-ai hiện tại.",
+      "visual_data": {
+        "title": "REASONING MODELS:\nKHI AI BIẾT TỰ SUY LUẬN",
+        "highlight_words": [
+          "REASONING",
+          "TỰ SUY LUẬN"
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 6.742
+    },
+    {
+      "order": 2,
+      "scene_id": "fast_vs_thinking",
+      "section_label": "So sánh",
+      "kicker": "01 / PHẢN XẠ vs SUY LUẬN",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 257,
+      "on_screen_text": "Model thường trả lời ngay vs Model suy luận tự kiểm lỗi",
+      "voiceover": "Mô hình thường phản xạ ngay lập tức nên rất dễ sai khi gặp toán học hay lập trình khó. Còn mô hình suy luận sẽ tự tạo ra một chuỗi nháp ẩn bên trong, tự thử nhiều hướng và tự sửa sai trước khi hiện kết quả cho bạn.",
+      "visual_data": {
+        "left": {
+          "title": "Model Thường (Nhanh)",
+          "image": "images/icon_microapp.svg",
+          "items": [
+            "Trả lời ngay lập tức",
+            "Hợp dịch thuật, tóm tắt, viết nhanh",
+            "Dễ vấp khi gặp logic nhiều bước"
+          ]
+        },
+        "right": {
+          "title": "Reasoning Model (Thinking)",
+          "image": "images/icon_ai.svg",
+          "items": [
+            "Tự nháp & kiểm chứng trước khi nói",
+            "Cực mạnh về Code, Toán, Kiến trúc",
+            "Chậm hơn và tốn nhiều token hơn"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 8.258
+    },
+    {
+      "order": 3,
+      "scene_id": "when_to_use",
+      "section_label": "Cách chọn đúng",
+      "kicker": "02 / DÙNG SAO CHO KHÔN",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 225,
+      "on_screen_text": "Không phải việc gì cũng cần bật Thinking",
+      "voiceover": "Đừng dùng mô hình suy luận cho mấy việc đơn giản như sửa chính tả vì vừa chậm vừa tốn hạn mức. Hãy để dành nó cho lúc thiết kế hệ thống, sửa lỗi cốt phức tạp hoặc lập kế hoạch chiến lược.",
+      "visual_data": {
+        "title": "KHI NÀO NÊN BẬT CHẾ ĐỘ THINKING?",
+        "items": [
+          "Nên dùng: Thiết kế kiến trúc app, debug đa file, phân tích số liệu sâu",
+          "Không cần: Dịch văn bản ngắn, đổi màu CSS, tóm tắt bài báo",
+          "Mẹo nhỏ: Viết đề bài rõ ràng, đừng ép quá nhiều bước vụn vặt"
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 7.143
+    },
+    {
+      "scene_id": "reasoning_loop",
+      "section_label": "Vòng lặp suy nghĩ",
+      "kicker": "03 / TEST-TIME COMPUTE",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_ai.svg",
+      "on_screen_text": "Tự nháp → Tự phản biện → Chốt đáp án",
+      "voiceover": "Khoảng thời gian bạn chờ mô hình suy nghĩ chính là lúc nó chạy vòng lặp kín này: tự thử một hướng giải, phát hiện lỗ hổng lô-gíc, quay lại sửa sai rồi mới xuất ra kết quả cuối cùng.",
+      "visual_data": {
+        "title": "VÒNG LẶP SUY LUẬN CỦA MODEL THINKING",
+        "layout": "loop_cycle",
+        "loop_label": "↺ TEST-TIME COMPUTE: TỰ SỬA SAI TRƯỚC KHI TRẢ LỜI",
+        "nodes": [
+          {
+            "tag": "01 NHÁP",
+            "title": "Thử nhiều hướng giải",
+            "desc": "Tạo chuỗi lập luận nội bộ trước khi hiển thị cho bạn"
+          },
+          {
+            "tag": "02 PHẢN BIỆN",
+            "title": "Tự bắt lỗi logic",
+            "desc": "Kiểm tra điều kiện biên, lỗi code hoặc sai sót phép tính"
+          },
+          {
+            "tag": "03 CHỐT",
+            "title": "Xuất kết quả chuẩn xác",
+            "desc": "Chỉ gửi câu trả lời đã vượt qua bước tự kiểm định"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.531,
+      "duration_in_frames": 206
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 12",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 232,
+      "on_screen_text": "Chọn đúng model giúp bạn vừa nhanh vừa tiết kiệm",
+      "voiceover": "Biết khi nào dùng mô hình nhanh, khi nào dùng mô hình suy luận sẽ giúp bạn làm việc mượt hơn rất nhiều. Pho-lâu niu-rồ xích-nồ để đón xem Tập 13 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn thích dùng model trả lời nhanh hay model suy luận sâu hơn?",
+        "episode_label": "HỌC AI EP.12 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.616
+    }
+  ]
+}

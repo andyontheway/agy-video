@@ -1,0 +1,229 @@
+{
+  "id": "agy_ep05_compact",
+  "title": "Antigravity Tập 5: Lệnh /compact — Nén lịch sử không mất ngữ cảnh",
+  "subtitle": "Series Antigravity • Tập 05",
+  "channel": "Neural Signal",
+  "episode_number": 5,
+  "topic": "Antigravity • /compact",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 43.282
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 05",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 246,
+      "on_screen_text": "MUỐN GIẢM 80% TOKEN MÀ AGENT KHÔNG QUÊN VIỆC?",
+      "voiceover": "Đang nhờ ây-giần xử lý một tính năng lớn, bộ nhớ gần chạm trần làm nó chạy chậm rì, nhưng không dám bấm xờ-lát cờ-lia vì sợ nó quên sạch bối cảnh? Lúc này lệnh xờ-lát cơm-pắc chính là vị cứu tinh!",
+      "visual_data": {
+        "title": "LỆNH /COMPACT:\nNÉN TRÍ NHỚ THÔNG MINH",
+        "highlight_words": [
+          "/COMPACT",
+          "NÉN TRÍ NHỚ"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 7.995
+    },
+    {
+      "scene_id": "why_context_full",
+      "section_label": "Quá tải bộ nhớ",
+      "kicker": "01 / DẤU HIỆU PHIÊN CHAT BỊ QUÁ TẢI",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "media_src": "images/badge_warning.svg",
+      "on_screen_text": "Khi Context đầy, AI bắt đầu lú và lặp lại lỗi cũ",
+      "voiceover": "Khi cuộc trò chuyện kéo dài qua vài chục lượt, phần đầu và phần giữa chứa đầy kết quả lệnh cũ không còn giá trị. Lúc này mô hình rất dễ bị nhiễu thông tin và quên mất những quy tắc bạn dặn lúc đầu.",
+      "visual_data": {
+        "title": "3 DẤU HIỆU CẦN BẤM /COMPACT NGAY",
+        "items": [
+          "Phản hồi chậm rõ rệt: AI phải đọc hàng chục nghìn token rác mỗi lượt",
+          "Quên chỉ dẫn đầu phiên: Bắt đầu tự sửa lại những thứ bạn vừa chốt",
+          "Sắp chạm trần Context Window: Hệ thống sắp tự cắt bỏ phần đầu"
+        ]
+      },
+      "order": 2,
+      "duration_sec": 7.652,
+      "duration_in_frames": 240
+    },
+    {
+      "order": 3,
+      "scene_id": "clear_vs_compact",
+      "section_label": "So sánh",
+      "kicker": "01 / /CLEAR vs /COMPACT",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 205,
+      "on_screen_text": "Xóa trắng hoàn toàn vs Tóm tắt giữ ý chính",
+      "voiceover": "Khác với xờ-lát cờ-lia xóa trắng toàn bộ, lệnh xờ-lát cơm-pắc sẽ nén hàng chục lượt trò chuyện dài thành một bản tóm tắt siêu gọn, giữ lại đúng các quyết định quan trọng và file đã sửa.",
+      "visual_data": {
+        "left": {
+          "title": "/clear (Xóa trắng)",
+          "image": "images/icon_microapp.svg",
+          "items": [
+            "Xóa 100% lịch sử phiên cũ",
+            "Dùng khi chuyển sang việc mới",
+            "Tiết kiệm Token tối đa"
+          ]
+        },
+        "right": {
+          "title": "/compact (Nén gọn)",
+          "image": "images/icon_workflow.svg",
+          "items": [
+            "Tóm tắt giữ lại ý chính & tiến độ",
+            "Dùng khi đang làm dở việc lớn",
+            "Vừa nhẹ bộ nhớ vừa liền mạch"
+          ]
+        },
+        "winner": "right"
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 6.511
+    },
+    {
+      "scene_id": "compact_diagram",
+      "section_label": "Cơ chế Nén",
+      "kicker": "03 / CƠ CHẾ NÉN THÔNG MINH CỦA /COMPACT",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Bỏ log rác • Giữ nguyên quyết định, tên file & việc tiếp theo",
+      "voiceover": "Lệnh xờ-lát cơm-pắc sẽ quét toàn bộ cuộc trò chuyện, vứt bỏ hàng nghìn dòng lốc terminal thừa thãi, nhưng chắt lọc giữ lại trọn vẹn các quyết định kiến trúc, tên file đang sửa và danh sách việc còn dang dở.",
+      "visual_data": {
+        "title": "QUÁ TRÌNH NÉN LỊCH SỬ /COMPACT",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "TRƯỚC NÉN",
+            "title": "65.000 Tokens lộn xộn",
+            "desc": "Chứa cả output lệnh build dài, lỗi cũ đã fix và chat thử nghiệm",
+            "code_pill": "Usage: 65K tokens (Nặng & Chậm)",
+            "image_src": "images/badge_warning.svg"
+          },
+          {
+            "tag": "/COMPACT",
+            "title": "Chắt lọc Semantic Summary",
+            "desc": "Giữ nguyên file đang sửa, quyết định chốt & bước tiếp theo",
+            "code_pill": "Discard Noise • Keep Decisions",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "SAU NÉN",
+            "title": "Còn ~4.000 Tokens tinh gọn",
+            "desc": "Tiết kiệm >80% dung lượng mà AI vẫn nhớ chính xác mạch làm việc",
+            "code_pill": "4K tokens • Làm tiếp mượt mà ✓",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.54,
+      "duration_in_frames": 236
+    },
+    {
+      "scene_id": "compact_pro_tip",
+      "section_label": "Mẹo giữ ý",
+      "kicker": "04 / MẸO CHỈ ĐỊNH PHẦN CẦN GIỮ KHI /COMPACT",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Bạn có thể dặn thêm thứ không được phép quên",
+      "voiceover": "Một mẹo cực hay: bạn có thể gõ xờ-lát cơm-pắc kèm theo yêu cầu giữ lại chi tiết quan trọng nào đó, ví dụ như cấu trúc bảng dữ liệu hoặc các ràng buộc bảo mật đang làm dở.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // COMPACT_WITH_FOCUS",
+        "blocks": [
+          {
+            "tag": "/compact",
+            "color": "#A7F3D0",
+            "text": "Tóm tắt gọn cuộc hội thoại nhưng bắt buộc giữ lại:"
+          },
+          {
+            "tag": "GIỮ 1",
+            "color": "#7DD3FC",
+            "text": "Schema JSON mới của PipelineService & danh sách file đã sửa"
+          },
+          {
+            "tag": "GIỮ 2",
+            "color": "#FDE68A",
+            "text": "2 test case đang lỗi ở module thanh toán để xử lý tiếp"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.467,
+      "duration_in_frames": 204
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 05",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 247,
+      "on_screen_text": "Tập 6: Lệnh /review — Bắt AI tự soi lỗi của chính mình",
+      "voiceover": "Biết kết hợp nhịp nhàng giữa xờ-lát cờ-lia và xờ-lát cơm-pắc, bạn có thể chạy dự án lớn cả ngày mà bộ nhớ vẫn luôn nhẹ tênh. Đón xem Tập 6 về lệnh xờ-lát ri-viu nhé!",
+      "visual_data": {
+        "cta_text": "Bạn hay dùng /clear hay /compact nhiều hơn?",
+        "episode_label": "ANTIGRAVITY EP.05 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.116
+    }
+  ]
+}

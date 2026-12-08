@@ -1,0 +1,241 @@
+{
+  "id": "agy_ep10_custom_workflow",
+  "title": "Antigravity Tập 10: Tự tạo lệnh /workflow riêng cho việc lặp lại",
+  "subtitle": "Series Antigravity • Tập 10",
+  "channel": "Neural Signal",
+  "episode_number": 10,
+  "topic": "Antigravity • Custom Workflows",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 48.239
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 10",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 267,
+      "on_screen_text": "GÕ 1 LỆNH DUY NHẤT CHẠY CẢ QUY TRÌNH 5 BƯỚC!",
+      "voiceover": "Ngày nào bạn cũng phải gõ đi gõ lại một đoạn hướng dẫn dài ngoằng 5–6 bước cho ây-giần? Đừng làm thủ công nữa! Trong an-ti-gờ-ra-vi-ti, bạn có thể tự chế ra lệnh gạch chéo riêng chỉ bằng 1 file mác-đao!",
+      "visual_data": {
+        "title": "TỰ TẠO LỆNH /\nRIÊNG TRONG ANTIGRAVITY",
+        "highlight_words": [
+          "TỰ TẠO LỆNH",
+          "ANTIGRAVITY"
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 8.671
+    },
+    {
+      "scene_id": "why_custom_workflows",
+      "section_label": "Tự động hóa",
+      "kicker": "01 / TỪ GÕ PROMPT THỦ CÔNG → LỆNH CHUẨN HÓA",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Đỡ gõ lại mỗi ngày & không bao giờ quên bước quan trọng",
+      "voiceover": "Mỗi lần tự gõ lại quy trình kiểm lỗi, biu app hay xuất báo cáo, bạn rất dễ gõ thiếu bước này bước kia. Biến quy trình đó thành lệnh uốc-phờ-lâu giúp cả bạn lẫn đội nhóm chạy chuẩn xác trăm lần như một.",
+      "visual_data": {
+        "left": {
+          "title": "Gõ lại mỗi ngày",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Mất thời gian copy-paste prompt dài",
+            "Hôm nhớ bước test, hôm quên bước kiểm ảnh",
+            "Khó chia sẻ quy trình chuẩn cho đồng đội"
+          ]
+        },
+        "right": {
+          "title": "Dùng Custom /workflow",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Gõ đúng 1 từ khóa: /deploy hoặc /render",
+            "Chạy đủ từng bước theo đúng thứ tự khóa sẵn",
+            "Lưu ngay trong Git để cả team cùng dùng"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 7.961,
+      "duration_in_frames": 248
+    },
+    {
+      "order": 3,
+      "scene_id": "how_to_create",
+      "section_label": "Cách tạo lệnh riêng",
+      "kicker": "01 / 3 BƯỚC TẠO NHANH",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 273,
+      "on_screen_text": "Tạo file .md trong .agents/workflows → Gõ /ten_file là chạy",
+      "voiceover": "Cách làm cực kỳ đơn giản: tạo thư mục chấm ây-giần xuyệt uốc-phờ-lâu, viết các bước hướng dẫn vào một file mác-đao, ví dụ đê-pờ-loi chấm em-đi. Từ lúc đó, chỉ cần gõ xờ-lát đê-pờ-loi là ây-giần tự chạy răm rắp.",
+      "visual_data": {
+        "title": "TẠO LỆNH SLASH RIÊNG TRONG 1 PHÚT",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Mở thư mục .agents/workflows/",
+            "desc": "Nơi lưu toàn bộ quy trình tự động của dự án"
+          },
+          {
+            "step": "02",
+            "title": "Tạo file Markdown (VD: deploy.md)",
+            "desc": "Ghi rõ từng bước 1, 2, 3 bạn muốn Agent thực hiện"
+          },
+          {
+            "step": "03",
+            "title": "Gọi lệnh /deploy bất cứ lúc nào",
+            "desc": "Chạy chuẩn 100% quy trình mà không cần copy-paste prompt"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 8.77
+    },
+    {
+      "scene_id": "workflow_diagram",
+      "section_label": "Kiến trúc Workflow",
+      "kicker": "03 / CÁCH ANTIGRAVITY CHẠY LỆNH TỰ TẠO",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Lưu trong .agents/workflows → Gõ /tên_file là kích hoạt",
+      "voiceover": "Cơ chế hoạt động cực kỳ gọn: mỗi tệp mác-đao đặt trong thư mục chấm ây-giần xuyệt uốc-phờ-lâu tự động biến thành một lệnh gạch chéo mới. Bạn thậm chí có thể gắn cờ tự chạy các lệnh kiểm tra an toàn.",
+      "visual_data": {
+        "title": "CẤU TRÚC LỆNH /WORKFLOW TỰ ĐỊNH NGHĨA",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "BƯỚC 1",
+            "title": "Tạo .agents/workflows/ten_lenh.md",
+            "desc": "Mỗi tên file .md chính là tên lệnh gạch chéo của bạn",
+            "code_pill": ".agents/workflows/deploy.md",
+            "image_src": "images/icon_code.svg"
+          },
+          {
+            "tag": "BƯỚC 2",
+            "title": "Viết danh sách bước đánh số 1, 2, 3",
+            "desc": "Mô tả rõ lệnh chạy, điều kiện check & tiêu chí đạt chuẩn",
+            "code_pill": "1. Typecheck → 2. Build → 3. Verify",
+            "image_src": "images/icon_workflow.svg"
+          },
+          {
+            "tag": "BƯỚC 3",
+            "title": "Gõ /deploy trong khung chat",
+            "desc": "Agent nạp toàn bộ kịch bản và thực thi tuần tự tự động",
+            "code_pill": "/deploy → Chạy chuẩn 100% ✓",
+            "image_src": "images/badge_trophy.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.795,
+      "duration_in_frames": 244
+    },
+    {
+      "scene_id": "workflow_example",
+      "section_label": "Mẫu file thực tế",
+      "kicker": "04 / MẪU FILE .MD CHO WORKFLOW XUẤT VIDEO",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Ví dụ file /render-check chỉ mất 10 dòng thiết lập",
+      "voiceover": "Chỉ với khoảng 10 dòng mác-đao rõ ràng thế này, từ nay mỗi lần muốn tạo video hoặc kiểm tra code xong mới đóng gói, bạn chỉ cần gõ đúng một lệnh duy nhất là xong.",
+      "visual_data": {
+        "window_title": ".agents/workflows/release.md",
+        "blocks": [
+          {
+            "tag": "MÔ TẢ",
+            "color": "#A7F3D0",
+            "text": "description: Kiểm tra code, build Release app và xác nhận"
+          },
+          {
+            "tag": "BƯỚC 1–2",
+            "color": "#7DD3FC",
+            "text": "1. Chạy npx tsc --noEmit • 2. Chạy xcodebuild Release"
+          },
+          {
+            "tag": "BƯỚC 3",
+            "color": "#FDE68A",
+            "text": "3. Kiểm tra codesign & gửi báo cáo chi tiết cho user"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 5.968,
+      "duration_in_frames": 189
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC SERIES",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 306,
+      "on_screen_text": "Trọn bộ 10 lệnh Slash làm chủ Antigravity!",
+      "voiceover": "Vậy là bạn đã làm chủ trọn bộ 10 lệnh gạch chéo mạnh nhất trong an-ti-gờ-ra-vi-ti từ khóa mục tiêu, lập bản vẽ đến tự chế quy trình riêng. Lưu cả xê-ri và pho-lâu niu-rồ xích-nồ để đón chờ những tuyệt chiêu tiếp theo nhé!",
+      "visual_data": {
+        "cta_text": "Bạn sẽ tự tạo lệnh /workflow riêng cho công việc nào đầu tiên?",
+        "episode_label": "ANTIGRAVITY EP.10 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 9.074
+    }
+  ]
+}

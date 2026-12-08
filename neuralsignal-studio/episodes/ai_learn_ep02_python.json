@@ -1,0 +1,228 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 39.006
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 2,
+  "id": "ai_learn_ep02_python",
+  "scenes": [
+    {
+      "duration_in_frames": 172,
+      "kicker": "HỌC AI • TẬP 02",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "KHÔNG CẦN HỌC HẾT PYTHON MỚI LÀM ĐƯỢC AI",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "4 THỨ",
+          "PYTHON"
+        ],
+        "title": "4 THỨ TRONG PYTHON\nĐỂ BUILD AI AGENT"
+      },
+      "voiceover": "Không cần học hết sách giáo khoa pai-thần mới làm được ây-ai ây-giần. Bạn chỉ cần nắm chắc đúng 4 mảnh ghép này là đủ bắt đầu.",
+      "duration_sec": 5.38
+    },
+    {
+      "duration_in_frames": 303,
+      "kicker": "01 / DỮ LIỆU HỘI THOẠI",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "List, Dictionary và JSON là xương sống",
+      "order": 2,
+      "scene_id": "data_structures",
+      "section_label": "List & Dict",
+      "sfx": "pop",
+      "template": "diagram_flow",
+      "visual_data": {
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "code_pill": "messages = [ msg_1, msg_2, ... ]",
+            "color": "#CFE3B2",
+            "desc": "Lưu danh sách các lượt tin nhắn hội thoại theo đúng thứ tự",
+            "image_src": "images/icon_workflow.svg",
+            "tag": "LIST [ ]",
+            "title": "Chuỗi hội thoại"
+          },
+          {
+            "code_pill": "{\"role\": \"user\", \"content\": f\"Hỏi: {q}\"}",
+            "color": "#F6D6B8",
+            "desc": "Đóng gói cặp khóa-giá trị & ghép biến linh hoạt bằng f-string",
+            "image_src": "images/icon_code.svg",
+            "tag": "DICT { }",
+            "title": "Gói tin chuẩn vai"
+          },
+          {
+            "code_pill": "API Request ⇄ JSON Response",
+            "color": "#CFE3B2",
+            "desc": "Truyền nhận dữ liệu giữa Python và mô hình LLM qua API",
+            "image_src": "images/icon_cloud.svg",
+            "tag": "JSON",
+            "title": "Giao tiếp với AI"
+          }
+        ],
+        "title": "SƠ ĐỒ: LIST → DICT → JSON"
+      },
+      "voiceover": "Thứ nhất là lít, đíc-sần-nơ-ri và giây-xần. Toàn bộ lịch sử trò chuyện gửi lên eo-eo-em thực chất chỉ là một danh sách các cặp khóa và giá trị. Nắm vững cách đọc ghi giây-xần là bạn đã làm chủ 50 phần trăm giao tiếp với ây-ai.",
+      "duration_sec": 9.735
+    },
+    {
+      "duration_in_frames": 248,
+      "kicker": "02 / VIẾT HÀM CHO AI GỌI",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Type Hints & Docstrings giúp AI hiểu Tool",
+      "order": 3,
+      "scene_id": "type_hints_docstrings",
+      "section_label": "Tools Definition",
+      "sfx": "typing",
+      "template": "prompt_terminal",
+      "visual_data": {
+        "blocks": [
+          {
+            "color": "#CFE3B2",
+            "tag": "DEF",
+            "text": "def get_weather(city: str) -> str:"
+          },
+          {
+            "color": "#F6D6B8",
+            "tag": "DOCSTRING",
+            "text": "\"\"\"Lấy thời tiết hiện tại theo tên thành phố.\"\"\""
+          },
+          {
+            "color": "#D0683A",
+            "tag": "TYPE HINT",
+            "text": "Ép kiểu rõ ràng (str, int) để AI truyền đúng tham số"
+          }
+        ],
+        "window_title": "TOOL_DEFINITION // PYTHON"
+      },
+      "voiceover": "Thứ hai là viết hàm kèm tai-hin và đốc-chinh. Khi bạn đưa một hàm pai-thần cho ây-giần sử dụng, ây-ai không đọc cốt bên trong mà đọc phần mô tả đốc-chinh và kiểu dữ liệu để biết khi nào cần gọi hàm đó.",
+      "duration_sec": 7.927
+    },
+    {
+      "duration_in_frames": 269,
+      "kicker": "03 / CHỐNG LỖI & BẢO MẬT",
+      "on_screen_text": "Try-Except và Biến môi trường (.env)",
+      "order": 4,
+      "scene_id": "safety_env",
+      "section_label": "An toàn & Bền bỉ",
+      "sfx": "whoosh",
+      "template": "comparison_split",
+      "visual_data": {
+        "left": {
+          "image_src": "images/badge_cross.svg",
+          "label": "Code dễ sập",
+          "specs": [
+            {
+              "key": "API Key",
+              "value": "Dán thẳng vào file code"
+            },
+            {
+              "key": "Bắt lỗi",
+              "value": "Không xử lý mạng / JSON sai"
+            },
+            {
+              "key": "Độ bền",
+              "value": "Chết ngay khi gặp lỗi nhỏ"
+            }
+          ]
+        },
+        "right": {
+          "image_src": "images/badge_check.svg",
+          "label": "Code chuẩn Agent",
+          "specs": [
+            {
+              "key": "API Key",
+              "value": "Giấu kín trong file .env"
+            },
+            {
+              "key": "Bắt lỗi",
+              "value": "Dùng try-except để retry"
+            },
+            {
+              "key": "Độ bền",
+              "value": "Chạy ổn định khi gọi nhiều Tool"
+            }
+          ]
+        },
+        "winner": "right"
+      },
+      "voiceover": "Thứ ba là chống lỗi bằng trai-ích-xép và giấu khóa ây-pi-ai trong biến môi trường. Gọi ây-ai qua mạng rất dễ bị đứt kết nối hoặc sai định dạng, nên bọc lỗi cẩn thận và không bao giờ dán trực tiếp ây-pi-ai ki vào trong cốt.",
+      "duration_sec": 8.627
+    },
+    {
+      "duration_in_frames": 251,
+      "kicker": "KẾT THÚC TẬP 02",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Nắm 4 thứ này là đủ code Agent đầu tiên",
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn đã từng viết dòng code Python nào cho AI chưa?",
+        "episode_label": "HỌC AI EP.02 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Chỉ cần vững 4 phần pai-thần này là bạn đã đủ hành trang để viết ây-giần đầu tiên. Pho-lâu niu-rồ xích-nồ để đón xem Tập 3 về cách ây-ai hiểu ngôn ngữ bằng con số nhé!",
+      "duration_sec": 7.337
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 02",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 2: Chỉ cần 4 thứ này trong Python để build AI Agent",
+  "topic": "AI Fundamentals • Python",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

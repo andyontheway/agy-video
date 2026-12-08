@@ -1,0 +1,229 @@
+{
+  "id": "agy_ep09_init",
+  "title": "Antigravity Tập 9: Lệnh /init — Dạy Agent hiểu dự án chỉ trong 1 lệnh",
+  "subtitle": "Series Antigravity • Tập 09",
+  "channel": "Neural Signal",
+  "episode_number": 9,
+  "topic": "Antigravity • /init",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 47.013
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 09",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 254,
+      "on_screen_text": "CHÁN CẢNH PHIÊN NÀO CŨNG PHẢI DẠY LẠI AGENT TỪ ĐẦU?",
+      "voiceover": "Mỗi lần mở phiên mới lại phải gõ lại cả đoạn dài giải thích dự án dùng công nghệ gì, chạy lệnh biu nào, không được sửa thư mục nào? Chỉ cần chạy đúng 1 lệnh xờ-lát i-nít để ây-giần nhớ mãi từ nay về sau!",
+      "visual_data": {
+        "title": "LỆNH /INIT:\nCÀI TRÍ NHỚ CHO DỰ ÁN",
+        "highlight_words": [
+          "/INIT",
+          "TRÍ NHỚ"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 8.25
+    },
+    {
+      "scene_id": "why_project_rules",
+      "section_label": "Bộ nhớ dự án",
+      "kicker": "01 / TẠI SAO CẦN FILE QUY TẮC DỰ ÁN?",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Nhắc miệng mỗi ngày vs Lưu quy ước vào file gốc",
+      "voiceover": "Nếu chỉ nhắc bằng lời trong từng phiên chát, hết phiên là mọi quy ước đều bay sạch. Khi đóng gói thành file hướng dẫn ngay trong thư mục gốc, bất kỳ ây-giần nào bước vào dự án đều đọc thuộc luật chơi ngay từ giây đầu tiên.",
+      "visual_data": {
+        "left": {
+          "title": "Nhắc lại bằng tay",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Phiên mới lại quên cấu trúc thư mục",
+            "Hay dùng nhầm npm thay vì pnpm/uv",
+            "Tốn thời gian & token giải thích đi giải thích lại"
+          ]
+        },
+        "right": {
+          "title": "Dùng /init tạo Rules",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Tự đọc cấu trúc toàn bộ codebase một lần",
+            "Lưu sẵn lệnh build, test & quy tắc đặt tên",
+            "Tự động nạp ngầm vào mọi phiên mới"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 8.371,
+      "duration_in_frames": 261
+    },
+    {
+      "order": 3,
+      "scene_id": "init_benefits",
+      "section_label": "Lợi ích /init",
+      "kicker": "01 / TỰ ĐỘNG LẬP BẢN ĐỒ",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 259,
+      "on_screen_text": "Quét cấu trúc → Tạo file Rules → Tự nạp mọi phiên sau",
+      "voiceover": "Lệnh xờ-lát i-nít sẽ tự quét toàn bộ thư mục cốt, nhận diện công nghệ, lệnh biu và quy ước đặt tên, rồi đóng gói vào một file quy tắc gốc. Từ đó về sau, mọi phiên mới đều tự động hiểu dự án ngay.",
+      "visual_data": {
+        "title": "3 THỨ /INIT TỰ ĐỘNG TẠO",
+        "items": [
+          "Bản đồ thư mục: Agent biết chính xác file nào nằm ở đâu",
+          "Lệnh Build & Test: Biết cách tự kiểm tra lỗi không cần bạn chỉ",
+          "Quy tắc chuẩn: Viết code đồng bộ theo đúng phong cách dự án"
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 8.294
+    },
+    {
+      "scene_id": "init_diagram",
+      "section_label": "Quy trình /init",
+      "kicker": "03 / CÁCH /INIT DẠY AGENT HIỂU REPO",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Quét cây thư mục → Rút luật chuẩn → Tự động kích hoạt",
+      "voiceover": "Lệnh xờ-lát i-nít tự động đọc package chấm giây-xần, cây thư mục và tệp cấu hình để tổng hợp thành một bản đồ ngắn gọn về kiến trúc và quy ước viết code, lưu lại để tự nạp ở tất cả các phiên sau.",
+      "visual_data": {
+        "title": "LUỒNG KHỞI TẠO TRÍ NHỚ DỰ ÁN",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "01 SCAN",
+            "title": "Quét cấu trúc & Công nghệ",
+            "desc": "Nhận diện ngôn ngữ, thư mục src, file build & test framework",
+            "code_pill": "Read package.json / project.yml",
+            "image_src": "images/icon_code.svg"
+          },
+          {
+            "tag": "02 WRITE",
+            "title": "Sinh File Rules tinh gọn",
+            "desc": "Ghi rõ lệnh chạy chuẩn, vùng cấm sửa & phong cách code",
+            "code_pill": "AGENTS.md / .agents/rules/",
+            "image_src": "images/icon_database.svg"
+          },
+          {
+            "tag": "03 AUTO-LOAD",
+            "title": "Tự hiểu ngay ở mọi phiên mới",
+            "desc": "Không bao giờ phải giải thích lại từ đầu mỗi sáng",
+            "code_pill": "Always-on Project Context ✓",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.143,
+      "duration_in_frames": 224
+    },
+    {
+      "scene_id": "init_terminal",
+      "section_label": "Mẹo viết Rules",
+      "kicker": "04 / BÍ QUYẾT GIỮ FILE RULES THẬT MẠNH",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Ngắn dưới 150 dòng • Chỉ ghi luật thật sự quan trọng",
+      "voiceover": "Một lưu ý cực kỳ quan trọng: file quy tắc được nạp tự động vào mọi lượt chát, nên hãy giữ nó thật gọn dưới 150 dòng, chỉ ghi kiến trúc lõi, lệnh kiểm tra và những điều cấm kỵ để không tốn tô-kần thừa.",
+      "visual_data": {
+        "window_title": "PROJECT_RULES // BEST_PRACTICES",
+        "blocks": [
+          {
+            "tag": "ĐỘ DÀI",
+            "color": "#A7F3D0",
+            "text": "Giữ gọn < 150 dòng — càng súc tích AI càng tuân thủ chuẩn"
+          },
+          {
+            "tag": "LỆNH CHẠY",
+            "color": "#7DD3FC",
+            "text": "Ghi rõ lệnh dev, lint, typecheck & test chuẩn của repo"
+          },
+          {
+            "tag": "RANH GIỚI",
+            "color": "#FDE68A",
+            "text": "Nêu rõ thư mục legacy không được phép sửa đè"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 7.951,
+      "duration_in_frames": 249
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 09",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 243,
+      "on_screen_text": "Tập 10: Tự tạo lệnh /workflow riêng cho công việc lặp lại",
+      "voiceover": "Chỉ mất 1 phút chạy xờ-lát i-nít một lần mà nhàn suốt cả dự án dài hạn. Đón xem Tập 10 — tập chốt hạ về cách tự chế lệnh gạch chéo riêng của chính bạn nhé!",
+      "visual_data": {
+        "cta_text": "Dự án của bạn đã có file Rules cho AI chưa?",
+        "episode_label": "ANTIGRAVITY EP.09 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.004
+    }
+  ]
+}

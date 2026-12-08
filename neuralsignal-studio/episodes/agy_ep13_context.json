@@ -1,0 +1,232 @@
+{
+  "id": "agy_ep13_context",
+  "title": "Antigravity Tập 13: Lệnh /context — Soi dung lượng bộ nhớ & Token",
+  "subtitle": "Series Antigravity • Tập 13",
+  "channel": "Neural Signal",
+  "episode_number": 13,
+  "topic": "Antigravity • /context",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 46.117
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 13",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 229,
+      "on_screen_text": "THỨ GÌ ĐANG ĂN SẠCH TOKEN CỦA BẠN? SOI NGAY /CONTEXT!",
+      "voiceover": "Sao ây-giần càng nói chuyện càng chậm, còn hạn mức thì tụt không phanh dù bạn mới gõ có vài câu? Đừng đoán mò nữa, gõ ngay lệnh xờ-lát con-tếch để soi xem thứ gì đang ăn sạch bộ nhớ!",
+      "visual_data": {
+        "title": "LỆNH /CONTEXT:\nSOI BỘ NHỚ & TOKEN",
+        "highlight_words": [
+          "/CONTEXT",
+          "TOKEN"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 7.418
+    },
+    {
+      "order": 2,
+      "scene_id": "context_items",
+      "section_label": "3 Thứ hiện ra",
+      "kicker": "01 / ĐỌC ĐỒNG HỒ BỘ NHỚ",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 271,
+      "on_screen_text": "Biết rõ Rules, File hay Lịch sử đang chiếm chỗ",
+      "voiceover": "Lệnh xờ-lát con-tếch hoặc xờ-lát cót sẽ cho bạn thấy phần trăm cửa sổ ngữ cảnh đã dùng: bao nhiêu tô-kần cho file quy tắc, bao nhiêu cho lịch sử chát và các file đang mở. Thấy chạm mốc 60 phần trăm là nén hoặc dọn ngay.",
+      "visual_data": {
+        "title": "3 THÔNG SỐ QUAN TRỌNG TỪ /CONTEXT",
+        "items": [
+          "System & Rules: Phát hiện ngay nếu file quy tắc quá dài gây nặng máy",
+          "Files đang nạp: Gỡ bớt các file không còn liên quan đến tác vụ hiện tại",
+          "Ngưỡng cảnh báo: Chạm 60–70% Context → Chạy ngay /compact hoặc /clear"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 8.69
+    },
+    {
+      "scene_id": "context_breakdown_chart",
+      "section_label": "Biểu đồ bộ nhớ",
+      "kicker": "02 / BÊN TRONG 100% CỬA SỔ NGỮ CẢNH",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "Thường 65% Token bị chiếm bởi lịch sử & log lỗi cũ",
+      "voiceover": "Khi bật xờ-lát con-tếch lên soi, đa số lập trình viên đều giật mình: hóa ra file quy tắc chỉ chiếm 8 phần trăm, cốt dự án 27 phần trăm, còn lại tới 65 phần trăm là lốc terminal và những lần thử sai từ tiếng trước.",
+      "visual_data": {
+        "title": "AI ĐANG CHIẾM DỤNG CONTEXT WINDOW?",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "System & File Rules",
+            "value": 8,
+            "color": "#A7F3D0",
+            "note": "Nhẹ & cần thiết"
+          },
+          {
+            "label": "Files Code đang mở",
+            "value": 27,
+            "color": "#38BDF8",
+            "note": "Ngữ cảnh chính"
+          },
+          {
+            "label": "Lịch sử + Log lỗi cũ",
+            "value": 65,
+            "color": "#F87171",
+            "note": "Cần dọn / nén"
+          }
+        ]
+      },
+      "order": 3,
+      "duration_sec": 9.277,
+      "duration_in_frames": 288
+    },
+    {
+      "scene_id": "context_diagram",
+      "section_label": "Ngưỡng hành động",
+      "kicker": "03 / ĐÈN GIAO THÔNG QUẢN LÝ NGỮ CẢNH",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "< 40% Chạy tiếp • 60% /compact • > 80% /clear",
+      "voiceover": "Hãy nhớ bảng ngưỡng đèn giao thông này: dưới 40 phần trăm cứ làm tiếp thoải mái; chạm mức 60 phần trăm thì chạy xờ-lát cơm-pắc để nén; còn vượt quá 80 phần trăm thì bắt buộc lưu gít và chạy xờ-lát cờ-lia ngay.",
+      "visual_data": {
+        "title": "NGƯỠNG HÀNH ĐỘNG KHI SOI /CONTEXT",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "< 40% XANH",
+            "title": "Vùng tối ưu — Tiếp tục thoải mái",
+            "desc": "Agent phản hồi nhanh, bám sát yêu cầu & chi phí thấp",
+            "code_pill": "State: Optimal Performance",
+            "image_src": "images/badge_check.svg"
+          },
+          {
+            "tag": "60% VÀNG",
+            "title": "Vùng cảnh báo — Chạy /compact ngay",
+            "desc": "Nén lịch sử bỏ log cũ nhưng vẫn giữ mạch tính năng đang làm",
+            "code_pill": "Action: /compact",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "> 80% ĐỎ",
+            "title": "Sắp tràn trí nhớ — Commit & /clear",
+            "desc": "Tránh việc AI bị quên đầu quên đuôi và đốt quota cực mạnh",
+            "code_pill": "Action: git commit + /clear",
+            "image_src": "images/badge_warning.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.618,
+      "duration_in_frames": 238
+    },
+    {
+      "scene_id": "context_terminal",
+      "section_label": "Kiểm tra nhanh",
+      "kicker": "04 / MẸO DỌN FILE THỪA KHỎI CONTEXT",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Đóng bớt file JSON lớn hoặc log dài khỏi khung đính kèm",
+      "voiceover": "Một thủ phạm ẩn hay gặp nhất khi soi xờ-lát con-tếch là bạn lỡ đính kèm nhầm một file lốc hoặc file dữ liệu mấy nghìn dòng, khiến mọi lượt chát sau đều cõng thêm cục tạ này.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // CONTEXT_INSPECTOR",
+        "blocks": [
+          {
+            "tag": "/context",
+            "color": "#7DD3FC",
+            "text": "Hiển thị % từng nhóm: System, Rules, Files, Conversation"
+          },
+          {
+            "tag": "SOI FILE",
+            "color": "#F87171",
+            "text": "Cảnh báo: big_dataset.json đang chiếm 38.000 tokens!"
+          },
+          {
+            "tag": "XỬ LÝ",
+            "color": "#A7F3D0",
+            "text": "Gỡ file lớn ra hoặc bảo Agent chỉ đọc 50 dòng cần thiết"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.276,
+      "duration_in_frames": 199
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 13",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 239,
+      "on_screen_text": "Tập 14: Lệnh /diff — Soi từng dòng code trước khi chốt",
+      "voiceover": "Kiểm soát tốt bộ nhớ ngữ cảnh giúp ây-giần luôn giữ phong độ đỉnh cao mà không đốt hạn mức oan. Đón xem Tập 14 về lệnh soi từng dòng cốt xờ-lát đíp nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có hay kiểm tra dung lượng ngữ cảnh khi code không?",
+        "episode_label": "ANTIGRAVITY EP.13 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.837
+    }
+  ]
+}

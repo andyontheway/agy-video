@@ -1,0 +1,189 @@
+{
+  "id": "ai_learn_ep26_observability",
+  "title": "Học AI Tập 26: Tracing & Observability — Cách gỡ lỗi AI Agent",
+  "subtitle": "Series Học Tập AI • Tập 26",
+  "channel": "Neural Signal",
+  "episode_number": 26,
+  "topic": "AI Fundamentals • Observability",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 34.885
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#070B10",
+    "surface": "#101826",
+    "surface_alt": "#162235",
+    "accent": "#00F0FF",
+    "accent_soft": "#67E8F9",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "cyber_matrix",
+    "surface_effect": "outer_glow"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "cyber_rain",
+    "intensity": 0.38,
+    "color": "#00F0FF",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.38,
+      "color": "#00F0FF"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 26",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 215,
+      "on_screen_text": "AI AGENT CHẠY SAI MÀ KHÔNG BIẾT SAI Ở BƯỚC NÀO?",
+      "voiceover": "Khi một ây-ai ây-giần gọi qua 5 công cụ rồi trả về kết quả sai, làm sao biết nó hỏng ở khâu nào? Bạn cần trây-xing — máy chụp ích-quang cho hệ thống ây-ai.",
+      "visual_data": {
+        "title": "TRACING & OBSERVABILITY:\nSOI LỖI AI AGENT",
+        "highlight_words": [
+          "TRACING",
+          "SOI LỖI"
+        ]
+      },
+      "media_src": "images/icon_agent.svg",
+      "duration_sec": 6.942
+    },
+    {
+      "order": 2,
+      "scene_id": "what_tracing_shows",
+      "section_label": "Tracing ghi lại gì",
+      "kicker": "01 / NHÌN THẤU HỘP ĐEN",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 212,
+      "on_screen_text": "Ghi lại từng bước suy nghĩ, thời gian và chi phí",
+      "voiceover": "Thay vì đoán mò trong hộp đen, công cụ trây-xing sẽ vẽ lại toàn bộ cây thực thi: bước nào gửi prôm gì, gọi công cụ nào, mất bao nhiêu giây và đốt hết bao nhiêu tiền tô-kần.",
+      "visual_data": {
+        "title": "4 THỨ TRACING GIÚP BẠN NHÌN THẤY",
+        "items": [
+          "Input / Output: Xem chính xác AI đã nhận và trả về gì ở mỗi bước",
+          "Latency: Phát hiện ngay bước nào đang làm chậm cả hệ thống",
+          "Token & Cost: Biết rõ tính năng nào đang ngốn nhiều tiền API nhất"
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 6.732
+    },
+    {
+      "order": 3,
+      "scene_id": "popular_tracing_tools",
+      "section_label": "Công cụ phổ biến",
+      "kicker": "02 / CÔNG CỤ DỄ GẮN",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 185,
+      "on_screen_text": "Langfuse • LangSmith • Phoenix",
+      "voiceover": "Bạn chỉ cần thêm vài dòng cốt kết nối vào các nền tảng như lang-phiu, lang-xờ-mít hoặc phi-ních là có ngay bảng điều khiển theo dõi toàn bộ ây-giần theo thời gian thực.",
+      "visual_data": {
+        "window_title": "OBSERVABILITY // TOOLS",
+        "blocks": [
+          {
+            "tag": "LANGFUSE",
+            "color": "#67E8F9",
+            "text": "Mã nguồn mở, tự host miễn phí, theo dõi chi phí cực chi tiết"
+          },
+          {
+            "tag": "LANGSMITH",
+            "color": "#FDE68A",
+            "text": "Tích hợp mượt nhất nếu bạn đang dùng LangChain / LangGraph"
+          },
+          {
+            "tag": "PHOENIX",
+            "color": "#F87171",
+            "text": "Mạnh về soi lỗi tìm kiếm RAG và đánh giá Embeddings"
+          }
+        ]
+      },
+      "duration_sec": 5.845
+    },
+    {
+      "scene_id": "tracing_loop",
+      "section_label": "Vòng Tracing",
+      "kicker": "03 / VÒNG LẶP TRACE & DEBUG",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Ghi Span từng bước → Tìm nút thắt cổ chai",
+      "voiceover": "Với hệ thống quan sát ộp-dơ-vơ-bi-li-ti, mọi lượt chạy của ây-giần được ghi thành cây bước chạy rõ ràng: bước nào tốn bao nhiêu tô-kần, chậm ở đâu và lỗi tại tool nào đều hiện ra ngay lập tức.",
+      "visual_data": {
+        "title": "VÒNG LẶP GỠ LỖI BẰNG TRACING",
+        "layout": "loop_cycle",
+        "loop_label": "↺ OBSERVABILITY BIẾN HỘP ĐEN AI THÀNH KÍNH TRONG SUỐT",
+        "nodes": [
+          {
+            "tag": "01 TRACE",
+            "title": "Ghi toàn bộ chuỗi Spans",
+            "desc": "Log input, output, tool call, latency & chi phí từng bước"
+          },
+          {
+            "tag": "02 INSPECT",
+            "title": "Khoanh vùng đúng bước gãy",
+            "desc": "Biết ngay lỗi do RAG tìm thiếu hay do Prompt hiểu sai ý"
+          },
+          {
+            "tag": "03 IMPROVE",
+            "title": "Chuyển thành test Eval mới",
+            "desc": "Biến bug thực tế thành bộ kiểm thử để lỗi không bao giờ lặp lại"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.143,
+      "duration_in_frames": 224
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 26",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 281,
+      "on_screen_text": "Hoàn thành 26 tập kiến thức AI từ cơ bản đến thực chiến!",
+      "voiceover": "Nắm trọn 26 tập này là bạn đã có đủ tư duy kỹ sư để tự thiết kế, vận hành và tối ưu sản phẩm ây-ai thật. Lưu lại xê-ri và pho-lâu niu-rồ xích-nồ để đón chờ các dự án mới nhé!",
+      "visual_data": {
+        "cta_text": "Bạn muốn series tiếp theo đi sâu vào dự án thực hành nào?",
+        "episode_label": "HỌC AI EP.26 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 8.223
+    }
+  ]
+}

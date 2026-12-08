@@ -1,0 +1,193 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 32.95
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 6,
+  "id": "ai_learn_ep06_agentic_rag",
+  "scenes": [
+    {
+      "duration_in_frames": 198,
+      "kicker": "HỌC AI • TẬP 06",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "RAG THƯỜNG ĐÃ CŨ, ĐÂY LÀ AGENTIC RAG",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "AGENTIC RAG",
+          "TỰ KIỂM CHỨNG"
+        ],
+        "title": "AGENTIC RAG:\nAI TỰ TÌM & TỰ KIỂM CHỨNG"
+      },
+      "voiceover": "Rác truyền thống giúp ây-ai đọc tài liệu riêng của bạn, nhưng rất hay trả lời sai khi tìm trúng đoạn văn mờ nhạt. Đó là lý do ây-giần-tích rác ra đời.",
+      "duration_sec": 6.256
+    },
+    {
+      "duration_in_frames": 250,
+      "kicker": "01 / KHÁC BIỆT CỐT LÕI",
+      "on_screen_text": "RAG truyền thống vs Agentic RAG",
+      "order": 2,
+      "scene_id": "rag_vs_agentic_rag",
+      "section_label": "So sánh",
+      "sfx": "whoosh",
+      "template": "comparison_split",
+      "visual_data": {
+        "left": {
+          "image_src": "images/badge_cross.svg",
+          "label": "RAG truyền thống",
+          "specs": [
+            {
+              "key": "Truy xuất",
+              "value": "Tìm kiếm đúng 1 lần duy nhất"
+            },
+            {
+              "key": "Khi thiếu ý",
+              "value": "Tìm sai đoạn → Trả lời sai luôn"
+            },
+            {
+              "key": "Nguồn ngoài",
+              "value": "Không biết gọi thêm Tool ngoài"
+            }
+          ]
+        },
+        "right": {
+          "image_src": "images/badge_check.svg",
+          "label": "Agentic RAG",
+          "specs": [
+            {
+              "key": "Truy xuất",
+              "value": "Tự đánh giá độ khớp tài liệu"
+            },
+            {
+              "key": "Khi thiếu ý",
+              "value": "Tự viết lại truy vấn để tìm lại"
+            },
+            {
+              "key": "Nguồn ngoài",
+              "value": "Gọi thêm Tool & Guardrails kiểm duyệt"
+            }
+          ]
+        },
+        "winner": "right"
+      },
+      "voiceover": "Rác truyền thống chỉ tìm kiếm đúng một lần rồi trả lời luôn, dù tài liệu tìm được không đủ ý. Còn ây-giần-tích rác biết tự đánh giá: nếu thiếu thông tin, nó sẽ tự viết lại câu truy vấn hoặc gọi thêm công cụ bên ngoài để bổ sung.",
+      "duration_sec": 7.995
+    },
+    {
+      "duration_in_frames": 321,
+      "kicker": "02 / QUY TRÌNH HOẠT ĐỘNG",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Tra cứu nội bộ + Dữ liệu thực tế + Kiểm duyệt",
+      "order": 3,
+      "scene_id": "agentic_rag_flow",
+      "section_label": "Sơ đồ Agentic RAG",
+      "sfx": "pop",
+      "template": "diagram_flow",
+      "visual_data": {
+        "layout": "vertical_flow",
+        "loop_label": "↺ THIẾU Ý? AGENT TỰ VIẾT LẠI QUERY & TÌM TIẾP",
+        "nodes": [
+          {
+            "color": "#CFE3B2",
+            "desc": "Tìm danh sách khách mời & lịch trình từ cơ sở dữ liệu riêng",
+            "image_src": "images/icon_database.svg",
+            "tag": "01 RETRIEVAL",
+            "title": "Truy xuất kho nội bộ"
+          },
+          {
+            "color": "#F6D6B8",
+            "desc": "Gọi API thời tiết hoặc tìm kiếm web khi kho nội bộ thiếu dữ liệu",
+            "image_src": "images/icon_cloud.svg",
+            "tag": "02 LIVE TOOL",
+            "title": "Bổ sung nguồn thời gian thực"
+          },
+          {
+            "color": "#CFE3B2",
+            "desc": "Chặn thông tin bịa đặt & bảo vệ dữ liệu nhạy cảm trước khi xuất",
+            "image_src": "images/icon_security.svg",
+            "tag": "03 GUARDRAILS",
+            "title": "Kiểm duyệt an toàn"
+          }
+        ],
+        "title": "SƠ ĐỒ LUỒNG AGENTIC RAG"
+      },
+      "voiceover": "Hãy tưởng tượng một trợ lý sự kiện dùng ây-giần-tích rác: Bước 1, nó tra cứu danh sách khách mời trong kho tài liệu nội bộ. Bước 2, nó gọi thêm công cụ xem thời tiết thực tế. Bước 3, lớp bảo vệ ga-rêu kiểm duyệt câu trả lời trước khi gửi cho người dùng.",
+      "duration_sec": 10.342
+    },
+    {
+      "duration_in_frames": 281,
+      "kicker": "KẾT THÚC TẬP 06",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Chúc mừng bạn đã nắm trọn lộ trình AI Agent!",
+      "order": 4,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn muốn series tiếp theo làm về chủ đề AI thực chiến nào?",
+        "episode_label": "HỌC AI EP.06 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Đi hết 6 tập này là bạn đã nắm trọn bức tranh từ eo-eo-em cơ bản đến ây-giần-tích rác thực chiến. Lưu lại cả xê-ri và pho-lâu niu-rồ xích-nồ để cùng bắt tay vào các dự án ây-ai tiếp theo nhé!",
+      "duration_sec": 8.356
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 06",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 6: Agentic RAG — Nâng cấp AI đọc dữ liệu riêng của bạn",
+  "topic": "AI Fundamentals • Agentic RAG",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

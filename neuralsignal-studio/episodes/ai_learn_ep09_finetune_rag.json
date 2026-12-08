@@ -1,0 +1,207 @@
+{
+  "id": "ai_learn_ep09_finetune_rag",
+  "title": "Học AI Tập 9: Fine-tuning vs RAG — Chọn sai là đốt tiền oan",
+  "subtitle": "Series Học Tập AI • Tập 09",
+  "channel": "Neural Signal",
+  "episode_number": 9,
+  "topic": "AI Fundamentals • Fine-tuning & RAG",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 36.841
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "bokeh_orbs",
+    "surface_effect": "bevel_emboss"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#CFE3B2",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#CFE3B2"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 09",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 212,
+      "on_screen_text": "ĐỪNG VỘI FINE-TUNE KHI CHƯA DÙNG RAG",
+      "voiceover": "Muốn ây-ai thuộc dữ liệu riêng của công ty, nhiều người hay nghĩ ngay đến phai-tiu-ning. Nhưng 90 phần trăm trường hợp, chọn phai-tiu-ning ngay từ đầu là đốt tiền oan.",
+      "visual_data": {
+        "title": "FINE-TUNING vs RAG:\nCHỌN CÁI NÀO?",
+        "highlight_words": [
+          "FINE-TUNING",
+          "RAG"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 6.864
+    },
+    {
+      "order": 2,
+      "scene_id": "compare_rag_ft",
+      "section_label": "So sánh",
+      "kicker": "01 / BẢN CHẤT KHÁC NHAU",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 265,
+      "on_screen_text": "RAG là tra sách mở, Fine-tuning là học thuộc lòng",
+      "voiceover": "Hãy hình dung đơn giản: Rác giống như cho ây-ai mang tài liệu vào phòng thi để tra cứu — cập nhật dữ liệu mới cực nhanh. Còn phai-tiu-ning là huấn luyện lại để đổi phong cách, giọng điệu hoặc hành vi chuyên sâu của mô hình.",
+      "visual_data": {
+        "left": {
+          "title": "RAG (Tra cứu)",
+          "image": "images/icon_workflow.svg",
+          "items": [
+            "Cập nhật kiến thức mới tức thì",
+            "Trích dẫn được nguồn tài liệu",
+            "Chi phí thấp, dễ triển khai"
+          ]
+        },
+        "right": {
+          "title": "Fine-tuning (Huấn luyện)",
+          "image": "images/icon_ai.svg",
+          "items": [
+            "Đổi phong cách, định dạng chuyên biệt",
+            "Học thuật ngữ hẹp của một ngành",
+            "Tốn dữ liệu sạch & chi phí GPU"
+          ]
+        },
+        "winner": "left"
+      },
+      "duration_sec": 8.491
+    },
+    {
+      "order": 3,
+      "scene_id": "decision_ladder",
+      "section_label": "Thứ tự tối ưu",
+      "kicker": "02 / LỘ TRÌNH TIẾT KIỆM",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 214,
+      "on_screen_text": "Prompt → RAG → Fine-tuning",
+      "voiceover": "Quy tắc chuẩn khi làm dự án ây-ai: luôn bắt đầu từ tối ưu prôm trước; cần dữ liệu riêng thì lắp thêm rác; chỉ khi nào cần ép hành vi cực kỳ đặc thù mới tính đến phai-tiu-ning.",
+      "visual_data": {
+        "title": "THỨ TỰ TỐI ƯU HỆ THỐNG AI",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Prompt Engineering",
+            "desc": "Nhanh nhất, rẻ nhất — giải quyết 60% bài toán"
+          },
+          {
+            "step": "02",
+            "title": "Bổ sung RAG",
+            "desc": "Cấp kiến thức nội bộ, cập nhật liên tục không cần train lại"
+          },
+          {
+            "step": "03",
+            "title": "Fine-tuning",
+            "desc": "Bước cuối cùng khi cần tối ưu tốc độ hoặc phong cách riêng"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 6.786
+    },
+    {
+      "scene_id": "rag_ft_diagram",
+      "section_label": "Sơ đồ chọn",
+      "kicker": "03 / QUY TRÌNH LỰA CHỌN",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_vector.svg",
+      "on_screen_text": "Khi nào RAG, khi nào Fine-tuning?",
+      "voiceover": "Nhìn sơ đồ quyết định: nếu thông tin thay đổi hằng ngày như bảng giá hay quy chế, hãy dùng rác. Chỉ phai-tiu-ning khi bạn cần ép ây-ai nói đúng phong cách hoặc giải bài chuyên ngành cực sâu.",
+      "visual_data": {
+        "title": "SƠ ĐỒ CHỌN RAG HAY FINE-TUNING",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "DỮ LIỆU MỚI",
+            "title": "Tài liệu đổi liên tục → Chọn RAG",
+            "desc": "Chỉ cần cập nhật file vào kho Vector, không cần train lại",
+            "code_pill": "Docs / PDF → Vector DB",
+            "image_src": "images/icon_database.svg"
+          },
+          {
+            "tag": "KỸ NĂNG",
+            "title": "Chuẩn giọng điệu / format → Fine-tune",
+            "desc": "Huấn luyện lại trọng số để model phản xạ tự nhiên hơn",
+            "code_pill": "LoRA / SFT Training",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "PRODUCTION",
+            "title": "Kết hợp cả hai khi scale lớn",
+            "desc": "Model đã Fine-tune + tra cứu kho RAG chuẩn xác",
+            "code_pill": "Accuracy + Real-time Data",
+            "image_src": "images/badge_trophy.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.418,
+      "duration_in_frames": 232
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 09",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 252,
+      "on_screen_text": "RAG cho kiến thức, Fine-tuning cho kỹ năng",
+      "voiceover": "Nhớ gọn một câu: Rác để cấp kiến thức, phai-tiu-ning để rèn kỹ năng. Pho-lâu niu-rồ xích-nồ để đón xem Tập 10 về chạy ây-ai lô-cồ ngay trên máy cá nhân nhé!",
+      "visual_data": {
+        "cta_text": "Dự án của bạn đang cần RAG hay Fine-tuning?",
+        "episode_label": "HỌC AI EP.09 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.282
+    }
+  ]
+}

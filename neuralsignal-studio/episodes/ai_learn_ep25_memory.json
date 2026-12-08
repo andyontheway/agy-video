@@ -1,0 +1,190 @@
+{
+  "id": "ai_learn_ep25_memory",
+  "title": "Học AI Tập 25: AI Memory — Làm sao để AI nhớ bạn qua nhiều tháng?",
+  "subtitle": "Series Học Tập AI • Tập 25",
+  "channel": "Neural Signal",
+  "episode_number": 25,
+  "topic": "AI Fundamentals • Agent Memory",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 35.967
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "bokeh_orbs",
+    "surface_effect": "bevel_emboss"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#CFE3B2",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#CFE3B2"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 25",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 222,
+      "on_screen_text": "TẠI SAO MỞ CHAT MỚI LÀ AI QUÊN SẠCH BẠN?",
+      "voiceover": "Bản chất eo-eo-em không hề có trí nhớ, mỗi lần bạn gửi tin nhắn là nó đọc lại từ đầu. Vậy làm sao các trợ lý ây-ai xịn vẫn nhớ sở thích và dự án của bạn qua nhiều tháng?",
+      "visual_data": {
+        "title": "AI MEMORY:\nBỘ NHỚ CỦA AI AGENT",
+        "highlight_words": [
+          "AI MEMORY",
+          "BỘ NHỚ"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 7.197
+    },
+    {
+      "order": 2,
+      "scene_id": "three_memory_types",
+      "section_label": "3 Tầng bộ nhớ",
+      "kicker": "01 / 3 TẦNG TRÍ NHỚ",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 281,
+      "on_screen_text": "Ngắn hạn • Dài hạn • Trí nhớ quy trình",
+      "voiceover": "Một ây-giần thông minh thường chia trí nhớ thành 3 tầng: bộ nhớ ngắn hạn nằm trong cửa sổ ngữ cảnh của phiên chát hiện tại; bộ nhớ dài hạn lưu thông tin cá nhân vào đa-ta-bây; và bộ nhớ quy trình ghi lại những bài học đã từng sửa sai.",
+      "visual_data": {
+        "title": "3 TẦNG BỘ NHỚ CỦA AI AGENT",
+        "items": [
+          "01. Short-term: Lịch sử cuộc trò chuyện đang diễn ra (Context Window)",
+          "02. Long-term: Hồ sơ, sở thích, dự án lưu trong Vector DB / File",
+          "03. Procedural: Quy tắc và kinh nghiệm rút ra từ các lần chạy trước"
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 9.023
+    },
+    {
+      "order": 3,
+      "scene_id": "memory_flow",
+      "section_label": "Cách hoạt động",
+      "kicker": "02 / LỌC & NẠP THÔNG MINH",
+      "template": "step_flow",
+      "sfx": "whoosh",
+      "duration_in_frames": 221,
+      "on_screen_text": "Tóm tắt ý chính → Lưu kho → Gọi ra khi cần",
+      "voiceover": "Thay vì nhồi toàn bộ lịch sử cũ gây tốn tô-kần, hệ thống sẽ tự động tóm tắt các thông tin quan trọng nhất sau mỗi buổi làm việc, lưu vào kho và chỉ rút ra đúng mảnh ký ức liên quan cho câu hỏi mới.",
+      "visual_data": {
+        "title": "QUY TRÌNH LƯU & GỌI KÝ ỨC",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Trích xuất (Extract)",
+            "desc": "Lọc ra thông tin quan trọng cần nhớ sau cuộc hội thoại"
+          },
+          {
+            "step": "02",
+            "title": "Cập nhật kho (Store)",
+            "desc": "Lưu mới hoặc ghi đè nếu thông tin cũ đã thay đổi"
+          },
+          {
+            "step": "03",
+            "title": "Truy xuất (Retrieve)",
+            "desc": "Chỉ nạp đúng ký ức liên quan vào System Prompt khi cần"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 7.031
+    },
+    {
+      "scene_id": "memory_loop",
+      "section_label": "Vòng trí nhớ",
+      "kicker": "03 / VÒNG LẶP AI MEMORY",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Trích xuất Fact → Lưu Vector → Nhớ qua nhiều tháng",
+      "voiceover": "Cách ây-ai nhớ bạn lâu dài hoạt động theo chu trình khép kín: kết thúc cuộc trò chuyện nó trích rút thói quen quan trọng lưu vào kho, và tự nạp lại ngay khi bạn mở hộp thoại mới.",
+      "visual_data": {
+        "title": "VÒNG LẶP TRÍ NHỚ DÀI HẠN CỦA AGENT",
+        "layout": "loop_cycle",
+        "loop_label": "↺ CÀNG DÙNG LÂU AGENT CÀNG HIỂU ĐÚNG GU CỦA BẠN",
+        "nodes": [
+          {
+            "tag": "01 EXTRACT",
+            "title": "Trích xuất sự kiện & sở thích",
+            "desc": "Rút gọn thông tin đắt giá: nghề nghiệp, phong cách, mục tiêu"
+          },
+          {
+            "tag": "02 STORE",
+            "title": "Lưu vào Episodic Vector Store",
+            "desc": "Cập nhật hoặc ghi đè ký ức cũ nếu người dùng thay đổi ý"
+          },
+          {
+            "tag": "03 RECALL",
+            "title": "Tự nạp vào phiên chat mới",
+            "desc": "Truy xuất ký ức liên quan chèn vào System Prompt tức thì"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.389,
+      "duration_in_frames": 202
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 25",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 223,
+      "on_screen_text": "Tập 26: Theo dõi và gỡ lỗi AI Agent (Observability)",
+      "voiceover": "Có bộ nhớ tốt, ây-ai mới thực sự trở thành cộng sự hiểu bạn thay vì một người lạ. Pho-lâu niu-rồ xích-nồ để đón xem Tập 26 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có thích AI tự nhớ thói quen làm việc của mình không?",
+        "episode_label": "HỌC AI EP.25 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.328
+    }
+  ]
+}

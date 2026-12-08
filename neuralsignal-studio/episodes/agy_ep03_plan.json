@@ -1,0 +1,236 @@
+{
+  "id": "agy_ep03_plan",
+  "title": "Antigravity Tập 3: Lệnh /plan — Chốt bản vẽ trước khi code",
+  "subtitle": "Series Antigravity • Tập 03",
+  "channel": "Neural Signal",
+  "episode_number": 3,
+  "topic": "Antigravity • /plan",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 48.467
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 03",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 281,
+      "on_screen_text": "ĐỪNG BAO GIỜ CHO AI CODE KHI CHƯA CÓ BẢN VẼ!",
+      "voiceover": "Sai lầm đắt giá nhất khi code bằng ây-ai là bấm cho nó sửa file ngay từ câu lệnh đầu tiên. Kết quả là càng sửa càng nát, vá chỗ này lại thủng chỗ kia! Muốn code sạch như kỹ sư xịn, hãy luôn chạy xờ-lát pờ-len trước.",
+      "visual_data": {
+        "title": "LỆNH /PLAN:\nVẼ TRƯỚC, CODE SAU",
+        "highlight_words": [
+          "/PLAN",
+          "VẼ TRƯỚC"
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 9.155
+    },
+    {
+      "scene_id": "why_plan_first",
+      "section_label": "Tư duy kiến trúc",
+      "kicker": "01 / BẪY 'VIBE CODING' MÙ QUÁNG",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/badge_warning.svg",
+      "on_screen_text": "Nhảy vào sửa code ngay vs Lập Plan trước",
+      "voiceover": "Nếu cho ây-giần code ngay, nó mới đọc lướt hai file đầu đã vội viết hàm mới, dễ trùng lặp logic có sẵn. Ngược lại, chế độ lập kế hoạch ép ây-giần đọc đủ toàn bộ ngữ cảnh liên quan rồi mới đề xuất phương án.",
+      "visual_data": {
+        "left": {
+          "title": "Code ngay (Rất dễ hỏng)",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Đọc thiếu file dẫn tới viết trùng logic",
+            "Sửa dở dang rồi phát hiện sai kiến trúc",
+            "Tốn gấp 3 lần token để sửa qua sửa lại"
+          ]
+        },
+        "right": {
+          "title": "Chạy /plan trước",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Đọc rà soát toàn bộ module liên quan",
+            "Hiện rõ danh sách file sẽ chạm vào",
+            "Bạn duyệt đúng ý rồi mới chạy 1 phát ăn ngay"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 8.627,
+      "duration_in_frames": 269
+    },
+    {
+      "order": 3,
+      "scene_id": "plan_flow",
+      "section_label": "Quy trình /plan",
+      "kicker": "01 / 3 BƯỚC AN TOÀN",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 235,
+      "on_screen_text": "Liệt kê file cần sửa → Bạn duyệt → Mới bắt đầu code",
+      "voiceover": "Khi dùng xờ-lát pờ-len, ây-giần sẽ chỉ đọc dự án và xuất ra bản kế hoạch gồm danh sách file sẽ sửa, cấu trúc hàm mới và rủi ro có thể gặp. Bạn đọc duyệt xong rồi mới bấm cho chạy.",
+      "visual_data": {
+        "title": "QUY TRÌNH CHẠY /PLAN",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Phân tích (Read-only)",
+            "desc": "Agent đọc cấu trúc dự án mà không tự ý sửa bất kỳ file nào"
+          },
+          {
+            "step": "02",
+            "title": "Xuất bản kế hoạch",
+            "desc": "Liệt kê rõ từng file sẽ tạo, sửa và luồng dữ liệu"
+          },
+          {
+            "step": "03",
+            "title": "Duyệt & Thực thi",
+            "desc": "Chỉnh lại điểm chưa hợp lý rồi mới cho Agent bắt tay viết code"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.506
+    },
+    {
+      "scene_id": "plan_diagram",
+      "section_label": "Chu trình Plan",
+      "kicker": "03 / BÊN TRONG CHẾ ĐỘ /PLAN",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Đọc chỉ mục → Lập bảng thay đổi → Chờ bạn bấm Proceed",
+      "voiceover": "Khi nhận xờ-lát pờ-len, an-ti-gờ-ra-vi-ti tự khóa quyền ghi file, chỉ chạy ở chế độ đọc để lập bản vẽ kỹ thuật gồm kiến trúc dữ liệu, các cạnh biên rủi ro và bộ kiểm thử. Chỉ khi bạn gật đầu duyệt, nó mới bắt đầu viết cốt.",
+      "visual_data": {
+        "title": "QUY TRÌNH READ-ONLY → APPROVE",
+        "layout": "loop_cycle",
+        "loop_label": "↺ SỬA BẢN VẼ TRÊN GIẤY RẺ HƠN SỬA CODE GẤP 10 LẦN",
+        "nodes": [
+          {
+            "tag": "01 READ-ONLY",
+            "title": "Khảo sát toàn bộ repo",
+            "desc": "Không chạm bất kỳ file nào trong giai đoạn đọc hiểu"
+          },
+          {
+            "tag": "02 ARTIFACT",
+            "title": "Xuất Bản Kế Hoạch chi tiết",
+            "desc": "Liệt kê rõ file sửa, API thay đổi và rủi ro"
+          },
+          {
+            "tag": "03 PROCEED",
+            "title": "Bạn duyệt → Thực thi chuẩn",
+            "desc": "Chốt đúng thiết kế mới bắt đầu sửa code & chạy test"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 9.155,
+      "duration_in_frames": 285
+    },
+    {
+      "scene_id": "plan_terminal",
+      "section_label": "Mẫu câu lệnh",
+      "kicker": "04 / MẸO ĐỌC PLAN TRONG 30 GIÂY",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Kiểm tra đúng 3 mục này trước khi bấm duyệt",
+      "voiceover": "Khi đọc bản kế hoạch ây-giần gửi ra, bạn chỉ cần soi nhanh 3 điểm: danh sách file bị sửa có đúng phạm vi không, có tận dụng lại hàm cũ chưa, và đã có bước chạy kiểm thử cuối cùng chưa.",
+      "visual_data": {
+        "window_title": "PLAN_CHECKLIST // 30_SEC_AUDIT",
+        "blocks": [
+          {
+            "tag": "1. PHẠM VI",
+            "color": "#7DD3FC",
+            "text": "Danh sách [MODIFY] / [NEW] có đụng nhầm module khác?"
+          },
+          {
+            "tag": "2. TÁI SỬ DỤNG",
+            "color": "#A7F3D0",
+            "text": "Đã tái sử dụng helper có sẵn hay viết lặp lại?"
+          },
+          {
+            "tag": "3. VERIFY",
+            "color": "#FDE68A",
+            "text": "Kế hoạch đã ghi rõ lệnh chạy test & build xác nhận?"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 7.041,
+      "duration_in_frames": 221
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 03",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 243,
+      "on_screen_text": "Tập 4: Lệnh /clear — Bí kíp tiết kiệm quota cực mạnh",
+      "voiceover": "Bỏ ra 30 giây duyệt bản vẽ giúp bạn tiết kiệm cả tiếng đồng hồ sửa lỗi về sau. Đón xem Tập 4 về lệnh xờ-lát cờ-lia để tiết kiệm tới 70 phần trăm hạn mức nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có hay duyệt kế hoạch trước khi cho AI sửa code không?",
+        "episode_label": "ANTIGRAVITY EP.03 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.983
+    }
+  ]
+}

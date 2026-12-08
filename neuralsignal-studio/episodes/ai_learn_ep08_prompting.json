@@ -1,0 +1,207 @@
+{
+  "id": "ai_learn_ep08_prompting",
+  "title": "Học AI Tập 8: Few-Shot & Chain-of-Thought — Ép AI suy nghĩ sâu hơn",
+  "subtitle": "Series Học Tập AI • Tập 08",
+  "channel": "Neural Signal",
+  "episode_number": 8,
+  "topic": "AI Fundamentals • Prompting",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 32.25
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "tactile_paper",
+    "surface_effect": "satin"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "film_grain",
+    "intensity": 0.25,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 08",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 164,
+      "on_screen_text": "2 KỸ THUẬT PROMPT TĂNG ĐỘ CHÍNH XÁC TỨC THÌ",
+      "voiceover": "Cùng một mô hình ây-ai, nhưng chỉ cần đổi cách viết lệnh bằng 2 kỹ thuật phiu-sót và trên-ợp-thót, độ chính xác có thể tăng vọt ngay lập tức.",
+      "visual_data": {
+        "title": "FEW-SHOT &\nCHAIN-OF-THOUGHT",
+        "highlight_words": [
+          "FEW-SHOT",
+          "CHAIN-OF-THOUGHT"
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 5.257
+    },
+    {
+      "order": 2,
+      "scene_id": "prompt_techniques",
+      "section_label": "Kỹ thuật mẫu",
+      "kicker": "01 / CẤU TRÚC LỆNH",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 227,
+      "on_screen_text": "Đưa ví dụ mẫu + Bắt giải thích từng bước",
+      "voiceover": "Phiu-sót nghĩa là đưa sẵn 2 đến 3 ví dụ mẫu để ây-ai bắt chước đúng giọng văn và cấu trúc. Còn trên-ợp-thót là yêu cầu ây-ai suy luận từng bước trước khi chốt đáp án cuối cùng.",
+      "visual_data": {
+        "window_title": "ADVANCED_PROMPT // PATTERN",
+        "blocks": [
+          {
+            "tag": "FEW-SHOT",
+            "color": "#CFE3B2",
+            "text": "Đưa 2–3 cặp Input → Output mẫu để AI học đúng khuôn"
+          },
+          {
+            "tag": "COT",
+            "color": "#F6D6B8",
+            "text": "Thêm câu: 'Hãy phân tích từng bước trước khi kết luận'"
+          },
+          {
+            "tag": "RESULT",
+            "color": "#D0683A",
+            "text": "Giảm mạnh lỗi suy luận logic và sai định dạng"
+          }
+        ]
+      },
+      "duration_sec": 7.231
+    },
+    {
+      "order": 3,
+      "scene_id": "accuracy_chart",
+      "section_label": "Biểu đồ hiệu quả",
+      "kicker": "02 / MỨC ĐỘ CẢI THIỆN",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "duration_in_frames": 186,
+      "on_screen_text": "Kết hợp cả 2 cho kết quả ổn định nhất",
+      "voiceover": "Thay vì hỏi trống không dễ bị đoán bừa, việc kết hợp cả ví dụ mẫu lẫn yêu cầu suy luận từng bước giúp ây-ai xử lý tốt các bài toán khó và dữ liệu phức tạp.",
+      "visual_data": {
+        "title": "ĐỘ ỔN ĐỊNH ĐẦU RA THEO KỸ THUẬT",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Zero-Shot (Hỏi thẳng)",
+            "value": 45,
+            "color": "#CBD5E1"
+          },
+          {
+            "label": "Few-Shot (Có ví dụ)",
+            "value": 75,
+            "color": "#F6D6B8"
+          },
+          {
+            "label": "Few-Shot + CoT",
+            "value": 92,
+            "color": "#D0683A"
+          }
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 5.879
+    },
+    {
+      "scene_id": "cot_diagram",
+      "section_label": "Sơ đồ suy luận",
+      "kicker": "03 / CƠ CHẾ CHAIN-OF-THOUGHT",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_ai.svg",
+      "on_screen_text": "Từ đoán bừa → Suy luận có bước nháp",
+      "voiceover": "Trên sơ đồ này bạn sẽ thấy rõ: nếu hỏi thẳng, ây-ai nhảy thẳng tới đáp án nên dễ sai. Còn với trên-ợp-thót, nó tự tạo phần nháp phân tích từng bước rồi mới chốt câu trả lời chuẩn nhất.",
+      "visual_data": {
+        "title": "SƠ ĐỒ: FEW-SHOT + CHAIN-OF-THOUGHT",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "BƯỚC 1",
+            "title": "Nạp 2–3 ví dụ mẫu",
+            "desc": "Định hình chuẩn giọng văn & format JSON đầu ra",
+            "code_pill": "Input Mẫu → Output Mẫu",
+            "image_src": "images/icon_code.svg"
+          },
+          {
+            "tag": "BƯỚC 2",
+            "title": "Sinh nháp tư duy (CoT)",
+            "desc": "Tự tách bài toán lớn thành từng phép tính nhỏ",
+            "code_pill": "<thinking> Bước 1 → Bước 2...",
+            "image_src": "images/icon_ai.svg"
+          },
+          {
+            "tag": "BƯỚC 3",
+            "title": "Chốt đáp án độ tin cậy cao",
+            "desc": "Độ ổn định vọt từ 45% lên 92% với bài toán logic",
+            "code_pill": "Accuracy: 45% → 92%",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.608,
+      "duration_in_frames": 239
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 08",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 222,
+      "on_screen_text": "Thử ngay trong câu lệnh tiếp theo của bạn",
+      "voiceover": "Lần tới khi giao việc khó cho ây-ai, đừng quên đưa ví dụ mẫu và bắt nó nghĩ từng bước nhé. Pho-lâu niu-rồ xích-nồ để sang Tập 9!",
+      "visual_data": {
+        "cta_text": "Bạn đã từng dùng kỹ thuật Few-Shot chưa?",
+        "episode_label": "HỌC AI EP.08 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.273
+    }
+  ]
+}

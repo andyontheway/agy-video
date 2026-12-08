@@ -1,0 +1,201 @@
+{
+  "id": "ai_learn_ep23_coding_agents",
+  "title": "Học AI Tập 23: Dùng AI Coding Agent sao cho không bị nát code?",
+  "subtitle": "Series Học Tập AI • Tập 23",
+  "channel": "Neural Signal",
+  "episode_number": 23,
+  "topic": "AI Fundamentals • Coding Agents",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 33.84
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#0D0B14",
+    "surface": "#171324",
+    "surface_alt": "#211C33",
+    "accent": "#A78BFA",
+    "accent_soft": "#C4B5FD",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glow"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#A78BFA",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#A78BFA"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 23",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 191,
+      "on_screen_text": "VIBE CODING QUÁ ĐÀ RẤT DỄ NÁT DỰ ÁN",
+      "voiceover": "Nhờ ây-ai viết cốt cực nhanh, nhưng càng sửa càng đẻ thêm lỗi mới? Để làm chủ ây-ai cốt-đing ây-giần, bạn cần đúng quy trình 3 bước này.",
+      "visual_data": {
+        "title": "DÙNG AI CODING AGENT\nKHÔNG BỊ NÁT CODE",
+        "highlight_words": [
+          "CODING AGENT",
+          "NÁT CODE"
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 6.144
+    },
+    {
+      "order": 2,
+      "scene_id": "coding_workflow",
+      "section_label": "Quy trình 3 bước",
+      "kicker": "01 / QUY TRÌNH CHUẨN",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 295,
+      "on_screen_text": "Lập kế hoạch → Chia nhỏ việc → Lưu Git liên tục",
+      "voiceover": "Bước 1, luôn bắt ây-ai viết bản kế hoạch trước khi đụng vào file cốt. Bước 2, chỉ giao từng tính năng nhỏ một thay vì kêu làm cả app trong một lệnh. Bước 3, chốt gít cơm-mít sau mỗi lần chạy ngon để lỡ lỗi còn quay lại được ngay.",
+      "visual_data": {
+        "title": "3 BƯỚC CODE CÙNG AI AN TOÀN",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Plan trước, Code sau",
+            "desc": "Chốt kiến trúc và danh sách file cần sửa trước khi cho AI viết code"
+          },
+          {
+            "step": "02",
+            "title": "Chia nhỏ từng tác vụ",
+            "desc": "Làm xong và test kỹ từng tính năng nhỏ rồi mới sang bước tiếp"
+          },
+          {
+            "step": "03",
+            "title": "Dùng Git Commit thường xuyên",
+            "desc": "Lưu mốc an toàn liên tục để quay lui trong 1 giây nếu AI sửa hỏng"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 9.522
+    },
+    {
+      "order": 3,
+      "scene_id": "rules_file",
+      "section_label": "File quy tắc",
+      "kicker": "02 / BÍ KÍP RULES FILE",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 183,
+      "on_screen_text": "Tạo file quy tắc dự án để AI không quên luật",
+      "voiceover": "Mẹo quan trọng nhất: tạo một file quy tắc ngay thư mục gốc ghi rõ công nghệ đang dùng, quy ước đặt tên và những file cấm đụng vào để ây-ai luôn tuân thủ.",
+      "visual_data": {
+        "window_title": "PROJECT_RULES.MD // AGENT",
+        "blocks": [
+          {
+            "tag": "STACK",
+            "color": "#67E8F9",
+            "text": "Dùng SwiftUI + Remotion, không tự ý cài thêm thư viện lạ"
+          },
+          {
+            "tag": "STYLE",
+            "color": "#FDE68A",
+            "text": "Giữ nguyên cấu trúc thư mục và tên biến tiếng Anh rõ ràng"
+          },
+          {
+            "tag": "TEST",
+            "color": "#F87171",
+            "text": "Luôn chạy build kiểm tra lỗi sau mỗi lần chỉnh sửa"
+          }
+        ]
+      },
+      "duration_sec": 5.767
+    },
+    {
+      "scene_id": "coding_loop",
+      "section_label": "Vòng lặp Dev",
+      "kicker": "03 / VÒNG LẶP CODING AGENT",
+      "template": "diagram_flow",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Plan → Edit nhỏ → Chạy Test → Git Commit",
+      "voiceover": "Đây là vòng lặp chuẩn của các lập trình viên dùng ây-giần giỏi nhất: chốt kế hoạch trước, sửa gọn từng mô-đun, bắt buộc chạy tét tự động rồi mới lưu gít cho từng bước.",
+      "visual_data": {
+        "title": "VÒNG LẶP LÀM VIỆC VỚI CODING AGENT",
+        "layout": "loop_cycle",
+        "loop_label": "↺ BẠN LÀ KIẾN TRÚC SƯ — AGENT LÀ THỢ THI CÔNG",
+        "nodes": [
+          {
+            "tag": "01 PLAN",
+            "title": "Đọc Rule & Lập Plan ngắn",
+            "desc": "Đọc file .cursorrules / AGENTS.md trước khi đụng code"
+          },
+          {
+            "tag": "02 BUILD",
+            "title": "Sửa từng file & Scope nhỏ",
+            "desc": "Tránh để AI sửa 20 file một lúc gây vỡ cấu trúc"
+          },
+          {
+            "tag": "03 VERIFY",
+            "title": "Chạy Test + Review Git Diff",
+            "desc": "Xanh toàn bộ build/test mới git commit sang bước kế tiếp"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.056,
+      "duration_in_frames": 192
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 23",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 224,
+      "on_screen_text": "Bạn là kiến trúc sư, AI là thợ thi công",
+      "voiceover": "Hãy đóng vai kiến trúc sư kiểm soát bản vẽ, còn ây-ai là người thi công siêu tốc. Pho-lâu niu-rồ xích-nồ để đón xem Tập 24 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đang dùng công cụ AI nào để viết code?",
+        "episode_label": "HỌC AI EP.23 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.352
+    }
+  ]
+}

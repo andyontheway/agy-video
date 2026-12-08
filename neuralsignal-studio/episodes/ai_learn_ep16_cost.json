@@ -1,0 +1,196 @@
+{
+  "id": "ai_learn_ep16_cost",
+  "title": "Học AI Tập 16: 3 cách giảm 70% chi phí API AI khi chạy thực tế",
+  "subtitle": "Series Học Tập AI • Tập 16",
+  "channel": "Neural Signal",
+  "episode_number": 16,
+  "topic": "AI Fundamentals • Cost Optimization",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 39.415
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "satin_waves",
+    "surface_effect": "neumorphism"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#CFE3B2",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#CFE3B2"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 16",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 211,
+      "on_screen_text": "CHẠY APP AI BỊ ĐỐT TIỀN API? ĐÂY LÀ CÁCH CẮT GIẢM",
+      "voiceover": "Xây app ây-ai lúc test thì rẻ, nhưng khi có người dùng thật hóa đơn ây-pi-ai lại nhảy vọt? Áp dụng ngay 3 kỹ thuật này để cắt giảm tới 70 phần trăm chi phí.",
+      "visual_data": {
+        "title": "GIẢM 70% CHI PHÍ API AI\nBẰNG 3 KỸ THUẬT",
+        "highlight_words": [
+          "GIẢM 70%",
+          "CHI PHÍ API"
+        ]
+      },
+      "media_src": "images/icon_money.svg",
+      "duration_sec": 6.82
+    },
+    {
+      "order": 2,
+      "scene_id": "three_cost_tricks",
+      "section_label": "3 Kỹ thuật tiết kiệm",
+      "kicker": "01 / TỐI ƯU HỆ THỐNG",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 382,
+      "on_screen_text": "Model Routing • Prompt Caching • Batch API",
+      "voiceover": "Một là mô-đồ rao-ting: việc dễ đẩy sang mô hình nhỏ giá rẻ, việc khó mới gọi mô hình lớn. Hai là prôm két-ching: lưu đệm phần tài liệu lặp lại để giảm tới 90 phần trăm giá tô-kần đầu vào. Ba là bát ây-pi-ai: gom các tác vụ không cần gấp chạy hàng loạt với giá rẻ một nửa.",
+      "visual_data": {
+        "title": "3 KỸ THUẬT CẮT GIẢM HÓA ĐƠN AI",
+        "items": [
+          "01. Model Routing: Việc nhẹ dùng model nhỏ, việc khó mới gọi model lớn",
+          "02. Prompt Caching: Lưu đệm ngữ cảnh lặp lại, giảm tới 90% phí Input",
+          "03. Batch API: Gom tác vụ chạy nền không cần gấp để giảm 50% chi phí"
+        ]
+      },
+      "media_src": "images/icon_money.svg",
+      "duration_sec": 12.412
+    },
+    {
+      "order": 3,
+      "scene_id": "cost_chart",
+      "section_label": "Biểu đồ chi phí",
+      "kicker": "02 / SO SÁNH CHI PHÍ",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "duration_in_frames": 174,
+      "on_screen_text": "Tối ưu kiến trúc giúp tiết kiệm cực lớn",
+      "voiceover": "Chỉ cần kết hợp phân luồng mô hình và lưu đệm prôm, hóa đơn hàng tháng của bạn có thể giảm xuống chỉ còn chưa đầy một phần ba mà chất lượng vẫn giữ nguyên.",
+      "visual_data": {
+        "title": "CHI PHÍ API TƯƠNG ĐỐI (%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Gọi 1 Model lớn cho mọi việc",
+            "value": 100,
+            "color": "#CBD5E1"
+          },
+          {
+            "label": "Có Model Routing",
+            "value": 45,
+            "color": "#F6D6B8"
+          },
+          {
+            "label": "Routing + Caching",
+            "value": 25,
+            "color": "#D0683A"
+          }
+        ]
+      },
+      "media_src": "images/icon_cloud.svg",
+      "duration_sec": 5.458
+    },
+    {
+      "scene_id": "cost_diagram",
+      "section_label": "Sơ đồ tối ưu",
+      "kicker": "03 / KIẾN TRÚC GIẢM 70% CHI PHÍ",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_money.svg",
+      "on_screen_text": "Router + Cache + Batch API",
+      "voiceover": "Đây là kiến trúc tối ưu chi phí hoàn chỉnh: bộ điều hướng đẩy câu hỏi dễ sang mô hình siêu rẻ kèm lưu đệm prôm, chỉ câu khó mới gọi mô hình lớn, còn việc không gấp thì gom chạy bát về đêm.",
+      "visual_data": {
+        "title": "KIẾN TRÚC CẮT GIẢM 70% HÓA ĐƠN API",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "ROUTER",
+            "title": "Phân loại độ khó câu hỏi",
+            "desc": "Tác vụ đơn giản chuyển qua model Mini giá rẻ hơn 10 lần",
+            "code_pill": "Easy → Flash/Mini | Hard → Pro",
+            "image_src": "images/icon_workflow.svg"
+          },
+          {
+            "tag": "CACHE",
+            "title": "Prompt Caching tái sử dụng",
+            "desc": "Không trả tiền đọc lại phần System Prompt & tài liệu lặp lại",
+            "code_pill": "Cached Tokens: -75% Cost",
+            "image_src": "images/icon_database.svg"
+          },
+          {
+            "tag": "BATCH",
+            "title": "Gom tác vụ nền chạy Batch API",
+            "desc": "Xử lý bất đồng bộ cho báo cáo, tóm tắt để giảm ngay 50%",
+            "code_pill": "Batch Queue: -50% Price",
+            "image_src": "images/icon_money.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.099,
+      "duration_in_frames": 223
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 16",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 262,
+      "on_screen_text": "Chúc mừng bạn đã đi trọn 16 tập Học Tập AI!",
+      "voiceover": "Vậy là bạn đã nắm trọn 16 tập kiến thức ây-ai từ nền móng đến triển khai thực tế. Lưu lại cả xê-ri và pho-lâu niu-rồ xích-nồ để đón chờ những dự án thực chiến tiếp theo nhé!",
+      "visual_data": {
+        "cta_text": "Bạn thấy tập nào trong 16 tập hữu ích nhất?",
+        "episode_label": "HỌC AI EP.16 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.625
+    }
+  ]
+}

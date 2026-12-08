@@ -1,0 +1,211 @@
+{
+  "id": "agy_ep06_review",
+  "title": "Antigravity Tập 6: Lệnh /review — Bắt AI tự bắt lỗi code",
+  "subtitle": "Series Antigravity • Tập 06",
+  "channel": "Neural Signal",
+  "episode_number": 6,
+  "topic": "Antigravity • /review",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 44.819
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 06",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 249,
+      "on_screen_text": "CODE AI VIẾT XONG ĐỪNG COMMIT VỘI — HÃY /REVIEW!",
+      "voiceover": "Tự tin bấm lưu cốt do ây-ai vừa viết xong, nhưng chạy lên lại dính lỗi bảo mật hoặc rò rỉ bộ nhớ ngầm? Đừng tin 100 phần trăm vào lượt cốt đầu tiên — hãy bắt nó tự soi lại mình bằng lệnh xờ-lát ri-viu!",
+      "visual_data": {
+        "title": "LỆNH /REVIEW:\nKIỂM DUYỆT CODE TỰ ĐỘNG",
+        "highlight_words": [
+          "/REVIEW",
+          "KIỂM DUYỆT"
+        ]
+      },
+      "media_src": "images/icon_security.svg",
+      "duration_sec": 8.084
+    },
+    {
+      "scene_id": "why_ai_misses_bugs",
+      "section_label": "Điểm mù của AI",
+      "kicker": "01 / TẠI SAO AI VIẾT CODE DỄ SÓT LỖI?",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_ai.svg",
+      "on_screen_text": "Cùng 1 AI, nhưng đổi vai Reviewer sẽ soi kỹ gấp 3 lần",
+      "voiceover": "Khi đóng vai người viết cốt, mô hình chỉ tập trung hoàn thành tính năng chạy được là xong. Nhưng khi đổi góc nhìn sang kỹ sư kiểm duyệt bằng xờ-lát ri-viu, nó tự động đặt câu hỏi ngược để tìm ra các lỗ hổng biên.",
+      "visual_data": {
+        "left": {
+          "title": "Lúc viết Code (Builder)",
+          "image": "images/icon_code.svg",
+          "items": [
+            "Ưu tiên chạy được happy path nhanh nhất",
+            "Dễ bỏ qua trường hợp rỗng, null hoặc lỗi mạng",
+            "Có thể để sót đoạn code thử nghiệm thừa"
+          ]
+        },
+        "right": {
+          "title": "Lúc chạy /review (Auditor)",
+          "image": "images/icon_security.svg",
+          "items": [
+            "Soi từng dòng Git Diff thay đổi",
+            "Tìm race condition, SQL/XSS và memory leak",
+            "Chấm điểm mức độ nghiêm trọng trước khi merge"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 7.993,
+      "duration_in_frames": 250
+    },
+    {
+      "order": 3,
+      "scene_id": "review_checklist",
+      "section_label": "3 thứ /review kiểm tra",
+      "kicker": "01 / SOI LỖI TOÀN DIỆN",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 227,
+      "on_screen_text": "Soi Logic • Bảo mật • Hiệu năng trước khi Commit",
+      "voiceover": "Khi gọi xờ-lát ri-viu, ây-giần sẽ đổi vai sang kỹ sư kiểm duyệt khó tính, rà soát toàn bộ đoạn cốt vừa thay đổi để chỉ ra lỗi lô-gíc ẩn, lỗ hổng bảo mật và các đoạn cốt thừa cần dọn.",
+      "visual_data": {
+        "title": "3 THỨ /REVIEW TỰ ĐỘNG SOI",
+        "items": [
+          "Logic & Edge Cases: Bắt các trường hợp dữ liệu rỗng dễ gây crash",
+          "Bảo mật: Cảnh báo lộ API Key hoặc xử lý input thiếu an toàn",
+          "Hiệu năng: Phát hiện vòng lặp thừa, gọi API lặp không cần thiết"
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 7.231
+    },
+    {
+      "scene_id": "review_diff",
+      "section_label": "Ví dụ bắt lỗi",
+      "kicker": "04 / LỖI THẬT ĐƯỢC /REVIEW PHÁT HIỆN",
+      "template": "code_diff",
+      "sfx": "swoosh_fast",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Bắt ngay lỗi quên kiểm tra quyền & rò rỉ dữ liệu",
+      "voiceover": "Ví dụ rất thường gặp: ây-ai viết hàm xóa bài viết nhưng quên kiểm tra xem người bấm có phải chủ bài viết hay không. Chạy xờ-lát ri-viu một phát là lộ ra ngay lỗ hổng nghiêm trọng này.",
+      "visual_data": {
+        "title": "VÍ DỤ /REVIEW BẮT LỖI BẢO MẬT",
+        "before_label": "CODE VỪA SINH (CÓ LỖI)",
+        "before_text": "deletePost(req.params.id);\n// LỖI P0: Chưa kiểm tra req.user.id == post.authorId!",
+        "after_label": "SAU KHI CHẠY /REVIEW",
+        "after_text": "if (post.authorId !== req.user.id) return 403;\ndeletePost(post.id); // An toàn chuẩn AuthZ"
+      },
+      "order": 4,
+      "duration_sec": 7.187,
+      "duration_in_frames": 225
+    },
+    {
+      "scene_id": "review_diagram",
+      "section_label": "Quy trình soi code",
+      "kicker": "03 / 4 TẦNG KIỂM TRA CỦA /REVIEW",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/badge_check.svg",
+      "on_screen_text": "Soi Git Diff → Bắt bug ẩn → Đề xuất bản vá gọn",
+      "voiceover": "Quy trình kiểm duyệt của an-ti-gờ-ra-vi-ti đi từ kiểm tra tính đúng đắn lô-gíc, tới bảo mật đầu vào, hiệu năng vòng lặp và cuối cùng là mức độ dễ đọc của mã nguồn, phân loại rõ lỗi nào bắt buộc sửa ngay.",
+      "visual_data": {
+        "title": "VÒNG KIỂM ĐỊNH CHÉO TRƯỚC COMMIT",
+        "layout": "loop_cycle",
+        "loop_label": "↺ TỰ PHẢN BIỆN CHÉO TRƯỚC KHI ĐẨY CODE LÊN PRODUCTION",
+        "nodes": [
+          {
+            "tag": "01 DIFF",
+            "title": "Đọc toàn bộ thay đổi chưa commit",
+            "desc": "Đối chiếu hành vi mới với hợp đồng API & hàm gọi cũ"
+          },
+          {
+            "tag": "02 AUDIT",
+            "title": "Quét Logic • Bảo mật • Hiệu năng",
+            "desc": "Tìm edge-case sập app, lỗ hổng quyền và N+1 query"
+          },
+          {
+            "tag": "03 FIX",
+            "title": "Chốt checklist P0/P1 để sửa ngay",
+            "desc": "Code sạch và đạt chuẩn kỹ sư cao cấp mới commit"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 7.374,
+      "duration_in_frames": 231
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 06",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 243,
+      "on_screen_text": "Tập 7: Lệnh /fix — Dán log lỗi là sửa tận gốc",
+      "voiceover": "Giữ thói quen chạy xờ-lát ri-viu trước khi bấm gít cơm-mít sẽ giúp chất lượng code của bạn vượt trội hẳn. Đón xem Tập 7 về lệnh xờ-lát phích để sửa lỗi thần tốc nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có tự đọc lại code AI viết trước khi commit không?",
+        "episode_label": "ANTIGRAVITY EP.06 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.949
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "id": "tram_rua_xe_binh_phu_q6",
+  "episode_number": 12,
+  "channel": "Neural Signal",
+  "title": "Gọi Vốn Đầu Tư: Trạm Rửa & Bảo Dưỡng Nhanh Bán Tự Động — Khu Bình Phú, Quận 6",
+  "subtitle": "Pitch Deck Đầu Tư • Bình Phú, Quận 6",
+  "topic": "Investment Pitch • Automotive Service",
+  "template_version": "1.0",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "transition_frames": 10
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#0F172A",
+    "surface": "#162238",
+    "surface_alt": "#1E293B",
+    "accent": "#0284C7",
+    "accent_soft": "#FEF08A",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "cyber_matrix",
+    "surface_effect": "glass"
+  },
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+45%",
+    "playback_speed": 1.45,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.1,
+    "bgm_volume_idle": 0.22,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 122.742
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 170
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.28,
+    "color": "#FEF08A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.28,
+      "color": "#FEF08A"
+    }
+  },
+  "branding": {
+    "channel_label": "TRẠM BÌNH PHÚ • PITCH DECK",
+    "logo_src": "images/logo.jpg",
+    "banner_src": "images/banner.jpg"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook_binh_phu_q6",
+      "template": "pitch_deck",
+      "section_label": "01 • Cơ hội Quận 6",
+      "kicker": "00:00 – 00:15 • NỖI ĐAU & CƠ HỘI QUẬN 6",
+      "sfx": "whoosh",
+      "duration_in_frames": 329,
+      "on_screen_text": "35.000+ Ô tô Q.6 · 4.500+ Căn hộ Bình Phú",
+      "voiceover": "Quận 6 có hơn 35.000 ô tô thường trú và hơn 4.500 căn hộ quanh khu Bình Phú, nhưng tìm một chỗ rửa xe nhanh, bảo dưỡng minh bạch, không vẽ bệnh lại cực kỳ khó. Đây chính là khoảng trống trị giá hàng trăm triệu mỗi tháng mà chúng tôi đang giải quyết.",
+      "visual_data": {
+        "type": "counter_cards",
+        "title": "Khoảng trống trăm triệu mỗi tháng tại Bình Phú, Quận 6",
+        "subtitle": "Trục Lý Chiêu Hoàng – Trần Văn Kiểu • Bán kính 1,5 km",
+        "theme_color": "#FEF08A",
+        "badge": "BÌNH PHÚ • Q.6",
+        "clusters": [
+          "The Western Capital",
+          "Him Lam Chợ Lớn",
+          "Starlight Riverside",
+          "Asiana Capella"
+        ],
+        "items": [
+          {
+            "label": "Ô tô thường trú Quận 6",
+            "value": "35.000+",
+            "color": "#0284C7"
+          },
+          {
+            "label": "Căn hộ bán kính 1,5 km",
+            "value": "4.500+",
+            "color": "#15803D"
+          },
+          {
+            "label": "Chủ xe chuộng máy chẩn đoán",
+            "value": "78%",
+            "color": "#FEF08A"
+          }
+        ]
+      },
+      "duration_sec": 10.744
+    },
+    {
+      "order": 2,
+      "scene_id": "strategy_two_tier_funnel",
+      "template": "pitch_deck",
+      "section_label": "02 • Phễu 2 tầng",
+      "kicker": "00:15 – 00:35 • CHIẾN LƯỢC KINH DOANH",
+      "sfx": "click",
+      "duration_in_frames": 489,
+      "on_screen_text": "Mô hình Phễu 2 tầng: Rửa 100k → Quét OBD-II Free → Bán thêm 550k/đơn",
+      "voiceover": "Thay vì tốn trên 1 tỷ mua dàn máy tự động 100% hay thuê mặt tiền Hậu Giang đắt đỏ, chúng tôi chọn mô hình Bán tự động gọn nhẹ ở khu bàn cờ Bình Phú. Tầng 1: rửa không chạm kết hợp lau khô 15 phút giá 100 nghìn để kéo khách. Tầng 2: tặng quét lỗi ô-bi-đi 2 và kiểm tra lốp miễn phí để tư vấn bán thêm bảo dưỡng nhanh như thay nhớt, lọc gió, gạt mưa.",
+      "visual_data": {
+        "type": "waterfall_unit_economics",
+        "title": "Mô hình Phễu 2 tầng & Unit Economics trên 1 lượt xe",
+        "subtitle": "Bán tự động gọn nhẹ • Không ôm vốn máy 100% tự động",
+        "theme_color": "#15803D",
+        "badge": "BIÊN LÃI GỘP 60%",
+        "unit": "Nghìn VNĐ / 1 lượt ô tô",
+        "funnel_tiers": [
+          {
+            "tag": "TẦNG 1 · KÉO LƯU LƯỢNG",
+            "title": "Rửa bán tự động 100k",
+            "desc": "Phun bọt 360° không chạm + lau khô trong 15–20 phút",
+            "color": "#0284C7"
+          },
+          {
+            "tag": "TẦNG 2 · BÁN THÊM LÃI CAO",
+            "title": "Quét OBD-II & Kiểm lốp Free",
+            "desc": "Hiển thị trực tiếp → Tư vấn thay nhớt, lọc gió, gạt mưa (550k/đơn)",
+            "color": "#15803D"
+          }
+        ],
+        "steps": [
+          {
+            "label": "Rửa xe bán TĐ",
+            "value": 100,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Bán thêm (1/5 xe)",
+            "value": 110,
+            "color": "#15803D"
+          },
+          {
+            "label": "Giá vốn biến đổi",
+            "value": -84,
+            "color": "#DC2626"
+          },
+          {
+            "label": "Lãi gộp / 1 xe",
+            "value": 126,
+            "highlight": true,
+            "note": "Biên 60%"
+          }
+        ]
+      },
+      "duration_sec": 15.99
+    },
+    {
+      "order": 3,
+      "scene_id": "leverage_upsell_profit",
+      "template": "pitch_deck",
+      "section_label": "03 • Đòn bẩy Lãi/Lỗ",
+      "kicker": "00:35 – 00:55 • CÙNG 30 XE/NGÀY · CHI PHÍ CỐ ĐỊNH 86 TR/THÁNG",
+      "sfx": "chime",
+      "duration_in_frames": 556,
+      "on_screen_text": "0% Bán thêm: Lỗ -12,2 tr vs 20% Bán thêm: Lãi +27,4 tr/tháng",
+      "voiceover": "Hãy nhìn vào bài toán thực tế với chi phí cố định 86 triệu một tháng. Ở cùng mức 30 xe một ngày: nếu chỉ rửa xe mà không bán thêm, lãi gộp chỉ đạt 73,8 triệu — tức là lỗ 12,2 triệu mỗi tháng. Nhưng chỉ cần cứ 5 xe vào rửa có 1 xe làm thêm bảo dưỡng, lãi gộp nhảy vọt lên 113,4 triệu, mang về lãi ròng 27,4 triệu mỗi tháng và kéo điểm hòa vốn xuống chỉ còn 23 xe một ngày.",
+      "visual_data": {
+        "type": "grouped_bar_chart",
+        "title": "Vì sao Bán thêm bảo dưỡng quyết định Lãi / Lỗ",
+        "subtitle": "So sánh Lãi gộp thu về với Vạch chi phí cố định 86 triệu/tháng",
+        "theme_color": "#FEF08A",
+        "badge": "HÒA VỐN: 23 XE/NGÀY",
+        "fixed_cost_line": 86,
+        "unit": "Triệu VNĐ / tháng",
+        "bars": [
+          {
+            "label": "0% Chỉ rửa",
+            "gross_profit": 73.8,
+            "net_profit": -12.2,
+            "color": "#DC2626"
+          },
+          {
+            "label": "10% (1/10 xe)",
+            "gross_profit": 93.6,
+            "net_profit": 7.6,
+            "color": "#0284C7"
+          },
+          {
+            "label": "20% Mục tiêu",
+            "gross_profit": 113.4,
+            "net_profit": 27.4,
+            "color": "#15803D",
+            "highlight": true
+          },
+          {
+            "label": "30% (3/10 xe)",
+            "gross_profit": 133.2,
+            "net_profit": 47.2,
+            "color": "#15803D"
+          }
+        ]
+      },
+      "duration_sec": 18.176
+    },
+    {
+      "order": 4,
+      "scene_id": "capex_structure_550m",
+      "template": "pitch_deck",
+      "section_label": "04 • Cơ cấu vốn",
+      "kicker": "00:55 – 01:15 • CƠ CẤU VỐN 550 TRIỆU & KỶ LUẬT CHI PHÍ",
+      "sfx": "pop",
+      "duration_in_frames": 531,
+      "on_screen_text": "Tổng vốn 550 tr (Cọc hoàn lại 90 tr · Vốn ròng 460 tr)",
+      "voiceover": "Tổng vốn đầu tư là 550 triệu đồng, trong đó 90 triệu là tiền cọc mặt bằng hoàn lại 100%, vốn đầu tư ròng chỉ 460 triệu. Chúng tôi phân bổ 260 triệu cho thiết bị và máy ô-bi-đi 2, 90 triệu cải tạo điện 3 pha và hố ga tách dầu chuẩn pháp lý — khoản tuyệt đối không cắt giảm. Tiền thuê mặt bằng khu Bình Phú khống chế đúng 30 triệu một tháng, dưới 16% doanh thu mục tiêu.",
+      "visual_data": {
+        "type": "donut_capex",
+        "title": "Phân bổ 550 triệu vốn đầu tư & Kỷ luật mặt bằng",
+        "subtitle": "Hoàn lại 90 tr tiền cọc → Vốn đầu tư ròng thực tế 460 triệu",
+        "theme_color": "#0284C7",
+        "badge": "CAPEX RÒNG: 460 TR",
+        "total_million_vnd": 550,
+        "net_capex_million_vnd": 460,
+        "slices": [
+          {
+            "label": "Thiết bị & máy OBD-II",
+            "value": 260,
+            "pct": 47,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Cải tạo tách dầu & điện 3P",
+            "value": 90,
+            "pct": 16,
+            "color": "#DC2626"
+          },
+          {
+            "label": "Cọc mặt bằng (hoàn lại)",
+            "value": 90,
+            "pct": 16,
+            "color": "#15803D"
+          },
+          {
+            "label": "Vật tư & MKT 90 ngày",
+            "value": 80,
+            "pct": 15,
+            "color": "#FEF08A"
+          },
+          {
+            "label": "Vốn lưu động dự phòng",
+            "value": 30,
+            "pct": 6,
+            "color": "#38BDF8"
+          }
+        ],
+        "callouts": [
+          {
+            "label": "Không cắt giảm: Hố ga tách dầu & Điện 3 pha chuẩn pháp lý (90 tr)",
+            "is_trap": false
+          },
+          {
+            "label": "Khống chế thuê mặt bằng: 30 tr/tháng (< 16% doanh thu mục tiêu)",
+            "is_trap": false
+          },
+          {
+            "label": "Tránh bẫy chi phí: Dàn máy tự động 100% (800 tr – 1,5 tỷ)",
+            "is_trap": true
+          }
+        ]
+      },
+      "duration_sec": 17.38
+    },
+    {
+      "order": 5,
+      "scene_id": "investor_returns_payback",
+      "template": "pitch_deck",
+      "section_label": "05 • Hoàn vốn & ROI",
+      "kicker": "01:15 – 01:40 • QUYỀN LỢI NHÀ ĐẦU TƯ & THỜI GIAN HOÀN VỐN",
+      "sfx": "rise",
+      "duration_in_frames": 624,
+      "on_screen_text": "Góp 60% (330 tr) · Ưu tiên 70% LN · Hoàn vốn 7,2 – 17,2 tháng",
+      "voiceover": "Với cơ cấu đề xuất nhà đầu tư góp 60% tương đương 330 triệu và được ưu tiên nhận 70% lợi nhuận cho đến khi thu hồi đủ gốc: ở kịch bản trung bình 30 xe một ngày, bạn hoàn toàn bộ 330 triệu sau 17,2 tháng và lãi thêm 112 triệu sau 2 năm. Khi tối ưu gói thành viên cư dân lên 40 xe một ngày, thời gian hoàn vốn rút ngắn chỉ còn 7,2 tháng và lãi ròng đạt 657 triệu sau 24 tháng — tương đương tỷ suất lợi nhuận ROI 199%.",
+      "visual_data": {
+        "type": "scenario_table_and_payback_line",
+        "title": "Dòng tiền lũy kế 24 tháng & 4 Kịch bản Nhà đầu tư",
+        "subtitle": "Nhà đầu tư góp 330 tr (60%) • Ưu tiên nhận 70% lợi nhuận đến khi thu hồi gốc",
+        "theme_color": "#15803D",
+        "badge": "ROI 24T: LÊN ĐẾN 199%",
+        "investor_capital_m": 330,
+        "priority_share_pct": 70,
+        "equity_share_pct": 60,
+        "scenarios": [
+          {
+            "tier": "Bất lợi",
+            "cars_per_day": 18,
+            "rev_m": 113.4,
+            "net_m": -18.0,
+            "payback_m": null,
+            "roi_24m": "Cắt lỗ",
+            "color": "#DC2626"
+          },
+          {
+            "tier": "Hòa vốn",
+            "cars_per_day": 23,
+            "rev_m": 143.3,
+            "net_m": 0.0,
+            "payback_m": null,
+            "roi_24m": "0%",
+            "color": "#FEF08A"
+          },
+          {
+            "tier": "Cơ sở",
+            "cars_per_day": 30,
+            "rev_m": 189.0,
+            "net_m": 27.4,
+            "payback_m": 17.2,
+            "profit_24m_investor_m": 112,
+            "roi_24m": "34%",
+            "color": "#0284C7"
+          },
+          {
+            "tier": "Thuận lợi",
+            "cars_per_day": 40,
+            "rev_m": 252.0,
+            "net_m": 65.2,
+            "payback_m": 7.2,
+            "profit_24m_investor_m": 657,
+            "roi_24m": "199%",
+            "color": "#15803D"
+          }
+        ]
+      },
+      "duration_sec": 20.449
+    },
+    {
+      "order": 6,
+      "scene_id": "risk_management_shields",
+      "template": "pitch_deck",
+      "section_label": "06 • Quản trị rủi ro",
+      "kicker": "01:40 – 02:10 • 4 HÀNG RÀO BẢO VỆ VỐN",
+      "sfx": "success",
+      "duration_in_frames": 710,
+      "on_screen_text": "4 Hàng rào bảo vệ vốn & Ngưỡng cắt lỗ minh bạch",
+      "voiceover": "Mọi dự án đều có rủi ro, và đây là 4 hàng rào chúng tôi khóa chặt trước khi giải ngân. Một: chống sụt khách mùa mưa bằng gói thành viên tháng trả trước, khóa ít nhất 30% chi phí cố định. Hai: chống thất thoát tiền mặt bằng camera AI đếm lượt xe đối soát trực tiếp với phần mềm và Zalo OA. Ba: giữ chân kỹ thuật viên chính bằng hoa hồng 8 đến 10% lãi gộp bảo dưỡng. Bốn: nếu sau tháng thứ 6 lượng xe vẫn dưới 18 xe một ngày, tự động kích hoạt họp tái cấu trúc hoặc cắt lỗ.",
+      "visual_data": {
+        "type": "risk_shield_list",
+        "title": "4 Hàng rào khóa rủi ro trước khi giải ngân",
+        "subtitle": "Kiểm soát vận hành minh bạch theo ngày qua POS + Camera AI + Zalo OA",
+        "theme_color": "#DC2626",
+        "badge": "MINH BẠCH HÀNG NGÀY",
+        "controls": [
+          {
+            "risk": "Mùa mưa kéo dài",
+            "severity": "Cao",
+            "mitigation": "Gói thành viên tháng trả trước + vệ sinh nội thất (khóa 30% OPEX)"
+          },
+          {
+            "risk": "Thất thoát tiền mặt",
+            "severity": "Cao",
+            "mitigation": "Camera AI đếm lượt xe đối soát POS + xuất phiếu tự động Zalo OA"
+          },
+          {
+            "risk": "Mất kỹ thuật viên chính",
+            "severity": "Trung bình",
+            "mitigation": "Chia hoa hồng 8–10% lãi gộp bảo dưỡng + SOP đào tạo chéo"
+          },
+          {
+            "risk": "Nước thải & dầu nhớt",
+            "severity": "Trung bình",
+            "mitigation": "Hố ga tách dầu 3 ngăn chuẩn pháp lý + Hợp đồng thu gom dầu thải"
+          }
+        ],
+        "cut_loss_rule": "ĐIỀU KHOẢN AN TOÀN VỐN: Nếu sau tháng 6 < 18 xe/ngày → Tự động kích hoạt họp tái cấu trúc hoặc cắt lỗ"
+      },
+      "duration_sec": 23.343
+    },
+    {
+      "order": 7,
+      "scene_id": "roadmap_and_cta",
+      "template": "pitch_deck",
+      "section_label": "07 • Lộ trình & CTA",
+      "kicker": "02:10 – 02:30 • LỘ TRÌNH 90 NGÀY & NHÂN RỘNG",
+      "sfx": "chime",
+      "duration_in_frames": 533,
+      "on_screen_text": "Chuẩn hóa Bình Phú → Nhân rộng Võ Văn Kiệt & Khu Tên Lửa",
+      "voiceover": "Trong 90 ngày đầu, chúng tôi tập trung phủ quảng cáo bán kính 3km quanh cụm chung cư Bình Phú, đạt 50 đánh giá 4.8 sao trên Google Maps và chốt 50 gói thành viên đầu tiên. Sau khi hoàn vốn trạm 1, mô hình sẽ nhân rộng sang trục Võ Văn Kiệt và Khu Tên Lửa. Nếu bạn quan tâm, hãy liên hệ ngay để cùng chúng tôi đi khảo sát thực địa 3 mặt bằng ứng viên tại Bình Phú trong tuần này.",
+      "visual_data": {
+        "type": "roadmap_and_cta",
+        "title": "Lộ trình 24 tháng: Chuẩn hóa Bình Phú → Mở Trạm 2",
+        "subtitle": "Phủ sóng 3 km quanh cụm Bình Phú • Nhân rộng trục Võ Văn Kiệt & Khu Tên Lửa",
+        "theme_color": "#15803D",
+        "badge": "KHẢO SÁT TUẦN NÀY",
+        "milestones": [
+          {
+            "phase": "Ngày 1–90",
+            "goal": "50+ review 4.8★ Google Maps, 50+ gói thành viên tháng, đạt 28–32 xe/ngày"
+          },
+          {
+            "phase": "Tháng 7–15",
+            "goal": "Tối ưu công suất 35–40 xe/ngày, hoàn 100% vốn trạm 1 Bình Phú"
+          },
+          {
+            "phase": "Tháng 16–24",
+            "goal": "Nhân rộng Trạm 2 tại trục Võ Văn Kiệt hoặc Khu Tên Lửa (Bình Tân)"
+          }
+        ],
+        "cta_title": "Khảo sát thực địa 3 mặt bằng ứng viên tại Bình Phú trong tuần này",
+        "cta_subtext": "Liên hệ nhận Bảng tính Dòng tiền 24 tháng chi tiết & Lịch hẹn xem mặt bằng Quận 6"
+      },
+      "duration_sec": 16.661
+    }
+  ]
+}

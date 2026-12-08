@@ -1,0 +1,191 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 30.31
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 5,
+  "id": "ai_learn_ep05_frameworks",
+  "scenes": [
+    {
+      "duration_in_frames": 202,
+      "kicker": "HỌC AI • TẬP 05",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "KHÔNG PHẢI LÚC NÀO CŨNG CẦN FRAMEWORK",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "CODE TAY",
+          "FRAMEWORK"
+        ],
+        "title": "TỰ CODE TAY HAY DÙNG\nAGENT FRAMEWORK?"
+      },
+      "voiceover": "Bắt đầu làm ây-ai ây-giần, nên tự cốt tay từ đầu hay dùng phờ-rêm-uốc có sẵn? Chọn sai ngay từ đầu sẽ làm bạn mất gấp 3 lần thời gian sửa lỗi.",
+      "duration_sec": 6.399
+    },
+    {
+      "duration_in_frames": 256,
+      "kicker": "01 / CHỌN CÁCH TIẾP CẬN",
+      "on_screen_text": "Plain Code vs Agentic Framework",
+      "order": 2,
+      "scene_id": "plain_vs_framework",
+      "section_label": "So sánh",
+      "sfx": "whoosh",
+      "template": "comparison_split",
+      "visual_data": {
+        "left": {
+          "image_src": "images/icon_code.svg",
+          "label": "Code thuần (Plain)",
+          "specs": [
+            {
+              "key": "Gọn nhẹ",
+              "value": "Ít phụ thuộc thư viện ngoài"
+            },
+            {
+              "key": "Kiểm soát",
+              "value": "Nắm 100% luồng chạy & debug"
+            },
+            {
+              "key": "Phù hợp",
+              "value": "Workflow cố định, ít bước"
+            }
+          ]
+        },
+        "right": {
+          "image_src": "images/icon_workflow.svg",
+          "label": "Agentic Framework",
+          "specs": [
+            {
+              "key": "Sẵn đồ nghề",
+              "value": "Có sẵn Memory, Retry, Tooling"
+            },
+            {
+              "key": "Đa tác nhân",
+              "value": "Dễ nối nhiều Agent làm việc chung"
+            },
+            {
+              "key": "Phù hợp",
+              "value": "Hệ thống lớn, rẽ nhánh phức tạp"
+            }
+          ]
+        },
+        "winner": "right"
+      },
+      "voiceover": "Nếu quy trình cố định và ít bước, tự viết cốt thuần luôn nhẹ, dễ kiểm soát và dễ đi-bấc nhất. Bạn chỉ nên dùng phờ-rêm-uốc khi hệ thống có nhiều ây-giần phối hợp phức tạp và cần quản lý trạng thái dài hơi.",
+      "duration_sec": 8.172
+    },
+    {
+      "duration_in_frames": 271,
+      "kicker": "02 / 3 CÁI TÊN ĐÁNG HỌC",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "smolagents • LlamaIndex • LangGraph",
+      "order": 3,
+      "scene_id": "top_three_frameworks",
+      "section_label": "3 Framework phổ biến",
+      "sfx": "pop",
+      "template": "bullet_list",
+      "visual_data": {
+        "items": [
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_code.svg",
+            "index_label": "01",
+            "subtext": "Siêu nhẹ, tối giản, mạnh về CodeAgent tự viết Python",
+            "text": "smolagents"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_database.svg",
+            "index_label": "02",
+            "subtext": "Chuyên gia kết nối dữ liệu riêng & tìm kiếm RAG",
+            "text": "LlamaIndex"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_workflow.svg",
+            "index_label": "03",
+            "subtext": "Kiểm soát chặt chẽ luồng rẽ nhánh & Multi-Agent dạng đồ thị",
+            "text": "LangGraph"
+          }
+        ],
+        "list_title": "3 AGENT FRAMEWORK NỔI BẬT"
+      },
+      "voiceover": "Nếu chọn dùng phờ-rêm-uốc, có 3 cái tên nổi bật nhất hiện nay: Xờ-mon ây-giần siêu gọn nhẹ cho phép ây-ai tự viết cốt pai-thần; La-ma in-đếch cực mạnh về tìm kiếm dữ liệu rác; và Lang-gờ-ráp chuyên trị các quy trình phức tạp dạng đồ thị.",
+      "duration_sec": 8.692
+    },
+    {
+      "duration_in_frames": 242,
+      "kicker": "KẾT THÚC TẬP 05",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Đơn giản trước, phức tạp sau",
+      "order": 4,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn đang dùng framework nào để build AI Agent?",
+        "episode_label": "HỌC AI EP.05 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Nguyên tắc vàng là hãy bắt đầu bằng cách đơn giản nhất, chỉ nâng lên phờ-rêm-uốc khi thực sự cần. Pho-lâu niu-rồ xích-nồ để đón xem Tập 6 về ây-giần-tích rác nhé!",
+      "duration_sec": 7.048
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 05",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 5: Tự code tay vs Dùng Framework (smolagents, LlamaIndex, LangGraph)",
+  "topic": "AI Fundamentals • Frameworks",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

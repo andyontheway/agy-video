@@ -1,0 +1,194 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 31.876
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 3,
+  "id": "ai_learn_ep03_embeddings",
+  "scenes": [
+    {
+      "duration_in_frames": 209,
+      "kicker": "HỌC AI • TẬP 03",
+      "media_src": "images/icon_vector.svg",
+      "on_screen_text": "MÁY TÍNH KHÔNG HIỂU CHỮ, NÓ CHỈ HIỂU SỐ",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "EMBEDDINGS",
+          "AI"
+        ],
+        "title": "CÁCH AI HIỂU NGÔN NGỮ:\nEMBEDDINGS LÀ GÌ?"
+      },
+      "voiceover": "Máy tính vốn chỉ hiểu số 0 và số 1, vậy làm sao ây-ai biết từ con chó và con mèo có nghĩa gần nhau hơn từ chiếc xe máy? Bí mật nằm ở em-bét-đing.",
+      "duration_sec": 6.633
+    },
+    {
+      "duration_in_frames": 293,
+      "kicker": "01 / BIẾN CHỮ THÀNH VECTOR",
+      "media_src": "images/icon_vector.svg",
+      "on_screen_text": "Văn bản → Dãy số → Đo độ giống nhau",
+      "order": 2,
+      "scene_id": "how_embeddings_work",
+      "section_label": "Sơ đồ Embedding",
+      "sfx": "pop",
+      "template": "diagram_flow",
+      "visual_data": {
+        "distance_badge": "KHÁC NGHĨA • 0.18",
+        "layout": "vector_space",
+        "nodes": [
+          {
+            "desc": "Biến câu chữ thành mảng hàng trăm tọa độ số mang ý nghĩa",
+            "tag": "01 VECTOR",
+            "title": "Mã hoá chữ thành điểm tọa độ"
+          },
+          {
+            "desc": "Tìm đúng ý kể cả khi không trùng chính xác từ khóa",
+            "tag": "02 DOT PRODUCT",
+            "title": "Đo khoảng cách để tìm đoạn sát nghĩa nhất"
+          }
+        ],
+        "similarity_badge": "GẦN NHAU • 0.94",
+        "title": "BẢN ĐỒ KHÔNG GIAN EMBEDDING",
+        "vector_points": [
+          {
+            "coords": "[0.82, 0.91]",
+            "highlight": true,
+            "label": "🐶 Con chó",
+            "x": 63,
+            "y": 30
+          },
+          {
+            "coords": "[0.79, 0.87]",
+            "highlight": true,
+            "label": "🐱 Con mèo",
+            "x": 77,
+            "y": 46
+          },
+          {
+            "coords": "[0.16, 0.22]",
+            "highlight": false,
+            "label": "🛵 Xe máy",
+            "x": 24,
+            "y": 72
+          }
+        ]
+      },
+      "voiceover": "Em-bét-đing biến mọi câu chữ thành một dãy số gọi là véc-tơ. Những câu mang ý nghĩa tương đồng sẽ nằm gần nhau trong không gian toán học. Khi bạn tìm kiếm, ây-ai chỉ cần đo khoảng cách giữa các véc-tơ để tìm đúng đoạn tài liệu liên quan nhất.",
+      "duration_sec": 9.412
+    },
+    {
+      "duration_in_frames": 264,
+      "kicker": "02 / TẠI SAO CẦN NUMPY",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "NumPy giúp tính toán hàng triệu số trong tích tắc",
+      "order": 3,
+      "scene_id": "numpy_role",
+      "section_label": "Vai trò NumPy",
+      "sfx": "whoosh",
+      "template": "bullet_list",
+      "visual_data": {
+        "items": [
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_chip.svg",
+            "index_label": "01",
+            "subtext": "Cấu trúc mảng đa chiều lưu toàn bộ ma trận số nhẹ gọn",
+            "text": "ndarray & Shape"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_workflow.svg",
+            "index_label": "02",
+            "subtext": "Tính song song cả mảng nhanh gấp hàng chục lần vòng lặp for",
+            "text": "Vectorization"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_vector.svg",
+            "index_label": "03",
+            "subtext": "Phép nhân ma trận nền tảng cho tìm kiếm ngữ nghĩa trong RAG",
+            "text": "Dot Product"
+          }
+        ],
+        "list_title": "3 KHÁI NIỆM NUMPY CỐT LÕI"
+      },
+      "voiceover": "Để xử lý hàng triệu con số véc-tơ này mà không bị treo máy, giới lập trình dùng thư viện nâm-pai. Nhờ kỹ thuật véc-tơ-rai-dây-sần, nâm-pai tính toán song song cả mảng lớn nhanh gấp hàng chục lần vòng lặp pai-thần thông thường.",
+      "duration_sec": 8.461
+    },
+    {
+      "duration_in_frames": 252,
+      "kicker": "KẾT THÚC TẬP 03",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Hiểu Embeddings là mở khóa được RAG",
+      "order": 4,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn thấy khái niệm Embeddings có dễ hình dung hơn chưa?",
+        "episode_label": "HỌC AI EP.03 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Hiểu cách ây-ai biến chữ thành số là bạn đã nắm được trái tim của tìm kiếm thông minh. Pho-lâu niu-rồ xích-nồ để sang Tập 4: Cấu tạo hoàn chỉnh của một ây-ai ây-giần nhé!",
+      "duration_sec": 7.371
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 03",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 3: Embeddings & NumPy — Cách AI hiểu ngôn ngữ",
+  "topic": "AI Fundamentals • Embeddings",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

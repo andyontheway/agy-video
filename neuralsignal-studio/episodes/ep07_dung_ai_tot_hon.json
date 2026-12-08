@@ -1,0 +1,200 @@
+{
+  "id": "ep07_dung_ai_tot_hon",
+  "title": "Hướng dẫn sử dụng AI tốt hơn gấp 5 lần",
+  "subtitle": "Tech & AI Explainer",
+  "channel": "Neural Signal",
+  "episode_number": 7,
+  "topic": "AI & Prompting",
+  "template_version": "1.1",
+  "audio": {
+    "tail_padding_sec": 1.0,
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_idle": 0.24,
+    "bgm_volume_during_vo": 0.12,
+    "voice_rate": "+60%",
+    "voiceover_src": "audio/voiceover.mp3",
+    "playback_speed": 1.6,
+    "total_duration_sec": 34.42,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural"
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "font_mono": "JetBrains Mono",
+    "surface_alt": "#F6EFE4",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "background": "#F4EBE0",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "accent_soft": "#CFE3B2",
+    "accent": "#D0683A"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "sakura": {
+      "color": "#FFB7C5",
+      "intensity": 0.35,
+      "enabled": false
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "01 / SỰ THẬT",
+      "template": "hook_title",
+      "sfx": "impact",
+      "media_src": "images/icon_ai.svg",
+      "duration_in_frames": 177,
+      "on_screen_text": "KHÔNG PHẢI AI YẾU, MÀ BẠN HỎI SAI",
+      "voiceover": "Dùng AI mãi vẫn thấy trả lời chung chung và hay bịa? Không phải tại AI yếu, mà vì bạn đang dùng nó như Google Search.",
+      "visual_data": {
+        "title": "DÙNG AI BỊ 'NGÁO'?\nVÌ BẠN HỎI SAI CÁCH",
+        "highlight_words": [
+          "AI",
+          "HỎI SAI CÁCH"
+        ]
+      },
+      "duration_sec": 5.54
+    },
+    {
+      "order": 2,
+      "scene_id": "bad_vs_good",
+      "section_label": "So sánh",
+      "kicker": "02 / TƯ DUY GIAO VIỆC",
+      "template": "comparison_split",
+      "sfx": "swoosh_fast",
+      "duration_in_frames": 255,
+      "on_screen_text": "Hỏi cộc lốc vs Giao việc rõ ràng",
+      "voiceover": "Hãy coi AI như một nhân viên mới cực thông minh nhưng chưa biết gì về bạn. Nếu bạn chỉ hỏi cộc lốc, nó sẽ đoán bừa. Còn nếu bạn đưa đủ bối cảnh, kết quả sẽ khác hoàn toàn.",
+      "visual_data": {
+        "left": {
+          "title": "Cách cũ (Đoán bừa)",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Viết cho tôi bài bán hàng",
+            "Không nói rõ khách là ai",
+            "Kết quả sáo rỗng, khó dùng"
+          ]
+        },
+        "right": {
+          "title": "Cách mới (Chuẩn xác)",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Gán vai trò chuyên gia",
+            "Đưa dữ liệu & tệp khách",
+            "Ép rõ cấu trúc đầu ra"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 8.14
+    },
+    {
+      "order": 3,
+      "scene_id": "prompt_formula",
+      "section_label": "Công thức Prompt",
+      "kicker": "03 / CÔNG THỨC 4 PHẦN",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "duration_in_frames": 217,
+      "on_screen_text": "Vai trò + Bối cảnh + Nhiệm vụ + Định dạng",
+      "voiceover": "Đây là công thức 4 phần dùng được cho mọi việc: Gán vai trò cụ thể, cung cấp bối cảnh thực tế, nêu rõ nhiệm vụ cần làm, và chốt định dạng đầu ra như bảng biểu hay gạch đầu dòng.",
+      "visual_data": {
+        "window_title": "PROMPT_BUILDER // v1.0",
+        "blocks": [
+          {
+            "tag": "VAI TRÒ",
+            "color": "#CFE3B2",
+            "text": "Đóng vai chuyên gia Marketing 10 năm kinh nghiệm..."
+          },
+          {
+            "tag": "BỐI CẢNH",
+            "color": "#F6D6B8",
+            "text": "Tôi đang bán cà phê hạt rang mộc cho dân văn phòng..."
+          },
+          {
+            "tag": "NHIỆM VỤ",
+            "color": "#CFE3B2",
+            "text": "Viết 3 kịch bản video ngắn 45 giây đánh vào nỗi đau..."
+          },
+          {
+            "tag": "ĐỊNH DẠNG",
+            "color": "#D0683A",
+            "text": "Xuất dạng bảng gồm: Hook, Nội dung, CTA."
+          }
+        ]
+      },
+      "duration_sec": 6.89
+    },
+    {
+      "order": 4,
+      "scene_id": "iteration_flow",
+      "section_label": "Quy trình lặp",
+      "kicker": "04 / BÍ QUYẾT NÂNG CẤP",
+      "template": "step_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "duration_in_frames": 237,
+      "on_screen_text": "Đừng dừng ở câu trả lời đầu tiên",
+      "voiceover": "Bí quyết cuối cùng: đừng bao giờ chốt ngay câu trả lời đầu tiên. Hãy làm theo 3 bước: cho AI viết nháp, yêu cầu nó tự chỉ ra điểm yếu của chính mình, rồi mới viết lại bản hoàn chỉnh.",
+      "visual_data": {
+        "title": "QUY TRÌNH 3 BƯỚC TỐI ƯU",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Tạo bản nháp (Draft)",
+            "desc": "Đưa công thức 4 phần để lấy khung ý tưởng đầu tiên"
+          },
+          {
+            "step": "02",
+            "title": "Bắt AI tự phản biện (Critique)",
+            "desc": "Hỏi: 'Bài này còn chỗ nào sáo rỗng hoặc thiếu thuyết phục?'"
+          },
+          {
+            "step": "03",
+            "title": "Chốt bản cuối (Refine)",
+            "desc": "Yêu cầu viết lại dựa trên các lỗi vừa tự chỉ ra"
+          }
+        ]
+      },
+      "duration_sec": 7.54
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT LUẬN",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "media_src": "images/badge_trophy.svg",
+      "duration_in_frames": 220,
+      "on_screen_text": "Chất lượng câu hỏi quyết định chất lượng AI",
+      "voiceover": "AI giỏi đến đâu phụ thuộc vào cách bạn đặt câu hỏi. Lưu lại công thức này và follow Neural Signal để xem thêm các mẹo AI thực chiến nhé!",
+      "visual_data": {
+        "cta_text": "Bạn thường dùng AI cho việc gì nhiều nhất?",
+        "episode_label": "EP.07 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "duration_sec": 6.32
+    }
+  ]
+}

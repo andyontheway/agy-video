@@ -1,0 +1,190 @@
+{
+  "id": "ai_learn_ep22_hallucination",
+  "title": "Học AI Tập 22: Hallucination — Tại sao AI hay bịa chuyện tự tin?",
+  "subtitle": "Series Học Tập AI • Tập 22",
+  "channel": "Neural Signal",
+  "episode_number": 22,
+  "topic": "AI Fundamentals • Reliability",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 35.184
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glass"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 22",
+      "template": "hook_title",
+      "sfx": "glitch",
+      "duration_in_frames": 209,
+      "on_screen_text": "AI KHÔNG NÓI DỐI, NÓ CHỈ ĐANG ĐOÁN CHỮ",
+      "voiceover": "Tại sao ây-ai đôi khi bịa ra cả tên sách, điều luật lẫn số liệu mà giọng văn vẫn cực kỳ tự tin? Hiện tượng này gọi là ha-lu-xi-nây-sần, hay ảo giác ây-ai.",
+      "visual_data": {
+        "title": "HALLUCINATION:\nTẠI SAO AI BỊA CHUYỆN?",
+        "highlight_words": [
+          "HALLUCINATION",
+          "BỊA CHUYỆN"
+        ]
+      },
+      "media_src": "images/badge_warning.svg",
+      "duration_sec": 6.742
+    },
+    {
+      "order": 2,
+      "scene_id": "why_it_happens",
+      "section_label": "Nguyên nhân",
+      "kicker": "01 / BẢN CHẤT XÁC SUẤT",
+      "template": "bullet_list",
+      "sfx": "error",
+      "duration_in_frames": 256,
+      "on_screen_text": "LLM được huấn luyện để viết câu nghe hợp lý nhất",
+      "voiceover": "Bản chất eo-eo-em là máy dự đoán từ tiếp theo sao cho nghe xuôi tai nhất, chứ không phải kho dữ liệu đúng sai. Khi gặp câu hỏi ngoài kiến thức, thay vì nhận không biết, nó sẽ ghép các từ nghe có vẻ thật nhất.",
+      "visual_data": {
+        "title": "3 NGUYÊN NHÂN GÂY ẢO GIÁC",
+        "items": [
+          "Cơ chế đoán từ: Ưu tiên câu văn trôi chảy hơn sự thật tuyệt đối",
+          "Thiếu dữ liệu gốc: Bị hỏi thông tin mới hoặc tài liệu nội bộ không có",
+          "Ép trả lời: Prompt không cho phép AI nói 'Tôi không biết'"
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 8.206
+    },
+    {
+      "order": 3,
+      "scene_id": "how_to_fix",
+      "section_label": "Cách giảm ảo giác",
+      "kicker": "02 / 3 CÁCH KHẮC PHỤC",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 223,
+      "on_screen_text": "Cấp nguồn thật → Cho phép từ chối → Bắt trích dẫn",
+      "voiceover": "Để giảm ảo giác xuống mức thấp nhất: luôn cấp tài liệu gốc qua rác hoặc tìm kiếm web; ghi rõ trong prôm là nếu không thấy thông tin thì trả lời không biết; và bắt ây-ai trích dẫn đúng đoạn nguồn.",
+      "visual_data": {
+        "title": "3 BƯỚC GIẢM ẢO GIÁC AI",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Grounding (Cấp nguồn thật)",
+            "desc": "Đưa dữ liệu gốc qua RAG hoặc Search thay vì để AI tự nhớ"
+          },
+          {
+            "step": "02",
+            "title": "Mở lối thoát an toàn",
+            "desc": "Thêm lệnh: 'Nếu không có trong tài liệu, hãy nói Tôi không biết'"
+          },
+          {
+            "step": "03",
+            "title": "Bắt buộc trích dẫn (Citation)",
+            "desc": "Yêu cầu ghi rõ số trang hoặc đường link cho mọi con số"
+          }
+        ]
+      },
+      "media_src": "images/badge_check.svg",
+      "duration_sec": 7.099
+    },
+    {
+      "scene_id": "hallucination_loop",
+      "section_label": "Vòng kiểm chứng",
+      "kicker": "03 / VÒNG LẶP CHỐNG BỊA CHUYỆN",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/badge_check.svg",
+      "on_screen_text": "Nạp nguồn thật → Đối chiếu → Ép trích dẫn",
+      "voiceover": "Để triệt tiêu ảo giác, hãy ép ây-ai đi qua vòng lặp kiểm chứng: chỉ trả lời dựa trên nguồn thật vừa nạp, kèm trích dẫn cụ thể và sẵn sàng nói 'tôi không biết' khi thiếu dữ liệu.",
+      "visual_data": {
+        "title": "VÒNG LẶP TRIỆT TIÊU HALLUCINATION",
+        "layout": "loop_cycle",
+        "loop_label": "↺ GROUNDING: KHÔNG ĐOÁN MÒ KHI THIẾU CHỨNG CỨ",
+        "nodes": [
+          {
+            "tag": "01 NẠP NGUỒN",
+            "title": "Truy xuất tài liệu thật (RAG)",
+            "desc": "Cung cấp đúng đoạn văn gốc làm căn cứ duy nhất"
+          },
+          {
+            "tag": "02 KIỂM CHÉO",
+            "title": "Bắt trích dẫn nguồn & số trang",
+            "desc": "Mọi con số đều phải khớp 100% với văn bản đầu vào"
+          },
+          {
+            "tag": "03 TỪ CHỐI",
+            "title": "Cho phép nói 'Chưa có thông tin'",
+            "desc": "Thà báo thiếu dữ liệu còn hơn tự bịa ra câu trả lời sai"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.722,
+      "duration_in_frames": 211
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 22",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 227,
+      "on_screen_text": "Tập 23: Cách dùng AI Coding Agents hiệu quả",
+      "voiceover": "Không thể xóa sạch ảo giác 100 phần trăm, nhưng bạn hoàn toàn có thể kiểm soát nó. Pho-lâu niu-rồ xích-nồ để đón xem Tập 23 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn từng bị AI bịa ra thông tin nào hài hước nhất chưa?",
+        "episode_label": "HỌC AI EP.22 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.416
+    }
+  ]
+}

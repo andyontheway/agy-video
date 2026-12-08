@@ -1,0 +1,196 @@
+{
+  "id": "ai_learn_ep10_local_ai",
+  "title": "Học AI Tập 10: Quantization là gì? Bí mật giúp chạy AI trên laptop",
+  "subtitle": "Series Học Tập AI • Tập 10",
+  "channel": "Neural Signal",
+  "episode_number": 10,
+  "topic": "AI Fundamentals • Local AI",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 38.562
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "satin_waves",
+    "surface_effect": "neumorphism"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "none",
+    "intensity": 0.25,
+    "color": "#FFB7C5",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#FFB7C5"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 10",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 214,
+      "on_screen_text": "TẠI SAO MÁY 16GB RAM VẪN CHẠY ĐƯỢC AI?",
+      "voiceover": "Một mô hình ây-ai gốc nặng hàng chục ghi-ga-bai, vậy làm sao một chiếc láp-tóp hay mác mi-ni 16 ghi ram vẫn chạy mượt không cần mạng? Bí mật là quan-tai-dây-sần.",
+      "visual_data": {
+        "title": "QUANTIZATION:\nNÉN AI CHẠY LOCAL",
+        "highlight_words": [
+          "QUANTIZATION",
+          "LOCAL"
+        ]
+      },
+      "media_src": "images/icon_mac.svg",
+      "duration_sec": 6.908
+    },
+    {
+      "order": 2,
+      "scene_id": "quantization_explained",
+      "section_label": "Giải thích nén",
+      "kicker": "01 / LƯỢNG TỬ HÓA",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 305,
+      "on_screen_text": "Giảm độ chi tiết số thập phân để nhẹ RAM gấp 4 lần",
+      "voiceover": "Quan-tai-dây-sần là kỹ thuật làm tròn các trọng số của ây-ai từ 16 bít xuống còn 4 bít hoặc 8 bít. Giống như nén ảnh ró sang dây-péc vậy: dung lượng ram giảm tới 75 phần trăm nhưng độ thông minh hầu như không sụt giảm mấy.",
+      "visual_data": {
+        "title": "CƠ CHẾ NÉN QUANTIZATION",
+        "items": [
+          "FP16 (Bản gốc): Số thập phân siêu dài, cực nặng RAM",
+          "Q4 / Q8 (Bản nén): Làm tròn số gọn nhẹ, giảm tới 4 lần dung lượng",
+          "Ứng dụng: Chạy offline hoàn toàn qua Ollama, bảo mật 100% dữ liệu"
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 9.855
+    },
+    {
+      "order": 3,
+      "scene_id": "ram_chart",
+      "section_label": "Biểu đồ RAM",
+      "kicker": "02 / MỨC RAM TIÊU THỤ (MODEL 8B)",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "duration_in_frames": 220,
+      "on_screen_text": "Bản 4-bit chỉ tốn khoảng 5GB RAM",
+      "voiceover": "Nhìn vào biểu đồ với một mô hình 8 tỷ tham số: bản gốc tốn tới 16 ghi ram, nhưng khi nén xuống 4 bít, nó chỉ còn khoảng 5 ghi ram — dư sức chạy êm trên máy cá nhân.",
+      "visual_data": {
+        "title": "DUNG LƯỢNG RAM CẦN CHO MODEL 8B",
+        "unit": "GB",
+        "bars": [
+          {
+            "label": "Bản nén Q4 (4-bit)",
+            "value": 5,
+            "color": "#CBD5E1"
+          },
+          {
+            "label": "Bản nén Q8 (8-bit)",
+            "value": 9,
+            "color": "#F6D6B8"
+          },
+          {
+            "label": "Bản gốc FP16",
+            "value": 16,
+            "color": "#D0683A"
+          }
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 6.997
+    },
+    {
+      "scene_id": "quant_diagram",
+      "section_label": "Sơ đồ nén",
+      "kicker": "03 / LUỒNG NÉN MODEL",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "Nén FP16 xuống Q4 giảm 70% RAM",
+      "voiceover": "Sơ đồ nén cực dễ hiểu: mỗi tham số 16 bít chiếm 2 bai bộ nhớ được lượng tử hóa xuống chỉ còn 4 bít, giúp thu gọn từ 16 ghi xuống còn 5 ghi mà chất lượng vẫn giữ tới hơn 95 phần trăm.",
+      "visual_data": {
+        "title": "QUY TRÌNH NÉN QUANTIZATION",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "FP16 GỐC",
+            "title": "Trọng số siêu chi tiết (16 GB)",
+            "desc": "Số thập phân dài — chỉ chạy nổi trên GPU chuyên dụng đắt tiền",
+            "code_pill": "w = 0.38492014 (16-bit)",
+            "image_src": "images/icon_cloud.svg"
+          },
+          {
+            "tag": "QUANTIZE",
+            "title": "Làm tròn thông minh xuống 4-bit",
+            "desc": "Đóng gói chuẩn GGUF cân bằng tốc độ và độ thông minh",
+            "code_pill": "Q4_K_M Compression (~4x)",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "LOCAL AI",
+            "title": "Chạy Offline mượt mà (~5 GB)",
+            "desc": "Chạy trực tiếp qua Ollama trên Laptop / Mac mini 16GB RAM",
+            "code_pill": "ollama run llama3 (Offline)",
+            "image_src": "images/icon_mac.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.608,
+      "duration_in_frames": 238
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 10",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 250,
+      "on_screen_text": "Chạy Local AI miễn phí và bảo mật tuyệt đối",
+      "voiceover": "Nhờ quan-tai-dây-sần, ai cũng có thể sở hữu một trợ lý ây-ai riêng ngay trên máy tính. Pho-lâu niu-rồ xích-nồ để đón xem Tập 11 về ây-ai đa phương thức nhé!",
+      "visual_data": {
+        "cta_text": "Máy bạn bao nhiêu GB RAM? Comment để mình gợi ý model local phù hợp!",
+        "episode_label": "HỌC AI EP.10 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.194
+    }
+  ]
+}

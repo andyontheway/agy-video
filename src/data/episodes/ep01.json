@@ -1,0 +1,141 @@
+{
+  "id": "ep01",
+  "episodeNumber": 1,
+  "channel": "Neural Signal",
+  "title": "Tại sao RAM là 'vua' mới trong thời đại AI?",
+  "subtitle": "Kiến trúc AI & Băng thông bộ nhớ",
+  "topic": "Hardware & AI Architecture",
+  "location": "Neural Signal • EP.01",
+  "aspectRatio": "9:16",
+  "template": "TechExplainer",
+  "fps": 30,
+  "transitionFrames": 10,
+  "showSubtitles": false,
+  "voiceRate": "+60%",
+  "playbackSpeed": 1.6,
+  "accentColor": "#F67030",
+  "theme": {
+    "mode": "light",
+    "background": "#FEF3E9",
+    "surface": "#FFF7F0",
+    "surfaceAlt": "#FDF4E9",
+    "accent": "#F67030",
+    "accentSoft": "#FBC299",
+    "ink": "#282725"
+  },
+  "brandLogo": "media/ep01/logo.jpg",
+  "brandBanner": "media/ep01/banner.jpg",
+  "selectedHook": "Nút thắt lớn nhất của AI hiện tại không phải là chip xử lý.",
+  "alternativeHooks": [
+    "Chip mạnh đến mấy cũng bó tay với AI nếu thiếu thứ này.",
+    "Tại sao 8GB RAM từng rất mượt, nhưng sang thời AI lại hết thời?"
+  ],
+  "socialMetadata": {
+    "hashtags": [
+      "#NeuralSignal",
+      "#AI",
+      "#CongNghe",
+      "#RAM",
+      "#PhanCung"
+    ],
+    "pinnedComment": "Máy bạn hiện tại đang dùng bao nhiêu GB RAM và bạn có hay chạy AI trực tiếp trên máy không?",
+    "pinned_comment": "Máy bạn hiện tại đang dùng bao nhiêu GB RAM và bạn có hay chạy AI trực tiếp trên máy không?"
+  },
+  "audio": {
+    "bgmSrc": "audio/music/ambient_pad.wav",
+    "bgmVolumeDuringVo": 0.12,
+    "bgmVolumeIdle": 0.24,
+    "sfx": {
+      "whoosh": "audio/sfx/whoosh.wav",
+      "tick": "audio/sfx/tick.wav",
+      "chime": "audio/sfx/chime.wav"
+    }
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "order": 1,
+      "section": "Hook",
+      "kicker": "01 / HOOK",
+      "headline": "Nút thắt lớn nhất của AI hiện tại",
+      "onScreenText": "NÚT THẮT CỦA AI = RAM",
+      "voiceover": "Nút thắt lớn nhất của AI hiện tại không phải là chip xử lý... mà là RAM.",
+      "narration": "Nút thắt lớn nhất của AI hiện tại không phải là chip xử lý... mà là RAM.",
+      "visualComponent": "BottleneckDiagram",
+      "visualDescription": "Biểu đồ 2 khối: khối CPU/GPU sáng rực 100%, đường ống nối từ khối RAM bị bóp nghẹt, các hạt dữ liệu kẹt cứng lại.",
+      "audioSrc": "audio/vo/ep01/scene_1.mp3",
+      "audioDurationSec": 3.312,
+      "durationInFrames": 110,
+      "media": null,
+      "sfxCue": "whoosh"
+    },
+    {
+      "id": "2",
+      "order": 2,
+      "section": "Problem",
+      "kicker": "02 / VẤN ĐỀ",
+      "headline": "Nghịch lý Chip siêu mạnh nhưng AI chạy ì ạch",
+      "onScreenText": "Chip mạnh + RAM yếu = Chậm",
+      "voiceover": "Ngày xưa, mua máy tính ta cứ nhìn chip mạnh nhất. Nhưng khi chạy AI ngay trên máy, một con chip siêu mạnh đi cùng RAM yếu vẫn chậm như rùa. Tại sao?",
+      "narration": "Ngày xưa, mua máy tính ta cứ nhìn chip mạnh nhất. Nhưng khi chạy AI ngay trên máy, một con chip siêu mạnh đi cùng RAM yếu vẫn chậm như rùa. Tại sao?",
+      "visualComponent": "SpeedVsProgressBar",
+      "visualDescription": "Mũi tên tốc độ cao (đại diện cho Chip) bị chặn đứng bởi một thanh tiến trình tải dữ liệu chạy ì ạch.",
+      "audioSrc": "audio/vo/ep01/scene_2.mp3",
+      "audioDurationSec": 6.936,
+      "durationInFrames": 219,
+      "media": null,
+      "sfxCue": "tick"
+    },
+    {
+      "id": "3",
+      "order": 3,
+      "section": "Explanation",
+      "kicker": "03 / CƠ CHẾ AI",
+      "headline": "Mỗi từ mới đều phải quét toàn bộ bộ não Model",
+      "onScreenText": "1 từ mới = Quét toàn bộ Model",
+      "voiceover": "Khác với phần mềm thường, một mô hình AI chứa hàng tỷ tham số. Điều điên rồ là: để AI viết ra đúng một từ tiếp theo, máy tính phải lôi gần như toàn bộ bộ não nặng hàng chục Gigabyte đó từ RAM sang chip để tính toán. RAM nhỏ quá thì AI không chạy nổi. Còn RAM chậm, chip mạnh đến mấy cũng phải ngồi... chờ.",
+      "narration": "Khác với phần mềm thường, một mô hình AI chứa hàng tỷ tham số. Điều điên rồ là: để AI viết ra đúng một từ tiếp theo, máy tính phải lôi gần như toàn bộ bộ não nặng hàng chục Gigabyte đó từ RAM sang chip để tính toán. RAM nhỏ quá thì AI không chạy nổi. Còn RAM chậm, chip mạnh đến mấy cũng phải ngồi... chờ.",
+      "visualComponent": "ModelMatrixTransfer",
+      "visualDescription": "Khối lưới ma trận lớn ghi 'AI Model'. Mỗi lần một từ mới hiện ra, toàn bộ khối lưới sáng lên và đẩy luồng sáng qua đường ống vào lõi chip. Đường ống hẹp làm lõi chip nhấp nháy chữ 'WAITING...'.",
+      "audioSrc": "audio/vo/ep01/scene_3.mp3",
+      "audioDurationSec": 13.056,
+      "durationInFrames": 402,
+      "media": null,
+      "sfxCue": "tick"
+    },
+    {
+      "id": "4",
+      "order": 4,
+      "section": "HiddenInsight",
+      "kicker": "04 / BÍ MẬT KIẾN TRÚC",
+      "headline": "Cuộc đua Dung lượng & Băng thông HBM",
+      "onScreenText": "Dung lượng (GB) vs. Băng thông (GB/s)",
+      "voiceover": "Và đây là điều ít ai để ý: Thời đại AI không chỉ cần nhiều GB RAM, mà cần băng thông RAM cực lớn. Đó là lý do chip AI của Nvidia đắt đỏ nhờ bộ nhớ HBM xếp chồng, còn máy tính cá nhân thì đang chạy đua bộ nhớ hợp nhất tốc độ cao.",
+      "narration": "Và đây là điều ít ai để ý: Thời đại AI không chỉ cần nhiều GB RAM, mà cần băng thông RAM cực lớn. Đó là lý do chip AI của Nvidia đắt đỏ nhờ bộ nhớ HBM xếp chồng, còn máy tính cá nhân thì đang chạy đua bộ nhớ hợp nhất tốc độ cao.",
+      "visualComponent": "CapacityVsBandwidthSplit",
+      "visualDescription": "Chia đôi màn hình: trái là Dung lượng (khối hộp mở rộng kích thước), phải là Băng thông (đường cao tốc nhiều làn với vạch sáng chạy cực nhanh). Chuyển cảnh sang khối 3D xếp chồng mô phỏng HBM.",
+      "audioSrc": "audio/vo/ep01/scene_4.mp3",
+      "audioDurationSec": 9.72,
+      "durationInFrames": 302,
+      "media": null,
+      "sfxCue": "whoosh"
+    },
+    {
+      "id": "5",
+      "order": 5,
+      "section": "Outro_CTA",
+      "kicker": "05 / TỔNG KẾT",
+      "headline": "Chọn máy cho kỷ nguyên AI: Nhìn RAM trước tiên",
+      "onScreenText": "Máy bạn bao nhiêu GB RAM? 👇",
+      "voiceover": "Nên lần tới khi chọn máy cho kỷ nguyên AI, đừng chỉ nhìn tên con chip. Hãy nhìn RAM trước tiên. Máy bạn hiện tại đang bao nhiêu GB RAM? Bình luận bên dưới nhé!",
+      "narration": "Nên lần tới khi chọn máy cho kỷ nguyên AI, đừng chỉ nhìn tên con chip. Hãy nhìn RAM trước tiên. Máy bạn hiện tại đang bao nhiêu GB RAM? Bình luận bên dưới nhé!",
+      "visualComponent": "ChecklistAndLogoOutro",
+      "visualDescription": "Checklist hiện lần lượt: [✓] Dung lượng RAM -> [✓] Băng thông RAM. Logo Neural Signal xuất hiện gọn gàng ở 2 giây cuối.",
+      "audioSrc": "audio/vo/ep01/scene_5.mp3",
+      "audioDurationSec": 7.752,
+      "durationInFrames": 243,
+      "media": null,
+      "sfxCue": "chime"
+    }
+  ]
+}

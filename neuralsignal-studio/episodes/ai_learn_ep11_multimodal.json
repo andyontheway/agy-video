@@ -1,0 +1,195 @@
+{
+  "id": "ai_learn_ep11_multimodal",
+  "title": "Học AI Tập 11: Multimodal AI — Cách AI nhìn và nghe như người",
+  "subtitle": "Series Học Tập AI • Tập 11",
+  "channel": "Neural Signal",
+  "episode_number": 11,
+  "topic": "AI Fundamentals • Multimodal",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 32.181
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glass"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 11",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 165,
+      "on_screen_text": "LÀM SAO AI VỪA ĐỌC CHỮ VỪA XEM ĐƯỢC VIDEO?",
+      "voiceover": "Ây-ai thế hệ mới không chỉ đọc chữ mà còn nhìn ảnh, nghe giọng nói và xem cả vi-đê-ô. Công nghệ đứng sau gọi là mân-ti-mô-đồ ây-ai.",
+      "visual_data": {
+        "title": "MULTIMODAL AI:\nMỘT BỘ NÃO ĐA GIÁC QUAN",
+        "highlight_words": [
+          "MULTIMODAL AI",
+          "ĐA GIÁC QUAN"
+        ]
+      },
+      "media_src": "images/icon_video.svg",
+      "duration_sec": 5.292
+    },
+    {
+      "order": 2,
+      "scene_id": "how_multimodal_works",
+      "section_label": "Cơ chế hoạt động",
+      "kicker": "01 / MỌI THỨ ĐỀU THÀNH TOKEN",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 217,
+      "on_screen_text": "Ảnh, Âm thanh, Văn bản → Cùng một ngôn ngữ số",
+      "voiceover": "Bí mật rất đơn giản: ảnh bị cắt thành các ô vuông nhỏ, âm thanh cắt thành từng lát sóng, rồi tất cả đều được mã hóa thành tô-kần giống hệt văn bản để nạp chung vào một bộ não xử lý.",
+      "visual_data": {
+        "title": "CÁCH MULTIMODAL AI XỬ LÝ",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Cắt nhỏ dữ liệu (Encoder)",
+            "desc": "Chia ảnh thành các mảnh nhỏ (patches) và âm thanh thành khung sóng"
+          },
+          {
+            "step": "02",
+            "title": "Đưa về cùng không gian Token",
+            "desc": "Biến ảnh, tiếng, chữ thành chung một định dạng vector số"
+          },
+          {
+            "step": "03",
+            "title": "Hiểu chéo ngữ cảnh",
+            "desc": "Suy luận đồng thời cả hình ảnh lẫn âm thanh chỉ trong 1 lượt chạy"
+          }
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 6.908
+    },
+    {
+      "order": 3,
+      "scene_id": "multimodal_apps",
+      "section_label": "Ứng dụng thực tế",
+      "kicker": "02 / ỨNG DỤNG ĐỜI THỰC",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "duration_in_frames": 207,
+      "on_screen_text": "Từ chụp ảnh hóa đơn đến chia sẻ màn hình sửa lỗi",
+      "voiceover": "Nhờ đa phương thức, bạn có thể chụp ảnh bảng trắng để ây-ai xuất ra cốt giao diện, gửi file ghi âm cuộc họp để tóm tắt, hoặc bật ca-mê-ra hỏi ây-ai trực tiếp theo thời gian thực.",
+      "visual_data": {
+        "title": "3 ỨNG DỤNG MULTIMODAL CỰC MẠNH",
+        "items": [
+          "Ảnh → Code: Chụp bản vẽ tay hoặc giao diện để tạo web ngay lập tức",
+          "Video & Audio: Tóm tắt video dài, phân tích cảm xúc giọng nói",
+          "Trợ lý trực tiếp: Chia sẻ màn hình để AI chỉ từng bước sửa lỗi"
+        ]
+      },
+      "media_src": "images/icon_agent.svg",
+      "duration_sec": 6.555
+    },
+    {
+      "scene_id": "multimodal_diagram",
+      "section_label": "Sơ đồ hợp nhất",
+      "kicker": "03 / KHÔNG GIAN ĐA PHƯƠNG THỨC",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_vector.svg",
+      "on_screen_text": "Mọi dữ liệu hội tụ về cùng Vector",
+      "voiceover": "Đây là điều kỳ diệu của đa phương thức: chữ viết, mảnh ảnh và âm thanh đều được mã hóa vào chung một không gian véc-tơ duy nhất, nên mô hình có thể hiểu và suy luận xuyên suốt cả ba.",
+      "visual_data": {
+        "title": "HỢP NHẤT CHỮ • ẢNH • ÂM THANH",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "ĐẦU VÀO",
+            "title": "Text + Image Patches + Audio",
+            "desc": "Ảnh chia ô nhỏ, âm thanh cắt lát sóng cùng chữ viết",
+            "code_pill": "[Text] + [Vision] + [Wave]",
+            "image_src": "images/icon_video.svg"
+          },
+          {
+            "tag": "SHARED SPACE",
+            "title": "Chiếu chung vào 1 Embedding Space",
+            "desc": "Ảnh 'con mèo' và chữ 'con mèo' nằm sát nhau trên bản đồ số",
+            "code_pill": "Unified Multimodal Tokens",
+            "image_src": "images/icon_vector.svg"
+          },
+          {
+            "tag": "ĐẦU RA",
+            "title": "Phản hồi thông minh tức thì",
+            "desc": "Đọc hóa đơn, debug màn hình code hoặc đối thoại giọng nói",
+            "code_pill": "See • Hear • Speak Real-time",
+            "image_src": "images/icon_ai.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.732,
+      "duration_in_frames": 212
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 11",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 234,
+      "on_screen_text": "Đừng chỉ gõ chữ, hãy gửi ảnh và giọng nói cho AI",
+      "voiceover": "Khai thác cả ảnh, tiếng và vi-đê-ô sẽ giúp bạn dùng ây-ai nhanh gấp nhiều lần chỉ gõ chữ. Pho-lâu niu-rồ xích-nồ để đón xem Tập 12 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn hay gửi ảnh hay file âm thanh cho AI xử lý không?",
+        "episode_label": "HỌC AI EP.11 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.695
+    }
+  ]
+}

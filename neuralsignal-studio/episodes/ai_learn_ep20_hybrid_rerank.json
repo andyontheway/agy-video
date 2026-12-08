@@ -1,0 +1,208 @@
+{
+  "id": "ai_learn_ep20_hybrid_rerank",
+  "title": "Học AI Tập 20: Hybrid Search & Reranking — Làm RAG tìm chuẩn gấp đôi",
+  "subtitle": "Series Học Tập AI • Tập 20",
+  "channel": "Neural Signal",
+  "episode_number": 20,
+  "topic": "AI Fundamentals • RAG Optimization",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 34.994
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "bokeh_orbs",
+    "surface_effect": "bevel_emboss"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#CFE3B2",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#CFE3B2"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 20",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 211,
+      "on_screen_text": "TÌM BẰNG VECTOR THÔI LÀ CHƯA ĐỦ",
+      "voiceover": "Tìm kiếm bằng véc-tơ rất giỏi hiểu ý nghĩa, nhưng lại hay tìm trật các mã sản phẩm hay tên riêng. Giải pháp chuẩn sản phẩm thật là hai-bờ-rít xớt kết hợp ri-ran-king.",
+      "visual_data": {
+        "title": "HYBRID SEARCH &\nRERANKING CHO RAG",
+        "highlight_words": [
+          "HYBRID SEARCH",
+          "RERANKING"
+        ]
+      },
+      "media_src": "images/icon_vector.svg",
+      "duration_sec": 6.81
+    },
+    {
+      "order": 2,
+      "scene_id": "pipeline_flow",
+      "section_label": "Quy trình 3 bước",
+      "kicker": "01 / BỘ LỌC 2 TẦNG",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 301,
+      "on_screen_text": "Tìm song song → Chấm điểm lại → Lấy Top 5 chuẩn nhất",
+      "voiceover": "Bước 1, hệ thống chạy song song cả tìm từ khóa lẫn tìm véc-tơ để gom về 30 đoạn ứng viên. Bước 2, một mô hình ri-ran-kơ chuyên dụng đọc kỹ và xếp hạng lại. Bước 3, chỉ đưa đúng 5 đoạn chuẩn nhất vào eo-eo-em.",
+      "visual_data": {
+        "title": "QUY TRÌNH TÌM KIẾM 2 TẦNG",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Hybrid Search (Tìm rộng)",
+            "desc": "Kết hợp Keyword (BM25) + Vector Search để không sót mã số hay ngữ nghĩa"
+          },
+          {
+            "step": "02",
+            "title": "Reranking (Lọc tinh)",
+            "desc": "Model Reranker chấm điểm lại 30 kết quả đầu theo độ sát câu hỏi"
+          },
+          {
+            "step": "03",
+            "title": "Đưa Top 3–5 vào LLM",
+            "desc": "Ngữ cảnh siêu sạch, tiết kiệm Token và giảm tối đa ảo giác"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 9.711
+    },
+    {
+      "order": 3,
+      "scene_id": "accuracy_chart",
+      "section_label": "Biểu đồ độ chính xác",
+      "kicker": "02 / MỨC ĐỘ CẢI THIỆN",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "duration_in_frames": 161,
+      "on_screen_text": "Thêm Reranker là nâng cấp đáng tiền nhất",
+      "voiceover": "Trong thực tế, chỉ cần lắp thêm bước tìm kiếm lai và xếp hạng lại, tỷ lệ tìm trúng tài liệu của hệ thống rác thường tăng vọt rõ rệt.",
+      "visual_data": {
+        "title": "TỶ LỆ TÌM ĐÚNG TÀI LIỆU (%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Chỉ Vector Search",
+            "value": 68,
+            "color": "#CBD5E1"
+          },
+          {
+            "label": "Hybrid Search",
+            "value": 82,
+            "color": "#F6D6B8"
+          },
+          {
+            "label": "Hybrid + Reranking",
+            "value": 94,
+            "color": "#D0683A"
+          }
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 5.047
+    },
+    {
+      "scene_id": "hybrid_diagram",
+      "section_label": "Sơ đồ 2 pha",
+      "kicker": "03 / HYBRID SEARCH + RERANKER",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Lọc rộng 50 ứng viên → Chốt 5 đoạn chuẩn nhất",
+      "voiceover": "Kết hợp cả tìm theo từ khóa chính xác lẫn véc-tơ ngữ nghĩa để gom 50 đoạn liên quan, sau đó mô hình ri-ranh-cơ đọc sâu từng cặp câu hỏi để chọn đúng 5 đoạn xịn nhất đưa cho eo-eo-em.",
+      "visual_data": {
+        "title": "KIẾN TRÚC HYBRID SEARCH + RERANK",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "TÌM SONG SONG",
+            "title": "BM25 Từ khóa + Vector Ngữ nghĩa",
+            "desc": "Không sót mã SKU/tên riêng lẫn câu hỏi diễn đạt khác chữ",
+            "code_pill": "Top 25 Keyword + Top 25 Vector",
+            "image_src": "images/icon_database.svg"
+          },
+          {
+            "tag": "RERANKER",
+            "title": "Cross-Encoder chấm điểm lại",
+            "desc": "So khớp trực tiếp câu hỏi với từng đoạn văn ứng viên",
+            "code_pill": "Score 50 → Keep Top 5 (91%)",
+            "image_src": "images/icon_ai.svg"
+          },
+          {
+            "tag": "LLM ANSWER",
+            "title": "Sinh câu trả lời sạch & chuẩn",
+            "desc": "Giảm nhiễu ngữ cảnh và tăng độ chính xác lên tới 91%",
+            "code_pill": "Grounded Response ✓",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.81,
+      "duration_in_frames": 215
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 20",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 232,
+      "on_screen_text": "Tập 21: Streaming & Latency — Làm app AI phản hồi tức thì",
+      "voiceover": "Tìm rộng trước, lọc tinh sau — đó là bí quyết của mọi hệ thống tìm kiếm ây-ai xịn. Pho-lâu niu-rồ xích-nồ để đón xem Tập 21 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đã từng nghe đến Reranker trước đây chưa?",
+        "episode_label": "HỌC AI EP.20 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.616
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "ai_learn_ep24_open_vs_closed",
+  "title": "Học AI Tập 24: AI Mã nguồn mở vs Đóng — Nên chọn loại nào?",
+  "subtitle": "Series Học Tập AI • Tập 24",
+  "channel": "Neural Signal",
+  "episode_number": 24,
+  "topic": "AI Fundamentals • Models",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 35.279
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "tactile_paper",
+    "surface_effect": "satin"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "film_grain",
+    "intensity": 0.25,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 24",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 230,
+      "on_screen_text": "MODEL MÃ NGUỒN MỞ ĐANG ĐUỔI SÁT MODEL ĐÓNG",
+      "voiceover": "Làm sản phẩm ây-ai nên gọi ây-pi-ai từ các ông lớn như gi-pi-ti, cờ-lốt, gie-mi-nai hay tự chạy mô hình mã nguồn mở như la-ma, quy-oen? So sánh nhanh trong 60 giây.",
+      "visual_data": {
+        "title": "OPEN-SOURCE vs\nCLOSED-SOURCE AI",
+        "highlight_words": [
+          "OPEN-SOURCE",
+          "CLOSED-SOURCE"
+        ]
+      },
+      "media_src": "images/icon_cloud.svg",
+      "duration_sec": 7.462
+    },
+    {
+      "order": 2,
+      "scene_id": "compare_models",
+      "section_label": "So sánh 2 phe",
+      "kicker": "01 / ĐƯỢC GÌ & MẤT GÌ",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 257,
+      "on_screen_text": "Tiện lợi & Mạnh nhất vs Bảo mật & Tự chủ",
+      "voiceover": "Mô hình đóng luôn dẫn đầu về độ thông minh và cắm ây-pi-ai là chạy ngay, nhưng bạn phải gửi dữ liệu ra ngoài. Mô hình mở cho phép tự chạy trên máy chủ riêng, bảo mật tuyệt đối và không lo bị đổi giá đột ngột.",
+      "visual_data": {
+        "left": {
+          "title": "Closed-Source (API)",
+          "image": "images/icon_ai.svg",
+          "items": [
+            "Thông minh nhất, đa phương thức mạnh",
+            "Không cần lo phần cứng GPU",
+            "Phụ thuộc nhà cung cấp & phí Token"
+          ]
+        },
+        "right": {
+          "title": "Open-Source (Tự chủ)",
+          "image": "images/icon_workflow.svg",
+          "items": [
+            "Chạy local/server riêng, bảo mật 100%",
+            "Tự do tinh chỉnh (Fine-tune) sâu",
+            "Tốn công vận hành & phần cứng mạnh"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 8.216
+    },
+    {
+      "order": 3,
+      "scene_id": "hybrid_strategy",
+      "section_label": "Chiến lược kết hợp",
+      "kicker": "02 / CÁCH LÀM KHÔN NGOAN",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 204,
+      "on_screen_text": "Đừng chọn 1, hãy kết hợp cả 2",
+      "voiceover": "Thực tế các đội ngũ giỏi đều dùng song song: gọi mô hình đóng cho các bài toán suy luận cực khó, và dùng mô hình mở chạy lô-cồ cho dữ liệu nhạy cảm hoặc tác vụ lặp lại nhiều.",
+      "visual_data": {
+        "title": "CHIẾN LƯỢC KẾT HỢP (HYBRID)",
+        "items": [
+          "Dữ liệu công khai, cần trí tuệ cao → Dùng API Closed-Source",
+          "Dữ liệu nội bộ nhạy cảm → Chạy Open-Source trên máy riêng",
+          "Thiết kế code tách lớp để đổi model chỉ trong 1 dòng cấu hình"
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 6.487
+    },
+    {
+      "scene_id": "hybrid_model_diagram",
+      "section_label": "Kiến trúc lai",
+      "kicker": "03 / KIẾN TRÚC HYBRID AI",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "Kết hợp Cloud mạnh + Local bảo mật",
+      "voiceover": "Giải pháp thông minh nhất cho doanh nghiệp là kiến trúc lai: dữ liệu nhạy cảm xử lý ngay bằng mô hình mã nguồn mở tại chỗ, còn tác vụ suy luận phức tạp mới gọi ây-pi-ai mô hình đóng.",
+      "visual_data": {
+        "title": "KIẾN TRÚC LAI OPEN + CLOSED AI",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "PHÂN LOẠI",
+            "title": "Kiểm tra độ nhạy cảm dữ liệu",
+            "desc": "Tách riêng dữ liệu khách hàng/tài chính khỏi yêu cầu chung",
+            "code_pill": "PII / Private vs Public Task",
+            "image_src": "images/icon_security.svg"
+          },
+          {
+            "tag": "LOCAL OPEN",
+            "title": "Llama / Qwen nội bộ xử lý mật",
+            "desc": "0 đồng phí API, dữ liệu không bao giờ rời khỏi máy chủ",
+            "code_pill": "Self-Hosted Open Weights",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "CLOUD CLOSED",
+            "title": "Claude / Gemini / GPT giải bài khó",
+            "desc": "Gọi API đóng cho suy luận sâu, viết code & tổng hợp chiến lược",
+            "code_pill": "Frontier Model API",
+            "image_src": "images/icon_cloud.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.698,
+      "duration_in_frames": 211
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 24",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 226,
+      "on_screen_text": "Tập 25: Cách thiết kế bộ nhớ cho AI Agent",
+      "voiceover": "Không có mô hình nào tốt nhất cho mọi việc, chỉ có mô hình phù hợp nhất với bài toán của bạn. Pho-lâu niu-rồ xích-nồ để đón xem Tập 25 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn nghiêng về phe dùng API tiện lợi hay tự chạy Local AI?",
+        "episode_label": "HỌC AI EP.24 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.416
+    }
+  ]
+}

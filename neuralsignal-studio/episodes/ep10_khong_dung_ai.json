@@ -1,0 +1,223 @@
+{
+  "audio" : {
+    "bgm_src" : "audio\/ambient_pad.wav",
+    "bgm_volume_during_vo" : 0.12,
+    "bgm_volume_idle" : 0.23999999999999999,
+    "playback_speed" : 1.6000000000000001,
+    "tail_padding_sec" : 1,
+    "total_duration_sec" : 34.627000000000002,
+    "voice_id" : "vi-VN-NamMinhNeural",
+    "voice_rate" : "+60%",
+    "voice_tone" : "natural",
+    "voiceover_src" : "audio\/voiceover.mp3"
+  },
+  "branding" : {
+    "banner_src" : "images\/banner.jpg",
+    "channel_label" : "Neural Signal",
+    "logo_src" : "images\/logo.jpg"
+  },
+  "channel" : "Neural Signal",
+  "episode_number" : 10,
+  "id" : "ep10_khong_dung_ai",
+  "scenes" : [
+    {
+      "duration_in_frames" : 210,
+      "duration_sec" : 6.6539999999999999,
+      "kicker" : "01 \/ THỰC TẾ PHŨ PHÀNG",
+      "on_screen_text" : "KHÔNG DÙNG AI BÂY GIỜ SẼ RA SAO?",
+      "order" : 1,
+      "scene_id" : "hook",
+      "section_label" : "Hook",
+      "sfx" : "impact",
+      "template" : "hook_title",
+      "visual_data" : {
+        "highlight_words" : [
+          "KHÔNG DÙNG AI",
+          "XẢY RA"
+        ],
+        "title" : "KHÔNG DÙNG AI LÚC NÀY:\nCHUYỆN GÌ SẼ XẢY RA?"
+      },
+      "voiceover" : "Nếu ở thời điểm này bạn vẫn chọn làm mọi thứ thủ công mà không dùng AI, bạn sẽ không mất việc ngay ngày mai. Nhưng bạn đang tự đẩy mình vào thế bất lợi cực lớn."
+    },
+    {
+      "duration_in_frames" : 229,
+      "duration_sec" : 7.2850000000000001,
+      "kicker" : "02 \/ KHOẢNG CÁCH TỐC ĐỘ",
+      "on_screen_text" : "Làm thủ công vs Dùng AI hỗ trợ",
+      "order" : 2,
+      "scene_id" : "manual_vs_ai",
+      "section_label" : "So sánh",
+      "sfx" : "whoosh",
+      "template" : "comparison_split",
+      "visual_data" : {
+        "left" : {
+          "image_src" : "images\/badge_cross.svg",
+          "label" : "Không dùng AI",
+          "specs" : [
+            {
+              "key" : "Điểm 1",
+              "value" : "Tốn hàng giờ cho việc lặp lại"
+            },
+            {
+              "key" : "Điểm 2",
+              "value" : "Tốc độ thử nghiệm rất chậm"
+            },
+            {
+              "key" : "Điểm 3",
+              "value" : "Dễ quá tải khi việc tăng lên"
+            }
+          ]
+        },
+        "right" : {
+          "image_src" : "images\/icon_workflow.svg",
+          "label" : "Có AI làm đòn bẩy",
+          "specs" : [
+            {
+              "key" : "Điểm 1",
+              "value" : "Xong bản nháp trong vài phút"
+            },
+            {
+              "key" : "Điểm 2",
+              "value" : "Test nhiều ý tưởng cùng lúc"
+            },
+            {
+              "key" : "Điểm 3",
+              "value" : "Tập trung vào quyết định chính"
+            }
+          ]
+        },
+        "winner" : "right"
+      },
+      "voiceover" : "Cùng một đầu việc, người làm tay mất cả buổi để tổng hợp, viết nháp và chỉnh sửa. Còn người biết dùng AI xử lý xong phần thô chỉ trong 15 phút để dồn sức cho việc quan trọng hơn."
+    },
+    {
+      "duration_in_frames" : 232,
+      "duration_sec" : 7.3739999999999997,
+      "kicker" : "03 \/ 3 ĐIỀU BẠN ĐÁNH MẤT",
+      "on_screen_text" : "3 hệ quả nếu đứng ngoài cuộc chơi",
+      "order" : 3,
+      "scene_id" : "three_consequences",
+      "section_label" : "3 Hệ quả",
+      "sfx" : "error",
+      "template" : "bullet_list",
+      "visual_data" : {
+        "items" : [
+          {
+            "color" : "#F9F2E8",
+            "icon" : "✦",
+            "index_label" : "01",
+            "subtext" : "Cùng 8 tiếng nhưng làm ít việc hơn hẳn",
+            "text" : "Tụt hậu năng suất"
+          },
+          {
+            "color" : "#F9F2E8",
+            "icon" : "✦",
+            "index_label" : "02",
+            "subtext" : "Đối thủ giao hàng nhanh hơn với chi phí thấp hơn",
+            "text" : "Mất lợi thế giá"
+          },
+          {
+            "color" : "#F9F2E8",
+            "icon" : "✦",
+            "index_label" : "03",
+            "subtext" : "Tiêu chuẩn tuyển dụng đã mặc định biết dùng AI",
+            "text" : "Chậm thích nghi"
+          }
+        ],
+        "list_title" : "3 BẤT LỢI KHI TỪ CHỐI AI"
+      },
+      "voiceover" : "Đứng ngoài làn sóng AI lúc này đồng nghĩa với 3 bất lợi rõ rệt: bạn bán thời gian với giá ngày càng rẻ, mất dần lợi thế khi ứng tuyển hoặc báo giá khách hàng, và bị bỏ lại khi tiêu chuẩn ngành đã thay đổi."
+    },
+    {
+      "duration_in_frames" : 196,
+      "duration_sec" : 6.1879999999999997,
+      "kicker" : "04 \/ BỨC TRANH THỰC TẾ",
+      "on_screen_text" : "Chênh lệch khối lượng việc hoàn thành",
+      "order" : 4,
+      "scene_id" : "output_chart",
+      "section_label" : "Biểu đồ năng suất",
+      "sfx" : "rise",
+      "template" : "bar_chart",
+      "visual_data" : {
+        "bars" : [
+          {
+            "color" : "#CFE3B2",
+            "label" : "Làm thủ công 100%",
+            "unit" : "%",
+            "value" : 30
+          },
+          {
+            "color" : "#CFE3B2",
+            "label" : "Dùng AI cơ bản",
+            "unit" : "%",
+            "value" : 65
+          },
+          {
+            "color" : "#CFE3B2",
+            "label" : "Kết hợp AI + Quy trình",
+            "unit" : "%",
+            "value" : 95
+          }
+        ],
+        "chart_title" : "NĂNG SUẤT XỬ LÝ CÔNG VIỆC"
+      },
+      "voiceover" : "Sự chênh lệch không nằm ở việc ai chăm chỉ hơn, mà ở công cụ mỗi người cầm trên tay. Giống như việc đi bộ so với đi xe máy trên cùng một quãng đường vậy."
+    },
+    {
+      "duration_in_frames" : 244,
+      "duration_sec" : 7.1260000000000003,
+      "kicker" : "KẾT LUẬN",
+      "on_screen_text" : "AI không thay bạn, người biết dùng AI sẽ làm điều đó",
+      "order" : 5,
+      "scene_id" : "outro",
+      "section_label" : "Kết luận",
+      "sfx" : "chime",
+      "template" : "outro_cta",
+      "visual_data" : {
+        "cta_subtext" : "Comment bên dưới 👇",
+        "cta_text" : "Bạn nghĩ ngành nào bị ảnh hưởng nhanh nhất nếu không dùng AI?",
+        "episode_label" : "EP.10 • NEURAL SIGNAL",
+        "show_logo" : true
+      },
+      "voiceover" : "AI sẽ không tự lấy mất công việc của bạn, nhưng người biết dùng AI nhanh hơn và hiệu quả hơn sẽ làm điều đó. Follow Neural Signal để không bị bỏ lại phía sau nhé!"
+    }
+  ],
+  "style" : {
+    "accent" : "#D0683A",
+    "accent_soft" : "#CFE3B2",
+    "background" : "#F4EBE0",
+    "bg_preset" : "aurora_mesh",
+    "font_heading" : "Be Vietnam Pro",
+    "font_mono" : "JetBrains Mono",
+    "ink" : "#1D1B18",
+    "mode" : "light",
+    "surface" : "#F9F2E8",
+    "surface_alt" : "#F6EFE4",
+    "surface_effect" : "glass"
+  },
+  "subtitle" : "Tech & AI Explainer",
+  "subtitles" : {
+    "enabled" : false,
+    "safe_bottom_px" : 400,
+    "style" : "word_highlight"
+  },
+  "template_version" : "1.0",
+  "title" : "Nếu không dùng AI ở thời điểm này sẽ như thế nào?",
+  "topic" : "AI & Future of Work",
+  "vfx" : {
+    "color" : "#FFB7C5",
+    "intensity" : 0.34999999999999998,
+    "preset" : "none",
+    "sakura" : {
+      "color" : "#FFB7C5",
+      "enabled" : false,
+      "intensity" : 0.34999999999999998
+    }
+  },
+  "video" : {
+    "fps" : 30,
+    "height" : 1920,
+    "transition_frames" : 10,
+    "width" : 1080
+  }
+}

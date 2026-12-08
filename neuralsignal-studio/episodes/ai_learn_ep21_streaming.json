@@ -1,0 +1,195 @@
+{
+  "id": "ai_learn_ep21_streaming",
+  "title": "Học AI Tập 21: Streaming & Latency — Bí quyết làm app AI nhanh hơn",
+  "subtitle": "Series Học Tập AI • Tập 21",
+  "channel": "Neural Signal",
+  "episode_number": 21,
+  "topic": "AI Fundamentals • Performance",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 34.994
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "satin_waves",
+    "surface_effect": "neumorphism"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "none",
+    "intensity": 0.25,
+    "color": "#FFB7C5",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#FFB7C5"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 21",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 213,
+      "on_screen_text": "TẠI SAO AI HIỆN TỪNG CHỮ THAY VÌ HIỆN CẢ ĐOẠN?",
+      "voiceover": "Bạn có bao giờ thắc mắc tại sao các app ây-ai luôn chạy chữ từng từ một như máy đánh chữ không? Đó không phải làm màu, mà là kỹ thuật xờ-chim-ming để cứu trải nghiệm người dùng.",
+      "visual_data": {
+        "title": "STREAMING & LATENCY:\nTỐC ĐỘ TRONG APP AI",
+        "highlight_words": [
+          "STREAMING",
+          "LATENCY"
+        ]
+      },
+      "media_src": "images/icon_cloud.svg",
+      "duration_sec": 6.898
+    },
+    {
+      "order": 2,
+      "scene_id": "wait_vs_stream",
+      "section_label": "So sánh",
+      "kicker": "01 / CẢM GIÁC CHỜ ĐỢI",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 235,
+      "on_screen_text": "Chờ 15 giây trắng màn hình vs Đọc ngay sau 0.5 giây",
+      "voiceover": "Nếu bắt người dùng nhìn vòng xoay lốt-đing suốt 15 giây mới hiện cả bài văn, họ sẽ tắt app ngay. Nhờ xờ-chim-ming, ây-ai sinh ra tô-kần nào là bắn thẳng ra màn hình ngay lập tức.",
+      "visual_data": {
+        "left": {
+          "title": "Không Streaming",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Chờ 10–20 giây màn hình trắng",
+            "Người dùng tưởng app bị treo",
+            "Tỷ lệ thoát trang cực cao"
+          ]
+        },
+        "right": {
+          "title": "Bật Streaming (SSE)",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Hiện chữ đầu tiên sau < 1 giây",
+            "Đọc song song lúc AI đang viết",
+            "Cảm giác mượt và nhanh gấp nhiều lần"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 7.496
+    },
+    {
+      "order": 3,
+      "scene_id": "two_metrics",
+      "section_label": "2 Chỉ số tốc độ",
+      "kicker": "02 / 2 CHỈ SỐ CẦN ĐO",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 281,
+      "on_screen_text": "TTFT (Thời gian ra chữ đầu) & TPS (Tốc độ sinh chữ)",
+      "voiceover": "Khi tối ưu tốc độ app ây-ai, hãy theo dõi 2 chỉ số: Ti-ti-ép-ti là thời gian chờ tới tô-kần đầu tiên, và Ti-pi-ét là số tô-kần sinh ra mỗi giây. Với app trò chuyện, chữ đầu tiên ra càng nhanh càng tốt.",
+      "visual_data": {
+        "title": "2 CHỈ SỐ TỐC ĐỘ CỦA LLM",
+        "items": [
+          "TTFT (Time To First Token): Thời gian chờ chữ đầu tiên xuất hiện",
+          "TPS (Tokens Per Second): Tốc độ gõ chữ nhanh hay chậm",
+          "Mẹo tối ưu: Luôn bật stream=True và dùng model nhẹ cho tác vụ đơn giản"
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 9.025
+    },
+    {
+      "scene_id": "streaming_diagram",
+      "section_label": "Sơ đồ Stream",
+      "kicker": "03 / LUỒNG STREAMING SSE",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_cloud.svg",
+      "on_screen_text": "Đẩy từng Token ngay khi vừa sinh ra",
+      "voiceover": "Thay vì đợi mô hình viết xong hết 500 chữ mới gửi một cục qua mạng, kỹ thuật xờ-trim-ming mở luồng dữ liệu đẩy thẳng từng tô-kần về màn hình ngay từ giây thứ 0 phẩy 5.",
+      "visual_data": {
+        "title": "SO SÁNH LUỒNG TRẢ CHỮ STREAMING",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "TTFT ~0.5s",
+            "title": "Time to First Token cực nhanh",
+            "desc": "Người dùng thấy chữ đầu tiên hiện ra gần như ngay lập tức",
+            "code_pill": "SSE Event: token_1 → UI",
+            "image_src": "images/icon_cloud.svg"
+          },
+          {
+            "tag": "TPS STREAM",
+            "title": "Tokens Per Second chảy liên tục",
+            "desc": "Từng từ nối đuôi nhau theo tốc độ đọc tự nhiên của mắt",
+            "code_pill": "chunk_2 → chunk_3 → ... [DONE]",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "TRẢI NGHIỆM",
+            "title": "Cảm giác nhanh gấp 5 lần thực tế",
+            "desc": "Giữ chân người dùng, không bị tưởng app bị treo hay sập",
+            "code_pill": "Perceived Latency -80%",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.022,
+      "duration_in_frames": 191
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 21",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 200,
+      "on_screen_text": "Tập 22: Tại sao AI bịa chuyện & cách giảm ảo giác",
+      "voiceover": "Tốc độ cảm nhận quan trọng ngang ngửa độ thông minh của ây-ai. Pho-lâu niu-rồ xích-nồ để đón xem Tập 22 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn chịu chờ một app AI phản hồi tối đa bao nhiêu giây?",
+        "episode_label": "HỌC AI EP.21 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 5.553
+    }
+  ]
+}

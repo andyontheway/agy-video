@@ -1,0 +1,210 @@
+{
+  "id": "agy_ep01_goal",
+  "title": "Antigravity Tập 1: Lệnh /goal — Chống Agent sửa lan man",
+  "subtitle": "Series Antigravity • Tập 01",
+  "channel": "Neural Signal",
+  "episode_number": 1,
+  "topic": "Antigravity • /goal",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 45.097
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 01",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 265,
+      "on_screen_text": "SỬA 1 NÚT BẤM, AGENT ĐẬP LUÔN CẢ DỰ ÁN?",
+      "voiceover": "Chỉ nhờ sửa một nút bấm, sao ây-giần lại tự ý đập tan nát giao diện của cả dự án? Rất nhiều người mất cả buổi tối để khôi phục gít chỉ vì không khóa chặt đích đến. Hãy giải quyết dứt điểm bằng lệnh xờ-lát gâu!",
+      "visual_data": {
+        "title": "LỆNH /GOAL:\nKHÓA CHẶT MỤC TIÊU",
+        "highlight_words": [
+          "/GOAL",
+          "MỤC TIÊU"
+        ]
+      },
+      "media_src": "images/icon_agent.svg",
+      "duration_sec": 8.627
+    },
+    {
+      "scene_id": "why_scope_creep",
+      "section_label": "Nguyên nhân",
+      "kicker": "01 / VÌ SAO AGENT SỬA LAN MAN?",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "media_src": "images/badge_warning.svg",
+      "on_screen_text": "Không có neo mục tiêu, LLM sẽ tự 'nhiệt tình quá mức'",
+      "voiceover": "Bản chất mô hình ngôn ngữ luôn cố gắng làm bạn hài lòng bằng cách tự suy đoán thêm việc. Khi bạn viết yêu cầu mơ hồ, không giới hạn phạm vi, nó thấy chỗ nào hơi cũ là tự động tái cấu trúc luôn hàng loạt file khác ngoài ý muốn.",
+      "visual_data": {
+        "title": "3 BẪY KHI VIẾT LỆNH MƠ HỒ",
+        "items": [
+          "Không chốt tệp được sửa: AI tự tìm và đụng vào các component lân cận",
+          "Trôi ngữ cảnh khi chat dài: Sau 10 lượt, AI quên mất yêu cầu ban đầu",
+          "Thiếu tiêu chí hoàn thành: Agent tự thêm tính năng phụ gây phình code"
+        ]
+      },
+      "order": 2,
+      "duration_sec": 8.537,
+      "duration_in_frames": 266
+    },
+    {
+      "order": 3,
+      "scene_id": "goal_usage",
+      "section_label": "Cách dùng",
+      "kicker": "01 / CÚ PHÁP CHUẨN",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 225,
+      "on_screen_text": "Chốt mục tiêu rõ ràng ngay dòng đầu tiên",
+      "voiceover": "Ngay khi mở phiên mới, gõ xờ-lát gâu kèm đúng kết quả bạn muốn đạt được và phạm vi file được phép đụng vào. Mọi bước suy luận sau đó của ây-giần sẽ luôn neo chặt vào mục tiêu này.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // GOAL_LOCK",
+        "blocks": [
+          {
+            "tag": "/goal",
+            "color": "#A7F3D0",
+            "text": "Thêm nút xuất file PDF trong ExportView.swift"
+          },
+          {
+            "tag": "PHẠM VI",
+            "color": "#7DD3FC",
+            "text": "Chỉ sửa @ExportView.swift, không đụng vào layout cũ"
+          },
+          {
+            "tag": "KẾT QUẢ",
+            "color": "#FDE68A",
+            "text": "Agent bám sát đích đến, không sửa lan man"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.163
+    },
+    {
+      "scene_id": "goal_diff",
+      "section_label": "Trước vs Sau",
+      "kicker": "03 / VÍ DỤ THỰC TẾ TRONG IDE",
+      "template": "code_diff",
+      "sfx": "swoosh_fast",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Khóa đúng file, khóa đúng tiêu chí hoàn thành",
+      "voiceover": "Nhìn sự khác biệt rõ rệt: thay vì gõ 'sửa giùm nút xuất file đẹp hơn', bạn gõ xờ-lát gâu kèm đúng tên file bị ràng buộc và ghi rõ không được đụng tới phần bố cục cũ.",
+      "visual_data": {
+        "title": "SO SÁNH CÁCH RA LỆNH TRONG ANTIGRAVITY",
+        "before_label": "CHƯA DÙNG /GOAL",
+        "before_text": "Sửa giùm nút Export cho đẹp hơn.\n(AI sửa 6 file CSS + hỏng Responsive)",
+        "after_label": "ĐÃ KHÓA BẰNG /GOAL",
+        "after_text": "/goal Thêm nút xuất PDF ở @ExportView.swift.\nRàng buộc: Chỉ sửa 1 file, giữ nguyên layout cũ."
+      },
+      "order": 4,
+      "duration_sec": 6.168,
+      "duration_in_frames": 195
+    },
+    {
+      "scene_id": "goal_diagram",
+      "section_label": "Cơ chế Neo",
+      "kicker": "04 / CƠ CHẾ NEO MỤC TIÊU",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Mọi bước suy luận đều đối chiếu ngược về Goal",
+      "voiceover": "Khi kích hoạt xờ-lát gâu, an-ti-gờ-ra-vi-ti ghim mục tiêu lên đầu hệ thống như chiếc la bàn. Trước khi sửa bất kỳ dòng cốt nào, ây-giần tự kiểm tra xem thao tác đó có lệch khỏi phạm vi đã khóa hay không.",
+      "visual_data": {
+        "title": "VÒNG KIỂM SOÁT CỦA /GOAL",
+        "layout": "loop_cycle",
+        "loop_label": "↺ MỌI BƯỚC ĐỀU ĐỐI CHIẾU NGƯỢC VỀ MỤC TIÊU GỐC",
+        "nodes": [
+          {
+            "tag": "01 LOCK",
+            "title": "Ghim Đích đến & Phạm vi",
+            "desc": "Chốt đúng tên file, tính năng và điều kiện dừng"
+          },
+          {
+            "tag": "02 EXECUTE",
+            "title": "Sửa đúng phần được cấp phép",
+            "desc": "Bỏ qua các phần khác dù thấy code chưa tối ưu"
+          },
+          {
+            "tag": "03 CHECK",
+            "title": "Đối chiếu lại tiêu chí /goal",
+            "desc": "Khớp 100% mới báo cáo hoàn tất cho bạn"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 7.907,
+      "duration_in_frames": 247
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 01",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 235,
+      "on_screen_text": "Tập 2: Lệnh /btw — Hỏi nhanh bên lề siêu tiện",
+      "voiceover": "Khóa mục tiêu chuẩn ngay từ đầu giúp bạn giữ code sạch và tiết kiệm cực nhiều hạn mức. Lưu lại tập này và đón xem Tập 2 về lệnh hỏi nhanh xờ-lát bi-ti-đắp-liu nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đã từng bị AI sửa nhầm file không liên quan chưa?",
+        "episode_label": "ANTIGRAVITY EP.01 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.695
+    }
+  ]
+}

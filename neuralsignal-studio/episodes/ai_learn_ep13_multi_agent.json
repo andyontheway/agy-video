@@ -1,0 +1,202 @@
+{
+  "id": "ai_learn_ep13_multi_agent",
+  "title": "Học AI Tập 13: Multi-Agent — Xây dựng đội nhóm AI tự phối hợp",
+  "subtitle": "Series Học Tập AI • Tập 13",
+  "channel": "Neural Signal",
+  "episode_number": 13,
+  "topic": "AI Fundamentals • Multi-Agent",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 36.657
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "tactile_paper",
+    "surface_effect": "satin"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "film_grain",
+    "intensity": 0.25,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 13",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 224,
+      "on_screen_text": "1 AI ÔM ĐỒM SẼ RỐI, CHIA TEAM AI SẼ MẠNH HƠN",
+      "voiceover": "Ép một ây-ai duy nhất vừa nghiên cứu, vừa viết cốt, vừa kiểm lỗi thường làm nó quá tải ngữ cảnh. Giải pháp là chia việc cho nhiều ây-giần chuyên biệt gọi là mân-ti ây-giần.",
+      "visual_data": {
+        "title": "MULTI-AGENT:\nKHI AI LÀM VIỆC NHÓM",
+        "highlight_words": [
+          "MULTI-AGENT",
+          "LÀM VIỆC NHÓM"
+        ]
+      },
+      "media_src": "images/icon_agent.svg",
+      "duration_sec": 7.251
+    },
+    {
+      "order": 2,
+      "scene_id": "multi_agent_roles",
+      "section_label": "Mô hình đội nhóm",
+      "kicker": "01 / CHIA VAI CHUYÊN BIỆT",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 270,
+      "on_screen_text": "Quản lý chia việc → Chuyên gia thực thi → Kiểm duyệt",
+      "voiceover": "Trong hệ thống mân-ti ây-giần, mỗi ây-giần chỉ làm đúng một việc với bộ công cụ và chỉ thị riêng. Một ây-giần quản lý sẽ điều phối, giao việc cho ây-giần nghiên cứu, rồi chuyển sang ây-giần viết bài và ây-giần kiểm duyệt.",
+      "visual_data": {
+        "title": "MÔ HÌNH ĐỘI NHÓM AI AGENT",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Manager Agent (Điều phối)",
+            "desc": "Nhận mục tiêu lớn, chia nhỏ thành từng đầu việc cụ thể"
+          },
+          {
+            "step": "02",
+            "title": "Worker Agents (Thực thi)",
+            "desc": "Mỗi Agent giữ 1 vai riêng: Nghiên cứu, Viết code, Thiết kế"
+          },
+          {
+            "step": "03",
+            "title": "Reviewer Agent (Kiểm duyệt)",
+            "desc": "Chấm chéo kết quả, trả về làm lại nếu chưa đạt chuẩn"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 8.669
+    },
+    {
+      "order": 3,
+      "scene_id": "single_vs_multi",
+      "section_label": "Lưu ý thực tế",
+      "kicker": "02 / LỢI ÍCH & RỦI RO",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 231,
+      "on_screen_text": "Mạnh hơn nhưng cũng tốn Token hơn",
+      "voiceover": "Ưu điểm là ngữ cảnh của từng ây-giần luôn sạch và ít bị lẫn lộn. Nhưng mặt trái là các ây-giần nói chuyện qua lại rất tốn tô-kần, nên bạn luôn phải đặt giới hạn số vòng lặp tối đa.",
+      "visual_data": {
+        "left": {
+          "title": "Điểm mạnh",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Ngữ cảnh gọn, ít bị ảo giác",
+            "Tự kiểm lỗi chéo chất lượng cao",
+            "Dễ nâng cấp từng khâu riêng lẻ"
+          ]
+        },
+        "right": {
+          "title": "Cần cảnh giác",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Tốn Token gấp 3–5 lần",
+            "Dễ rơi vào vòng lặp vô tận",
+            "Khó theo dõi lỗi nếu thiếu Log"
+          ]
+        },
+        "winner": "left"
+      },
+      "duration_sec": 7.364
+    },
+    {
+      "scene_id": "multi_agent_diagram",
+      "section_label": "Vòng phối hợp",
+      "kicker": "03 / SƠ ĐỒ PHỐI HỢP TEAM",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Planner giao việc → Workers chạy song song",
+      "voiceover": "Thay vì nhồi nhét hết vào một hộp thoại, mô hình đội nhóm tách rạch ròi: ây-giần điều phối chia việc, các ây-giần chuyên môn xử lý song song rồi chuyển cho ây-giần kiểm duyệt chấm lại lần cuối.",
+      "visual_data": {
+        "title": "VÒNG LẶP ĐỘI NHÓM MULTI-AGENT",
+        "layout": "loop_cycle",
+        "loop_label": "↺ PHẢN HỒI ĐẾN KHI ĐẠT CHUẨN CHẤT LƯỢNG",
+        "nodes": [
+          {
+            "tag": "01 PLANNER",
+            "title": "Chia nhỏ mục tiêu",
+            "desc": "Lên kế hoạch và phân công đúng chuyên môn từng Agent"
+          },
+          {
+            "tag": "02 WORKERS",
+            "title": "Chạy song song sạch ngữ cảnh",
+            "desc": "Agent Research, Agent Code, Agent Design làm độc lập"
+          },
+          {
+            "tag": "03 REVIEWER",
+            "title": "Kiểm định chéo & Hợp nhất",
+            "desc": "Bắt lỗi lẫn nhau trước khi giao sản phẩm cho người dùng"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.633,
+      "duration_in_frames": 209
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 13",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 236,
+      "on_screen_text": "Tập 14: Cách đo lường độ thông minh của AI (Evals)",
+      "voiceover": "Xây xong đội nhóm ây-ai rồi, làm sao biết nó chạy tốt thật hay chỉ do hên? Pho-lâu niu-rồ xích-nồ để đón xem Tập 14 về ây-ai i-véo nhé!",
+      "visual_data": {
+        "cta_text": "Bạn muốn xây một team AI gồm những vị trí nào?",
+        "episode_label": "HỌC AI EP.13 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.739
+    }
+  ]
+}

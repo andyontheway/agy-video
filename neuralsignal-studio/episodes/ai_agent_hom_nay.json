@@ -1,0 +1,256 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 48.879
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 11,
+  "id": "ai_agent_hom_nay",
+  "scenes": [
+    {
+      "duration_in_frames": 224,
+      "kicker": "BẢN TIN AI • HÔM NAY",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Từ Chatbot trả lời → Agent tự vận hành",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "AI AGENT",
+          "CHỈ CHAT"
+        ],
+        "title": "AI AGENT HÔM NAY:\nKHÔNG CÒN CHỈ CHAT"
+      },
+      "voiceover": "Nếu bạn vẫn nghĩ ây-ai chỉ để hỏi đáp vài câu thì hãy nhìn lại hôm nay. ây-ai ây-giần đã bước sang kỷ nguyên tự mở áp, tự viết cốt và tự hoàn thành cả quy trình thay bạn.",
+      "duration_sec": 7.119
+    },
+    {
+      "duration_in_frames": 257,
+      "kicker": "01 / BƯỚC NHẢY VỌT",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Chatbot cũ vs AI Agent hôm nay",
+      "order": 2,
+      "scene_id": "chatbot_vs_agent_diff",
+      "section_label": "Chuyển dịch",
+      "sfx": "swoosh_fast",
+      "template": "code_diff",
+      "visual_data": {
+        "after_label": "AI AGENT HÔM NAY (TỰ THỰC THI)",
+        "after_text": "Giao 1 mục tiêu → Agent tự chia việc,\ngọi Tool, đọc file, test & bàn giao kết quả.",
+        "before_label": "CHATBOT CŨ (CHỈ TRẢ LỜI CHỮ)",
+        "before_text": "Hỏi 1 câu → Trả lời 1 đoạn văn.\nBạn tự copy, tự chạy, tự sửa lỗi.",
+        "title": "Từ Gợi Ý sang Hành Động"
+      },
+      "voiceover": "Sự khác biệt lớn nhất hôm nay không nằm ở câu chữ mượt hơn, mà ở khả năng hành động. Thay vì bắt bạn cóp-pi từng đoạn trả lời, ây-giần tự đọc dữ liệu, tự chạy công cụ và tự kiểm tra kết quả cuối cùng.",
+      "duration_sec": 8.206
+    },
+    {
+      "duration_in_frames": 243,
+      "kicker": "02 / KIẾN TRÚC TỰ TRỊ",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Tự lập kế hoạch • Kết nối MCP • Tự kiểm thử",
+      "order": 3,
+      "scene_id": "agent_loop_motion",
+      "section_label": "Vòng lặp Agent",
+      "sfx": "pop",
+      "template": "diagram_flow",
+      "visual_data": {
+        "layout": "loop_cycle",
+        "loop_label": "↺ TỰ SỬA SAI ĐẾN KHI ĐẠT CHUẨN 100%",
+        "nodes": [
+          {
+            "color": "#67E8F9",
+            "desc": "Tự phân tích yêu cầu và chia nhỏ thành từng bước thực thi",
+            "image_src": "images/icon_ai.svg",
+            "tag": "01 PLAN",
+            "title": "Lập kế hoạch"
+          },
+          {
+            "color": "#A7F3D0",
+            "desc": "Kết nối Repo, Terminal, Trình duyệt & API qua chuẩn MCP",
+            "image_src": "images/icon_code.svg",
+            "tag": "02 MCP & TOOLS",
+            "title": "Thao tác thực tế"
+          },
+          {
+            "color": "#67E8F9",
+            "desc": "Chạy kiểm thử tự động, bắt lỗi và hoàn thiện sản phẩm",
+            "image_src": "images/badge_check.svg",
+            "tag": "03 VERIFY",
+            "title": "Tự kiểm chứng"
+          }
+        ],
+        "title": "VÒNG LẶP AGENT THỰC CHIẾN"
+      },
+      "voiceover": "Bên trong một ây-giần hiện đại là vòng lặp tự trị: tự chia nhỏ mục tiêu, kết nối trực tiếp vào trình duyệt, cốt bay hoặc dữ liệu qua chuẩn em-xi-pi, rồi tự chạy kiểm thử để sửa lỗi trước khi báo cáo lại cho bạn.",
+      "duration_sec": 7.751
+    },
+    {
+      "duration_in_frames": 217,
+      "kicker": "03 / ỨNG DỤNG THỰC TẾ",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "3 mảng Agent đang bùng nổ nhất",
+      "order": 4,
+      "scene_id": "agent_impact_bars",
+      "section_label": "Biểu đồ",
+      "sfx": "rise",
+      "template": "bar_chart",
+      "visual_data": {
+        "bars": [
+          {
+            "color": "#00F0FF",
+            "label": "Lập trình & Debug tự động",
+            "note": "Build app, viết test, sửa bug đa file",
+            "unit": "%",
+            "value": 92
+          },
+          {
+            "color": "#67E8F9",
+            "label": "Nghiên cứu & Tổng hợp sâu",
+            "note": "Đọc hàng chục tài liệu & xuất báo cáo",
+            "unit": "%",
+            "value": 86
+          },
+          {
+            "color": "#A78BFA",
+            "label": "Tự động hoá quy trình việc",
+            "note": "Email, lịch, CRM & xử lý dữ liệu",
+            "unit": "%",
+            "value": 78
+          }
+        ],
+        "chart_title": "TÁC VỤ AGENT LÀM TỐT NHẤT",
+        "max_value": 100
+      },
+      "voiceover": "Hôm nay, ây-giần phát huy mạnh nhất ở ba mảng: lập trình và sửa lỗi tự động, tổng hợp nghiên cứu chuyên sâu từ hàng chục nguồn, và tự động hóa các tác vụ lặp lại trong công việc hằng ngày.",
+      "duration_sec": 6.888
+    },
+    {
+      "duration_in_frames": 190,
+      "kicker": "04 / ĐÒN BẨY CON NGƯỜI",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "Từ làm tay → Điều phối đội Agent",
+      "order": 5,
+      "scene_id": "productivity_kpi",
+      "section_label": "Chỉ số KPI",
+      "sfx": "impact",
+      "template": "stat_highlight",
+      "visual_data": {
+        "badge": "HUMAN IN THE LOOP",
+        "label": "Năng suất khi biết điều phối Agent",
+        "number": 10,
+        "prefix": "",
+        "subtext": "Vai trò chuyển từ gõ từng bước → sang người thiết kế & duyệt kết quả",
+        "suffix": "x"
+      },
+      "voiceover": "Một người biết cách điều phối đội ây-giần có thể đạt năng suất gấp nhiều lần cách làm thủ công, vì vai trò của bạn chuyển từ thợ làm từng bước sang người duyệt và ra quyết định.",
+      "duration_sec": 5.978
+    },
+    {
+      "duration_in_frames": 208,
+      "kicker": "05 / NGUYÊN TẮC VÀNG",
+      "media_src": "images/icon_security.svg",
+      "on_screen_text": "3 bước dùng Agent an toàn & hiệu quả",
+      "order": 6,
+      "scene_id": "agent_playbook",
+      "section_label": "Playbook",
+      "sfx": "typing",
+      "template": "prompt_terminal",
+      "visual_data": {
+        "blocks": [
+          {
+            "color": "#A7F3D0",
+            "tag": "MỤC TIÊU",
+            "text": "Mô tả rõ đầu ra mong muốn & tiêu chí đạt chuẩn (Acceptance)"
+          },
+          {
+            "color": "#67E8F9",
+            "tag": "CÔNG CỤ",
+            "text": "Cấp đúng quyền đọc file, dữ liệu hoặc API cần thiết"
+          },
+          {
+            "color": "#FDE68A",
+            "tag": "KIỂM SOÁT",
+            "text": "Luôn giữ chốt duyệt tay với thao tác gửi tin hoặc thanh toán"
+          }
+        ],
+        "window_title": "AGENT_PLAYBOOK // TODAY"
+      },
+      "voiceover": "Để dùng ây-giần hiệu quả ngay hôm nay, hãy nhớ ba nguyên tắc: giao mục tiêu kèm tiêu chí rõ ràng, cấp đúng công cụ cần thiết, và luôn giữ chốt kiểm duyệt ở các bước quan trọng.",
+      "duration_sec": 6.575
+    },
+    {
+      "duration_in_frames": 221,
+      "kicker": "NEURAL SIGNAL • HÔM NAY",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Kỷ nguyên đội ngũ AI Agent đã bắt đầu!",
+      "order": 7,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Hôm nay bạn đã giao việc gì cho AI Agent chưa?",
+        "episode_label": "AI AGENT HÔM NAY • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Kỷ nguyên làm việc cùng đội ngũ ây-giần đã bắt đầu ngay hôm nay rồi. Theo dõi niu-rồ xích-nồ để cập nhật cách ứng dụng ây-ai thực chiến mỗi ngày nhé!",
+      "duration_sec": 6.362
+    }
+  ],
+  "style": {
+    "accent": "#00F0FF",
+    "accent_soft": "#67E8F9",
+    "background": "#070B10",
+    "bg_preset": "cyber_matrix",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#F8FAFC",
+    "mode": "dark",
+    "surface": "#101826",
+    "surface_alt": "#182336",
+    "surface_effect": "outer_glow"
+  },
+  "subtitle": "Motion Graphic • AI Agent Hôm Nay",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "AI Agent hôm nay: Từ trợ lý trả lời sang đội ngũ tự vận hành",
+  "topic": "AI Agents • Motion Graphics",
+  "vfx": {
+    "color": "#00F0FF",
+    "intensity": 0.45,
+    "preset": "cyber_rain",
+    "sakura": {
+      "color": "#00F0FF",
+      "enabled": false,
+      "intensity": 0.45
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

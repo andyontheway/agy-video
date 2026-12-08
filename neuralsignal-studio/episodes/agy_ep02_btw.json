@@ -1,0 +1,229 @@
+{
+  "id": "agy_ep02_btw",
+  "title": "Antigravity Tập 2: Lệnh /btw — Hỏi nhanh bên lề không rối luồng",
+  "subtitle": "Series Antigravity • Tập 02",
+  "channel": "Neural Signal",
+  "episode_number": 2,
+  "topic": "Antigravity • /btw",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 45.224
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 02",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 282,
+      "on_screen_text": "ĐANG CODE DỞ MÀ HỎI CHEN NGANG LÀ RỐI CẢ MẠCH?",
+      "voiceover": "Bạn đang nhờ ây-giần xây một tính năng dài 10 bước, tự nhiên nhớ ra cần hỏi một câu phụ cực gấp? Nếu gõ thẳng vào khung chát chính, ây-giần có thể bỏ dở việc hoặc lẫn lộn ngữ cảnh. Hãy dùng ngay lệnh xờ-lát bi-ti-đắp-liu!",
+      "visual_data": {
+        "title": "LỆNH /BTW:\nHỎI NHANH BÊN LỀ",
+        "highlight_words": [
+          "/BTW",
+          "BÊN LỀ"
+        ]
+      },
+      "media_src": "images/icon_agent.svg",
+      "duration_sec": 9.189
+    },
+    {
+      "scene_id": "why_btw_needed",
+      "section_label": "Vấn đề mạch",
+      "kicker": "01 / TÁC HẠI KHI HỎI CHEN NGANG",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "media_src": "images/badge_warning.svg",
+      "on_screen_text": "Câu hỏi phụ dễ làm trệch hướng suy luận đang chạy",
+      "voiceover": "Khi một luồng suy nghĩ phức tạp đang nối tiếp nhau, mọi câu hỏi chen ngang sẽ bị mô hình hiểu nhầm là yêu cầu chuyển hướng mới. Kết quả là nó dừng kế hoạch đang làm dở hoặc trộn lẫn dữ liệu hai việc vào chung một file.",
+      "visual_data": {
+        "title": "ĐIỀU GÌ XẢY RA KHI CHEN NGANG?",
+        "items": [
+          "Đứt mạch kế hoạch: Agent tưởng bạn đổi ý bỏ tác vụ cũ",
+          "Ô nhiễm Context: Đoạn giải thích phụ làm phình lịch sử chat chính",
+          "Sửa nhầm code: AI tự ý áp dụng ý tưởng bạn mới hỏi thử vào repo"
+        ]
+      },
+      "order": 2,
+      "duration_sec": 8.17,
+      "duration_in_frames": 255
+    },
+    {
+      "order": 3,
+      "scene_id": "btw_compare",
+      "section_label": "So sánh",
+      "kicker": "01 / TÁCH RẠCH RÒI LUỒNG",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 233,
+      "on_screen_text": "Hỏi ngang trực tiếp vs Dùng /btw",
+      "voiceover": "Nếu gõ ngang vào luồng chính, ây-giần dễ tưởng bạn đổi yêu cầu và bỏ dở việc đang làm. Còn với xờ-lát bi-ti-đắp-liu, nó trả lời nhanh câu hỏi phụ rồi quay lại tiếp tục đúng mạch chính.",
+      "visual_data": {
+        "left": {
+          "title": "Gõ chen ngang",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Làm đứt mạch suy luận chính",
+            "Agent dễ quên bước đang làm dở",
+            "Ngữ cảnh bị pha loãng"
+          ]
+        },
+        "right": {
+          "title": "Dùng lệnh /btw",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Hỏi nhanh cú pháp, giải thích code",
+            "Nhắc thêm 1 ghi chú nhỏ tức thì",
+            "Giữ nguyên luồng công việc chính"
+          ]
+        },
+        "winner": "right"
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 7.418
+    },
+    {
+      "scene_id": "btw_diagram",
+      "section_label": "Luồng song song",
+      "kicker": "03 / CÁCH /BTW TÁCH LUỒNG",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Trả lời câu hỏi phụ ở nhánh riêng, giữ sạch luồng chính",
+      "voiceover": "Lệnh xờ-lát bi-ti-đắp-liu mở ra một nhánh hỏi đáp ngắn bên lề: nó vẫn đọc được bối cảnh hiện tại để trả lời chính xác cho bạn, nhưng hoàn toàn không ghi đè mục tiêu và không làm đứt đoạn công việc đang làm.",
+      "visual_data": {
+        "title": "LUỒNG TÁCH NHÁNH CỦA /BTW",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "MAIN",
+            "title": "Luồng chính đang build API thanh toán",
+            "desc": "Giữ nguyên toàn bộ trạng thái và danh sách việc đang dở",
+            "code_pill": "Main Task: Active (Paused cleanly)",
+            "image_src": "images/icon_workflow.svg"
+          },
+          {
+            "tag": "/BTW",
+            "title": "Nhánh phụ: /btw Cổng Sandbox test thế nào?",
+            "desc": "Trả lời nhanh, ngắn gọn, không tự sửa file trong repo",
+            "code_pill": "Side Question → Instant Answer",
+            "image_src": "images/icon_ai.svg"
+          },
+          {
+            "tag": "RESUME",
+            "title": "Quay lại luồng chính mượt mà",
+            "desc": "Agent làm tiếp bước 4/10 mà không bị quên ngữ cảnh",
+            "code_pill": "Zero Context Pollution ✓",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.163,
+      "duration_in_frames": 225
+    },
+    {
+      "scene_id": "btw_tips",
+      "section_label": "Mẹo thực chiến",
+      "kicker": "04 / 3 TÌNH HUỐNG DÙNG /BTW CỰC SƯỚNG",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Hỏi cú pháp • Xin giải thích • Nhắc nhẹ chi tiết",
+      "voiceover": "Bạn có thể dùng xờ-lát bi-ti-đắp-liu bất cứ lúc nào để hỏi cú pháp thư viện lạ, hỏi giải thích ý nghĩa một hàm cũ, hoặc nhắc thêm một lưu ý nhỏ mà không phải mở tab chát mới rườm rà.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // BTW_SHORTCUTS",
+        "blocks": [
+          {
+            "tag": "/btw CÚ PHÁP",
+            "color": "#A7F3D0",
+            "text": "/btw Lệnh ffprobe lấy frame rate viết sao cho gọn?"
+          },
+          {
+            "tag": "/btw HIỂU CODE",
+            "color": "#7DD3FC",
+            "text": "/btw Hàm normalize ở dòng 42 đang xử lý case nào?"
+          },
+          {
+            "tag": "/btw LƯU Ý",
+            "color": "#FDE68A",
+            "text": "/btw Nhớ giữ tương thích ngược cho iOS 16 nhé"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.766,
+      "duration_in_frames": 213
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 02",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 229,
+      "on_screen_text": "Tập 3: Lệnh /plan — Lập kế hoạch trước khi viết code",
+      "voiceover": "Một lệnh nhỏ nhưng giúp tốc độ làm việc với ây-giần mượt hơn gấp bội. Đón xem Tập 3 về lệnh xờ-lát pờ-len để chốt bản vẽ chuẩn trước khi code nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có hay hỏi chen ngang khi AI đang code không?",
+        "episode_label": "ANTIGRAVITY EP.02 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.518
+    }
+  ]
+}

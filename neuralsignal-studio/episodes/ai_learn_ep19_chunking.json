@@ -1,0 +1,195 @@
+{
+  "id": "ai_learn_ep19_chunking",
+  "title": "Học AI Tập 19: Chunking — Bí quyết cắt tài liệu để RAG tìm chuẩn",
+  "subtitle": "Series Học Tập AI • Tập 19",
+  "channel": "Neural Signal",
+  "episode_number": 19,
+  "topic": "AI Fundamentals • Chunking",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 33.166
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "tactile_paper",
+    "surface_effect": "satin"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "film_grain",
+    "intensity": 0.25,
+    "color": "#D0683A",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.25,
+      "color": "#D0683A"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 19",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 192,
+      "on_screen_text": "RAG TÌM SAI THÔNG TIN? 80% LÀ DO CẮT FILE SAI",
+      "voiceover": "Nạp cả cuốn sách pi-đi-ép vào hệ thống rác nhưng ây-ai toàn trả lời trật lất? Nguyên nhân lớn nhất thường nằm ở bước cắt nhỏ tài liệu gọi là chăn-king.",
+      "visual_data": {
+        "title": "CHUNKING TRONG RAG:\nCẮT SAI LÀ TÌM SAI",
+        "highlight_words": [
+          "CHUNKING",
+          "CẮT SAI"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 6.178
+    },
+    {
+      "order": 2,
+      "scene_id": "bad_vs_good_chunking",
+      "section_label": "So sánh cách cắt",
+      "kicker": "01 / CẮT MÙ vs CẮT CÓ NGỮ CẢNH",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 238,
+      "on_screen_text": "Đừng cắt ngang giữa câu làm đứt ý",
+      "voiceover": "Nếu bạn cắt cứng cứ 500 ký tự một đoạn, câu văn sẽ bị chẻ đôi làm mất sạch ý nghĩa. Cách làm chuẩn là cắt theo đoạn văn, tiêu đề và luôn giữ một phần gối đầu gọi là ô-vơ-láp.",
+      "visual_data": {
+        "left": {
+          "title": "Cắt cứng (Fixed-size)",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Cắt ngang giữa câu, giữa bảng",
+            "Đoạn quá ngắn → Thiếu bối cảnh",
+            "Đoạn quá dài → Loãng ý chính"
+          ]
+        },
+        "right": {
+          "title": "Cắt thông minh (Overlap)",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Cắt theo đoạn văn / tiêu đề mục",
+            "Giữ 10–20% phần gối đầu (Overlap)",
+            "Đính kèm tên file & số trang (Metadata)"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 7.618
+    },
+    {
+      "order": 3,
+      "scene_id": "chunking_tips",
+      "section_label": "3 Thông số vàng",
+      "kicker": "02 / CÔNG THỨC KHỞI ĐẦU",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 208,
+      "on_screen_text": "3 nguyên tắc cắt tài liệu dễ áp dụng nhất",
+      "voiceover": "Khi bắt đầu, hãy thử kích thước mỗi đoạn từ 300 đến 500 tô-kần, độ gối đầu khoảng 50 tô-kần, và ưu tiên cắt theo cấu trúc mác-đao để giữ trọn vẹn các bảng biểu.",
+      "visual_data": {
+        "title": "BỘ THÔNG SỐ CHUNKING CHUẨN",
+        "items": [
+          "Chunk Size: 300 – 500 tokens là điểm cân bằng tốt nhất",
+          "Chunk Overlap: 10% – 20% để không bị đứt mạch giữa 2 đoạn",
+          "Markdown / Semantic: Giữ nguyên tiêu đề và bảng số liệu"
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 6.575
+    },
+    {
+      "scene_id": "chunking_diagram",
+      "section_label": "Sơ đồ Chunking",
+      "kicker": "03 / CẤU TRÚC CẮT & GỐI ĐẦU",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Chunk 1 nối đuôi Chunk 2 nhờ Overlap",
+      "voiceover": "Nhìn sơ đồ gối đầu này: phần cuối của đoạn một lặp lại khoảng 15 phần trăm sang đầu đoạn hai kèm nhãn số trang, giúp ây-ai không bao giờ mất mạch ngữ cảnh khi tra cứu.",
+      "visual_data": {
+        "title": "SƠ ĐỒ CHUNKING CÓ OVERLAP",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "TÀI LIỆU",
+            "title": "File PDF / Markdown gốc",
+            "desc": "Chia theo ranh giới tiêu đề H1/H2 và đoạn văn hoàn chỉnh",
+            "code_pill": "Parse Markdown Headings",
+            "image_src": "images/icon_workflow.svg"
+          },
+          {
+            "tag": "CHUNKS + 15%",
+            "title": "Đoạn 400 tokens + Overlap 60 tokens",
+            "desc": "Đoạn trước và sau chia sẻ phần chuyển tiếp để giữ trọn ý",
+            "code_pill": "[Chunk 1] ⇄ [Overlap] ⇄ [Chunk 2]",
+            "image_src": "images/icon_database.svg"
+          },
+          {
+            "tag": "VECTOR DB",
+            "title": "Lưu kèm Metadata nguồn trang",
+            "desc": "Gắn sẵn tên file & số trang để AI trích dẫn chuẩn xác",
+            "code_pill": "{src: 'hdsd.pdf', page: 12}",
+            "image_src": "images/icon_vector.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.178,
+      "duration_in_frames": 195
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 19",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 232,
+      "on_screen_text": "Dữ liệu đầu vào sạch quyết định 80% chất lượng RAG",
+      "voiceover": "Đừng vội đổ lỗi cho mô hình ây-ai, hãy kiểm tra lại cách bạn cắt tài liệu trước. Pho-lâu niu-rồ xích-nồ để đón xem Tập 20 về hai-bờ-rít xớt nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đang dùng loại tài liệu nào (PDF, Word, Web) cho RAG?",
+        "episode_label": "HỌC AI EP.19 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.616
+    }
+  ]
+}

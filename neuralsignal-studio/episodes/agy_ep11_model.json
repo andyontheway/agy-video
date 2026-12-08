@@ -1,0 +1,229 @@
+{
+  "id": "agy_ep11_model",
+  "title": "Antigravity Tập 11: Lệnh /model — Đổi Model linh hoạt để giữ Quota",
+  "subtitle": "Series Antigravity • Tập 11",
+  "channel": "Neural Signal",
+  "episode_number": 11,
+  "topic": "Antigravity • /model",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 45.837
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 11",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 236,
+      "on_screen_text": "ĐỔI MÀU 1 NÚT MÀ BẬT MODEL MẠNH NHẤT = ĐỐT QUOTA!",
+      "voiceover": "Chỉ đổi màu một cái nút bấm mà bạn cũng bật mô-đồ nặng nhất hành tinh? Bảo sao hạn mức 5 tiếng bốc hơi chỉ trong 20 phút! Hãy dùng ngay lệnh xờ-lát mô-đồ để điều phối thông minh.",
+      "visual_data": {
+        "title": "LỆNH /MODEL:\nCHỌN ĐÚNG MODEL GIỮ QUOTA",
+        "highlight_words": [
+          "/MODEL",
+          "GIỮ QUOTA"
+        ]
+      },
+      "media_src": "images/icon_chip.svg",
+      "duration_sec": 7.652
+    },
+    {
+      "scene_id": "model_stat_waste",
+      "section_label": "Tiết kiệm Quota",
+      "kicker": "01 / TẠI SAO ĐỐT HẠN MỨC QUÁ NHANH?",
+      "template": "stat_highlight",
+      "sfx": "impact",
+      "media_src": "images/icon_money.svg",
+      "on_screen_text": "Phân tầng đúng Model giúp giữ lại gấp 3 lần hạn mức",
+      "voiceover": "Nhiều bạn để mặc định mô-đồ suy luận cực nặng cho mọi câu hỏi, từ sửa lỗi chính tả đến viết hàm 10 dòng. Mỗi lượt như vậy tốn cô-ta gấp nhiều lần mức cần thiết, trong khi việc nhẹ chỉ cần mô-đồ nhanh là dư sức chuẩn.",
+      "visual_data": {
+        "number": 3,
+        "prefix": "",
+        "suffix": "x",
+        "label": "Thời gian dùng Quota lâu hơn khi biết đổi Model",
+        "subtext": "Dành Model đầu bảng đúng lúc cho bài toán kiến trúc & debug khó",
+        "badge": "SMART ROUTING"
+      },
+      "order": 2,
+      "duration_sec": 8.645,
+      "duration_in_frames": 269
+    },
+    {
+      "order": 3,
+      "scene_id": "model_compare",
+      "section_label": "So sánh",
+      "kicker": "01 / PHÂN LOẠI TÁC VỤ",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 244,
+      "on_screen_text": "Việc nhẹ dùng Model nhanh vs Việc khó dùng Model suy luận",
+      "voiceover": "Với các việc đơn giản như sửa chữ, đổi bố cục hay viết hàm nhỏ, chuyển ngay sang mô-đồ nhanh và hạ mức suy luận. Chỉ khi nào thiết kế kiến trúc lớn hoặc sửa lỗi khó mới bật mô-đồ đầu bảng.",
+      "visual_data": {
+        "left": {
+          "title": "Model Nhanh / Nhẹ",
+          "image": "images/icon_microapp.svg",
+          "items": [
+            "Sửa UI, CSS, đổi text nhanh",
+            "Viết script ngắn, đổi tên biến",
+            "Tiết kiệm tối đa hạn mức"
+          ]
+        },
+        "right": {
+          "title": "Model Mạnh / Thinking",
+          "image": "images/icon_ai.svg",
+          "items": [
+            "Thiết kế kiến trúc đa file",
+            "Debug lỗi hệ thống phức tạp",
+            "Bật đúng lúc để tối ưu hiệu quả"
+          ]
+        },
+        "winner": "right"
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 7.795
+    },
+    {
+      "scene_id": "model_routing_diagram",
+      "section_label": "Sơ đồ chọn Model",
+      "kicker": "03 / BẢNG PHÂN LUỒNG /MODEL CHUẨN",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Việc nhẹ → Flash/Nhanh • Kiến trúc → Pro/Reasoning",
+      "voiceover": "Cách dùng cực nhàn như sau: khi cần dò file, chỉnh sửa giao diện hay viết chú thích, chuyển ngay sang mô-đồ nhanh. Còn khi lập kế hoạch lớn hay gỡ lỗi hóc búa nhiều file, mới bật mô-đồ suy luận cao cấp.",
+      "visual_data": {
+        "title": "PHÂN TẦNG CÔNG VIỆC VỚI /MODEL",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "FAST / LITE",
+            "title": "Sửa UI, Rename, Helper nhỏ",
+            "desc": "Phản hồi siêu tốc và gần như không hao quota phiên",
+            "code_pill": "/model Flash → Speed 2x",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "HIGH / PRO",
+            "title": "Thiết kế kiến trúc & Gỡ bug sâu",
+            "desc": "Đọc chéo nhiều module, lập kế hoạch và suy luận logic chặt",
+            "code_pill": "/model High → Deep Reasoning",
+            "image_src": "images/icon_ai.svg"
+          },
+          {
+            "tag": "HYBRID",
+            "title": "Phối hợp cả 2 trong cùng dự án",
+            "desc": "Plan bằng Model mạnh → Code chi tiết bằng Model nhanh",
+            "code_pill": "Max Quality + Minimum Cost ✓",
+            "image_src": "images/badge_check.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 8.118,
+      "duration_in_frames": 254
+    },
+    {
+      "scene_id": "model_terminal_example",
+      "section_label": "Ví dụ thực chiến",
+      "kicker": "04 / COMBO ĐỔI MODEL TRONG 1 NGÀY LÀM VIỆC",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Linh hoạt trong 1 giây bằng 1 lệnh Slash",
+      "voiceover": "Trong an-ti-gờ-ra-vi-ti, bạn thậm chí không cần mở phiên mới. Đang ở giữa luồng việc, chỉ cần gõ xờ-lát mô-đồ để hạ hoặc nâng cấp trí tuệ ngay lập tức.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // MODEL_SWITCH",
+        "blocks": [
+          {
+            "tag": "SÁNG / PLAN",
+            "color": "#7DD3FC",
+            "text": "/model Pro (High) → Chốt thiết kế hệ thống thanh toán"
+          },
+          {
+            "tag": "TRƯA / UI",
+            "color": "#A7F3D0",
+            "text": "/model Flash → Chỉnh spacing, màu sắc & responsive 10 màn hình"
+          },
+          {
+            "tag": "CHIỀU / AUDIT",
+            "color": "#FDE68A",
+            "text": "/model Pro → Chạy /review bảo mật trước khi release"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.511,
+      "duration_in_frames": 205
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 11",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 247,
+      "on_screen_text": "Tập 12: Lệnh /rewind — Quay ngược thời gian khi AI sửa hỏng",
+      "voiceover": "Chuyển đổi mô-đồ đúng lúc giúp bạn cày dự án cả ngày không lo chạm trần hạn mức. Pho-lâu niu-rồ xích-nồ để đón xem Tập 12 về lệnh quay ngược thời gian xờ-lát ri-oai nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đang dùng model nào làm mặc định trong Antigravity?",
+        "episode_label": "ANTIGRAVITY EP.11 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.116
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "agy_ep08_test",
+  "title": "Antigravity Tập 8: Lệnh /test — Tự động viết và chạy kiểm thử",
+  "subtitle": "Series Antigravity • Tập 08",
+  "channel": "Neural Signal",
+  "episode_number": 8,
+  "topic": "Antigravity • /test",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 46.409
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 08",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 254,
+      "on_screen_text": "LƯỜI VIẾT UNIT TEST? ĐỂ AGENT LO TRỌN GÓI!",
+      "voiceover": "Ai cũng hiểu viết kiểm thử tự động giúp app không sập khi nâng cấp, nhưng gần như ai cũng... lười viết vì quá tốn công! Với lệnh xờ-lát tét trong an-ti-gờ-ra-vi-ti, hãy để ây-giần lo trọn gói chỉ trong vài chục giây!",
+      "visual_data": {
+        "title": "LỆNH /TEST:\nKIỂM THỬ TỰ ĐỘNG 10 GIÂY",
+        "highlight_words": [
+          "/TEST",
+          "TỰ ĐỘNG"
+        ]
+      },
+      "media_src": "images/badge_check.svg",
+      "duration_sec": 8.258
+    },
+    {
+      "scene_id": "why_tests_save_time",
+      "section_label": "Tại sao cần Test",
+      "kicker": "01 / BỆ ĐỠ AN TOÀN KHI DÙNG AI CODE",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "media_src": "images/icon_security.svg",
+      "on_screen_text": "Không có bộ Test, sửa tính năng mới rất dễ làm hỏng tính năng cũ",
+      "voiceover": "Khi dùng ây-ai sửa code liên tục với tốc độ cao, rủi ro lớn nhất là sửa chỗ mới nhưng vô tình làm gãy tính năng đã chạy tốt hôm qua. Bộ kiểm thử tự động chính là lớp lưới an toàn phát hiện ngay lỗi hồi quy.",
+      "visual_data": {
+        "title": "3 GIÁ TRỊ CỐT LÕI CỦA /TEST TỰ ĐỘNG",
+        "items": [
+          "Phủ đủ trường hợp biên: Rỗng, số âm, ký tự lạ, dữ liệu quá tải",
+          "Chống lỗi hồi quy (Regression): Sửa chỗ khác có bị gãy hàm cũ là báo ngay",
+          "Tăng tốc phát triển: Tự tin refactor code sạch hơn mà không sợ vỡ app"
+        ]
+      },
+      "order": 2,
+      "duration_sec": 8.084,
+      "duration_in_frames": 253
+    },
+    {
+      "order": 3,
+      "scene_id": "test_terminal",
+      "section_label": "Cú pháp /test",
+      "kicker": "01 / VIẾT & CHẠY NGAY",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 245,
+      "on_screen_text": "Gọi /test kèm đúng file vừa code xong",
+      "voiceover": "Chỉ cần gõ xờ-lát tét kèm a-còng tên file vừa viết. Ây-giần sẽ tự tạo bộ ca kiểm thử bao gồm cả trường hợp bình thường lẫn dữ liệu lỗi, rồi chạy thẳng trên terminal để báo kết quả xanh hay đỏ.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // AUTO_TEST",
+        "blocks": [
+          {
+            "tag": "/test",
+            "color": "#A7F3D0",
+            "text": "@ScriptValidator.swift — kiểm tra JSON thiếu trường"
+          },
+          {
+            "tag": "TỰ CHẠY",
+            "color": "#7DD3FC",
+            "text": "Agent viết Unit Test và tự chạy lệnh test trên máy"
+          },
+          {
+            "tag": "AN TÂM",
+            "color": "#FDE68A",
+            "text": "Sửa code về sau không lo làm hỏng tính năng cũ"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.839
+    },
+    {
+      "scene_id": "test_cases_diff",
+      "section_label": "Ví dụ Ca Test",
+      "kicker": "04 / AI VIẾT TEST SÂU NHƯ THẾ NÀO?",
+      "template": "code_diff",
+      "sfx": "swoosh_fast",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Không chỉ test trường hợp đẹp, mà test cả bẫy dữ liệu",
+      "voiceover": "Thay vì chỉ thử vài số đẹp cho có lệ, ây-giần được dặn tự sinh thêm các trường hợp khó như chuỗi rỗng, định dạng JSON sai dấu phẩy hay độ dài vượt ngưỡng.",
+      "visual_data": {
+        "title": "SO SÁNH TEST SƠ SÀI VS CHẠY /TEST",
+        "before_label": "TEST SƠ SÀI",
+        "before_text": "test('happy path') {\n  expect(parseJson(valid)).toBeOk();\n}",
+        "after_label": "BỘ TEST DO /TEST SINH RA",
+        "after_text": "test('valid + trailing comma + empty + malformed UTF8')\n→ Kiểm tra đủ 4 tình huống thật trong production!"
+      },
+      "order": 4,
+      "duration_sec": 6.134,
+      "duration_in_frames": 194
+    },
+    {
+      "scene_id": "test_diagram",
+      "section_label": "Quy trình /test",
+      "kicker": "03 / BÊN TRONG LỆNH /TEST",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Đọc hàm gốc → Sinh ca kiểm thử → Chạy thật & Báo kết quả",
+      "voiceover": "Khi nhận xờ-lát tét, ây-giần đọc chữ ký hàm và các nhánh điều kiện, tự viết đủ ca kiểm thử từ trường hợp chuẩn đến ca ngoại lệ, chạy trực tiếp bằng công cụ của dự án và không quên kiểm tra xem test có thật sự có ý nghĩa không.",
+      "visual_data": {
+        "title": "VÒNG LẶP SINH & CHẠY TEST TỰ ĐỘNG",
+        "layout": "loop_cycle",
+        "loop_label": "↺ TEST THẬT TRÊN TERMINAL — KHÔNG VIẾT TEST GIẢ ĐỂ CHO QUA",
+        "nodes": [
+          {
+            "tag": "01 ANALYZE",
+            "title": "Đọc Logic & Edge-cases",
+            "desc": "Xác định mọi nhánh rẽ, lỗi biên và dữ liệu đầu vào hợp lệ"
+          },
+          {
+            "tag": "02 WRITE",
+            "title": "Sinh Unit / Integration Test",
+            "desc": "Dùng đúng framework có sẵn (pytest, vitest, XCTest...)"
+          },
+          {
+            "tag": "03 RUN",
+            "title": "Chạy thật & Sửa nếu fail",
+            "desc": "Báo cáo chính xác số test pass/fail sau lần chạy cuối"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 8.581,
+      "duration_in_frames": 267
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 08",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 259,
+      "on_screen_text": "Tập 9: Lệnh /init — Khởi tạo bộ nhớ & quy tắc dự án",
+      "voiceover": "Có lưới an toàn bằng kiểm thử tự động, bạn sẽ tự tin nâng cấp ứng dụng nhanh gấp nhiều lần. Đón xem Tập 9 về lệnh xờ-lát i-nít để dạy ây-giần nhớ dự án mãi mãi nhé!",
+      "visual_data": {
+        "cta_text": "Dự án của bạn hiện tại có viết Unit Test không?",
+        "episode_label": "ANTIGRAVITY EP.08 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.513
+    }
+  ]
+}

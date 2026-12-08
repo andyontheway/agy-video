@@ -1,0 +1,210 @@
+{
+  "id": "agy_ep14_diff",
+  "title": "Antigravity Tập 14: Lệnh /diff — Soi từng dòng code trước khi chốt",
+  "subtitle": "Series Antigravity • Tập 14",
+  "channel": "Neural Signal",
+  "episode_number": 14,
+  "topic": "Antigravity • /diff",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 45.294
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 14",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 281,
+      "on_screen_text": "SỬA 5 FILE MÀ BẤM ACCEPT MÙ QUÁNG = RẤT DỄ TOANG!",
+      "voiceover": "Ây-giần vừa tự tin báo 'đã sửa xong 5 file', và bạn bấm đồng ý cái rụp mà không thèm kiểm tra? Rất nhiều lỗi chết người như xóa nhầm hàm kiểm tra cũ bắt đầu từ thói quen bấm Accept mù quáng! Hãy chạy xờ-lát đíp trước!",
+      "visual_data": {
+        "title": "LỆNH /DIFF:\nSOI TỪNG DÒNG THAY ĐỔI",
+        "highlight_words": [
+          "/DIFF",
+          "THAY ĐỔI"
+        ]
+      },
+      "media_src": "images/icon_security.svg",
+      "duration_sec": 9.155
+    },
+    {
+      "scene_id": "why_inspect_diff",
+      "section_label": "3 Tai nạn thường gặp",
+      "kicker": "01 / NHỮNG THỨ HAY BỊ AGENT LỠ TAY SỬA NHẦM",
+      "template": "bullet_list",
+      "sfx": "whoosh",
+      "media_src": "images/badge_warning.svg",
+      "on_screen_text": "Không nhìn bản so sánh từng dòng rất dễ lọt 3 lỗi sau",
+      "voiceover": "Dù thông minh tới đâu, trong lúc viết lại file dài, ây-giần vẫn có thể cắt gọn nhầm phần xử lý lỗi cũ, đổi chữ ký một hàm đang dùng ở nơi khác, hoặc vô tình dán nhầm mã thử nghiệm vào cốt thật.",
+      "visual_data": {
+        "title": "3 TAI NẠN KHI KHÔNG SOI /DIFF",
+        "items": [
+          "Xóa nhầm logic bảo vệ: Mất check đăng nhập hoặc check null ở đầu hàm",
+          "Làm gãy nơi gọi khác: Đổi tên tham số nhưng quên cập nhật chỗ sử dụng",
+          "Lọt code debug/comment rác: Để quên console.log hoặc hardcoded key"
+        ]
+      },
+      "order": 2,
+      "duration_sec": 7.143,
+      "duration_in_frames": 224
+    },
+    {
+      "order": 3,
+      "scene_id": "diff_terminal",
+      "section_label": "Cơ chế /diff",
+      "kicker": "01 / XANH THÊM — ĐỎ XÓA",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "duration_in_frames": 236,
+      "on_screen_text": "Nhìn rõ từng dòng thêm mới và xóa bỏ trong 5 giây",
+      "voiceover": "Lệnh xờ-lát đíp hiển thị gọn gàng những dòng mới thêm bằng màu xanh và những dòng bị xóa bằng màu đỏ. Bạn dễ dàng phát hiện ngay nếu ây-giần lỡ tay xóa mất đoạn lô-gíc cũ trước khi lưu gít.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // DIFF_VIEW",
+        "blocks": [
+          {
+            "tag": "+ THÊM",
+            "color": "#A7F3D0",
+            "text": "Hiện rõ các hàm và dòng code mới Agent vừa viết thêm"
+          },
+          {
+            "tag": "- XÓA",
+            "color": "#FDE68A",
+            "text": "Cảnh báo ngay nếu Agent lỡ xóa nhầm logic quan trọng"
+          },
+          {
+            "tag": "CHỐT",
+            "color": "#7DD3FC",
+            "text": "Duyệt chuẩn từng file rồi mới Commit Git an toàn"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.506
+    },
+    {
+      "scene_id": "diff_real_example",
+      "section_label": "Soi lỗi thực tế",
+      "kicker": "03 / NHÌN BẢN /DIFF PHÁT HIỆN LỖI TRONG 5 GIÂY",
+      "template": "code_diff",
+      "sfx": "swoosh_fast",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Dòng đỏ tố cáo ngay đoạn code quý giá bị xóa nhầm",
+      "voiceover": "Nhìn ví dụ thực tế này: nhờ bảng xờ-lát đíp tô đỏ đúng dòng bị xóa, bạn phát hiện ngay chỉ trong 5 giây là ây-giần vừa vô tình cắt mất đoạn kiểm tra chữ ký bảo mật và bắt nó giữ lại kịp thời.",
+      "visual_data": {
+        "title": "BẮT LỖI QUA BẢNG ĐỎ / XANH CỦA /DIFF",
+        "before_label": "- DÒNG ĐỎ (AGENT VỪA XÓA NHẦM)",
+        "before_text": "- if (!verifySignature(req)) return 401;\n// Nguy hiểm: Mất xác thực Webhook!",
+        "after_label": "+ SỬA KỊP THỜI TRƯỚC KHI LƯU",
+        "after_text": "+ if (!verifySignature(req)) return 401;\n+ processOrder(req.body); // Giữ an toàn 100%"
+      },
+      "order": 4,
+      "duration_sec": 7.021,
+      "duration_in_frames": 220
+    },
+    {
+      "scene_id": "diff_loop_diagram",
+      "section_label": "Quy trình Audit 10s",
+      "kicker": "04 / THÓI QUEN AUDIT 10 GIÂY TRƯỚC COMMIT",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/badge_check.svg",
+      "on_screen_text": "Chạy /diff → Soi phần màu đỏ → An toàn mới Git Commit",
+      "voiceover": "Bạn không cần đọc từng ký tự code mới — bí quyết là chỉ cần liếc nhanh các khối màu đỏ bị xóa xem có hợp lý không, kết hợp chạy xờ-lát ri-viu để khóa an toàn hai lớp trước khi bấm lưu gít.",
+      "visual_data": {
+        "title": "QUY TRÌNH SOI /DIFF SIÊU TỐC",
+        "layout": "loop_cycle",
+        "loop_label": "↺ SOI KỸ PHẦN MÀU ĐỎ — MỌI DÒNG XÓA ĐỀU PHẢI CÓ LÝ DO",
+        "nodes": [
+          {
+            "tag": "01 /DIFF",
+            "title": "Mở danh sách file đã thay đổi",
+            "desc": "Kiểm tra số lượng file khớp đúng phạm vi /goal đã giao"
+          },
+          {
+            "tag": "02 SCAN RED",
+            "title": "Soi mọi dòng bị xóa màu đỏ",
+            "desc": "Phát hiện ngay nếu mất logic check lỗi hoặc comment quan trọng"
+          },
+          {
+            "tag": "03 COMMIT",
+            "title": "Yên tâm chốt code sạch sẽ",
+            "desc": "Hoàn toàn làm chủ codebase dù dùng AI tốc độ cao"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.932,
+      "duration_in_frames": 218
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 14",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 260,
+      "on_screen_text": "Tập 15: Lệnh /rules — Cấm vĩnh viễn lỗi Agent hay lặp lại",
+      "voiceover": "Soi đíp chỉ mất 10 giây nhưng giúp bạn tránh được hàng tiếng ngồi tìm lỗi ẩn về sau. Đón xem Tập 15 — tập cuối về lệnh xờ-lát ru để cấm vĩnh viễn lỗi ây-giần hay lặp lại nhé!",
+      "visual_data": {
+        "cta_text": "Bạn có thói quen đọc Diff trước khi chấp nhận code AI không?",
+        "episode_label": "ANTIGRAVITY EP.14 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.537
+    }
+  ]
+}

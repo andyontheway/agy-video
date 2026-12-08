@@ -1,0 +1,204 @@
+{
+  "id": "ai_learn_ep17_vector_db",
+  "title": "Học AI Tập 17: Vector Database là gì? Nơi lưu trí nhớ dài hạn cho AI",
+  "subtitle": "Series Học Tập AI • Tập 17",
+  "channel": "Neural Signal",
+  "episode_number": 17,
+  "topic": "AI Fundamentals • Vector DB",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 33.568
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "aurora_mesh",
+    "surface_effect": "glass"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#FFB7C5",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#FFB7C5"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 17",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 180,
+      "on_screen_text": "LƯU HÀNG TRIỆU TÀI LIỆU CHO AI TÌM TRONG TÍCH TẮC",
+      "voiceover": "Cơ sở dữ liệu truyền thống chỉ tìm theo từ khóa chính xác, nhưng ây-ai cần tìm theo ý nghĩa. Đó là lý do véc-tơ đa-ta-bây ra đời.",
+      "visual_data": {
+        "title": "VECTOR DATABASE:\nTRÍ NHỚ DÀI HẠN CỦA AI",
+        "highlight_words": [
+          "VECTOR DATABASE",
+          "TRÍ NHỚ"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 5.791
+    },
+    {
+      "order": 2,
+      "scene_id": "sql_vs_vector",
+      "section_label": "So sánh",
+      "kicker": "01 / TÌM TỪ KHÓA vs TÌM Ý NGHĨA",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "duration_in_frames": 251,
+      "on_screen_text": "SQL tìm khớp chữ vs Vector DB tìm khớp ý",
+      "voiceover": "Với đa-ta-bây truyền thống như ét-kiu-eo, nếu bạn tìm chữ xe hơi mà tài liệu ghi ô tô thì nó bó tay. Còn véc-tơ đa-ta-bây lưu tọa độ ý nghĩa, nên tìm đúng ngay cả khi bạn dùng từ đồng nghĩa.",
+      "visual_data": {
+        "left": {
+          "title": "Database thường (SQL)",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Tìm theo từ khóa chính xác",
+            "Lưu bảng, hàng, cột cố định",
+            "Khó hiểu ngữ cảnh câu hỏi"
+          ]
+        },
+        "right": {
+          "title": "Vector Database",
+          "image": "images/icon_ai.svg",
+          "items": [
+            "Tìm theo độ tương đồng ý nghĩa",
+            "Lưu dãy số Embeddings",
+            "Tìm trong triệu dòng chỉ vài mili giây"
+          ]
+        },
+        "winner": "right"
+      },
+      "duration_sec": 8.04
+    },
+    {
+      "order": 3,
+      "scene_id": "popular_tools",
+      "section_label": "Công cụ phổ biến",
+      "kicker": "02 / 3 LỰA CHỌN PHỔ BIẾN",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 229,
+      "on_screen_text": "ChromaDB • Qdrant • pgvector",
+      "voiceover": "Nếu mới bắt đầu, bạn có thể dùng cờ-rô-ma đi-bi chạy ngay trên máy cá nhân. Làm dự án lớn hơn thì có quy-đờ-răng, hoặc cài thêm pi-gi-véc-tơ ngay trên pốt-gờ-rét có sẵn.",
+      "visual_data": {
+        "title": "3 VECTOR DB DỄ DÙNG NHẤT",
+        "items": [
+          "ChromaDB: Nhẹ, chạy local cực nhanh để học và làm prototype",
+          "Qdrant: Hiệu năng cao, mạnh về lọc dữ liệu kết hợp (Hybrid)",
+          "pgvector: Tiện nhất nếu dự án đã dùng sẵn PostgreSQL"
+        ]
+      },
+      "media_src": "images/icon_vector.svg",
+      "duration_sec": 7.275
+    },
+    {
+      "scene_id": "vector_space_diagram",
+      "section_label": "Bản đồ Vector",
+      "kicker": "03 / BẢN ĐỒ NGỮ NGHĨA",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_vector.svg",
+      "on_screen_text": "Cùng ý nghĩa nằm gần nhau trong không gian số",
+      "voiceover": "Trên bản đồ véc-tơ này, chữ 'mèo con' và 'thú cưng' nằm sát cạnh nhau dù khác mặt chữ, còn 'xe hơi' bị đẩy ra rất xa — giúp ây-ai tìm đúng ý chỉ trong vài mi-li giây.",
+      "visual_data": {
+        "title": "KHÔNG GIAN VECTOR DATABASE",
+        "layout": "vector_space",
+        "vector_points": [
+          {
+            "label": "Mèo con",
+            "coords": "[0.84, 0.79]",
+            "x": 62,
+            "y": 24,
+            "highlight": true
+          },
+          {
+            "label": "Thú cưng",
+            "coords": "[0.81, 0.74]",
+            "x": 76,
+            "y": 38,
+            "highlight": true
+          },
+          {
+            "label": "Chó Corgi",
+            "coords": "[0.77, 0.69]",
+            "x": 60,
+            "y": 46,
+            "highlight": false
+          },
+          {
+            "label": "Xe hơi",
+            "coords": "[-0.62, 0.18]",
+            "x": 24,
+            "y": 74,
+            "highlight": false
+          }
+        ],
+        "similarity_badge": "Tương đồng cao: 0.94",
+        "distance_badge": "Khác ngữ cảnh: xa nhau"
+      },
+      "order": 4,
+      "duration_sec": 6.688,
+      "duration_in_frames": 210
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 17",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 207,
+      "on_screen_text": "Tập 18: Ép AI trả về đúng 100% JSON không bao giờ lỗi",
+      "voiceover": "Véc-tơ đa-ta-bây chính là thư viện khổng lồ đứng sau mọi hệ thống rác. Pho-lâu niu-rồ xích-nồ để đón xem Tập 18 nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đang dùng Vector DB nào cho dự án AI của mình?",
+        "episode_label": "HỌC AI EP.17 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 5.774
+    }
+  ]
+}

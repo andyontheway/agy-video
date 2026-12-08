@@ -1,0 +1,236 @@
+{
+  "id": "agy_ep07_fix",
+  "title": "Antigravity Tập 7: Lệnh /fix — Debug siêu tốc không đoán mò",
+  "subtitle": "Series Antigravity • Tập 07",
+  "channel": "Neural Signal",
+  "episode_number": 7,
+  "topic": "Antigravity • /fix",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 43.629
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 07",
+      "template": "hook_title",
+      "sfx": "error",
+      "duration_in_frames": 242,
+      "on_screen_text": "TERMINAL BÁO ĐỎ? ĐỪNG ĐOÁN MÒ — HÃY /FIX!",
+      "voiceover": "Màn hình terminal đỏ rực thông báo lỗi dài nửa trang, nhưng bạn cứ cố gõ giải thích bằng mồm khiến ây-ai đoán mò sửa sai hết chỗ này sang chỗ khác? Dừng ngay! Hãy dùng lệnh xờ-lát phích!",
+      "visual_data": {
+        "title": "LỆNH /FIX:\nCHẨN ĐOÁN LỖI TẬN GỐC",
+        "highlight_words": [
+          "/FIX",
+          "TẬN GỐC"
+        ]
+      },
+      "media_src": "images/badge_warning.svg",
+      "duration_sec": 7.839
+    },
+    {
+      "scene_id": "why_stacktrace_wins",
+      "section_label": "Mô tả vs Log thật",
+      "kicker": "01 / TẠI SAO DÁN LOG NHANH GẤP 5 LẦN TẢ BẰNG MỒM?",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Kể lể chung chung vs Đưa đúng Stack Trace gốc",
+      "voiceover": "Khi bạn nói 'nó không chạy', ây-giần phải đoán hàng chục nguyên nhân khác nhau và sửa thử mò mẫm. Ngược lại, một đoạn lốc lỗi thật chứa chính xác tên file, số dòng và chuỗi hàm đang bị gãy.",
+      "visual_data": {
+        "left": {
+          "title": "Mô tả bằng lời",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "'App bị crash lúc bấm nút Save'",
+            "AI phải đoán mò 5–6 chỗ sửa thử",
+            "Dễ làm phát sinh thêm lỗi mới"
+          ]
+        },
+        "right": {
+          "title": "Dán Log + /fix",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Chỉ thẳng file & dòng code phát sinh exception",
+            "AI truy ra nguyên nhân gốc (Root Cause)",
+            "Vá xong tự chạy lại lệnh verify hết lỗi"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 7.652,
+      "duration_in_frames": 239
+    },
+    {
+      "order": 3,
+      "scene_id": "fix_steps",
+      "section_label": "Cách dùng /fix",
+      "kicker": "01 / LUỒNG XỬ LÝ LỖI",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 207,
+      "on_screen_text": "Đọc Stack Trace → Tìm nguyên nhân gốc → Vá & Build lại",
+      "voiceover": "Khi nhận lệnh xờ-lát phích kèm thông báo lỗi, ây-giần sẽ lần theo đúng dòng cốt bị gãy, tìm nguyên nhân gốc thay vì vá tạm bề mặt, rồi tự chạy kiểm tra lại xem đã hết lỗi chưa.",
+      "visual_data": {
+        "title": "QUY TRÌNH /FIX CHUẨN",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Dán trọn Stack Trace",
+            "desc": "Copy nguyên đoạn log lỗi đỏ kèm /fix thay vì tự tóm tắt"
+          },
+          {
+            "step": "02",
+            "title": "Truy vết tận gốc",
+            "desc": "Agent tự mở đúng file và dòng code gây crash để phân tích"
+          },
+          {
+            "step": "03",
+            "title": "Sửa & Xác minh",
+            "desc": "Vá lỗi gọn gàng và chạy lại lệnh build để xác nhận thành công"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 6.575
+    },
+    {
+      "scene_id": "fix_diagram",
+      "section_label": "Vòng lặp Debug",
+      "kicker": "03 / CƠ CHẾ SỬA TẬN GỐC CỦA /FIX",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Truy vết nguyên nhân gốc — không vá tạm bề mặt",
+      "voiceover": "Điểm mạnh nhất của xờ-lát phích là ép ây-giần kiểm chứng vòng lặp khép kín: đọc vết lỗi, truy ngược lên hàm gọi đầu nguồn để sửa nguyên nhân gốc, rồi tự build hoặc chạy test lại để chắc chắn lỗi đã biến mất hoàn toàn.",
+      "visual_data": {
+        "title": "VÒNG LẶP DEBUG CHUẨN XÁC",
+        "layout": "loop_cycle",
+        "loop_label": "↺ KHÔNG CHỈ SỬA NGỌN — CHỈ DỪNG KHI BUILD & TEST XANH 100%",
+        "nodes": [
+          {
+            "tag": "01 TRACE",
+            "title": "Đọc Stack Trace & Dòng lỗi",
+            "desc": "Khoanh vùng chính xác trạng thái biến và dữ liệu gây crash"
+          },
+          {
+            "tag": "02 ROOT FIX",
+            "title": "Vá đúng nguyên nhân gốc",
+            "desc": "Không bọc try/catch che giấu lỗi một cách đối phó"
+          },
+          {
+            "tag": "03 VERIFY",
+            "title": "Tự chạy lại lệnh kiểm chứng",
+            "desc": "Xác nhận exit code 0 và không phá vỡ tính năng khác"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 8.347,
+      "duration_in_frames": 261
+    },
+    {
+      "scene_id": "fix_terminal",
+      "section_label": "Cú pháp /fix",
+      "kicker": "04 / MẪU LỆNH /FIX CHUẨN CHUYÊN GIA",
+      "template": "prompt_terminal",
+      "sfx": "typing",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Dán kèm lệnh chạy + thông báo lỗi đỏ",
+      "voiceover": "Để xờ-lát phích xử lý ngay trong một lượt, bạn chỉ cần dán đúng câu lệnh bạn vừa chạy và đoạn thông báo lỗi cuối cùng trên terminal, ây-giần sẽ tự dò toàn bộ chuỗi sự kiện.",
+      "visual_data": {
+        "window_title": "ANTIGRAVITY // FIX_ROOT_CAUSE",
+        "blocks": [
+          {
+            "tag": "/fix",
+            "color": "#F87171",
+            "text": "Lỗi khi chạy xcodebuild -configuration Release:"
+          },
+          {
+            "tag": "LOG",
+            "color": "#FDE68A",
+            "text": "Type 'DraftTemplateType' switch must be exhaustive at line 582"
+          },
+          {
+            "tag": "YÊU CẦU",
+            "color": "#A7F3D0",
+            "text": "Tìm mọi switch còn thiếu case mới, sửa đủ và build lại xác nhận."
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.345,
+      "duration_in_frames": 200
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 07",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 240,
+      "on_screen_text": "Tập 8: Lệnh /test — Tự động viết kiểm thử cho app",
+      "voiceover": "Đưa đúng log thật cho ây-giần luôn nhanh hơn tự gõ mô tả gấp 5 lần. Đón xem Tập 8 về lệnh xờ-lát tét để tự động hóa kiểm thử cho dự án của bạn nhé!",
+      "visual_data": {
+        "cta_text": "Lỗi khó chịu nhất bạn từng nhờ AI sửa là lỗi gì?",
+        "episode_label": "ANTIGRAVITY EP.07 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.871
+    }
+  ]
+}

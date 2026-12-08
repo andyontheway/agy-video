@@ -1,0 +1,227 @@
+{
+  "audio" : {
+    "bgm_src" : "audio\/ambient_pad.wav",
+    "bgm_volume_during_vo" : 0.12,
+    "bgm_volume_idle" : 0.23999999999999999,
+    "playback_speed" : 1.6000000000000001,
+    "tail_padding_sec" : 1,
+    "total_duration_sec" : 31.864000000000001,
+    "voice_rate" : "+60%",
+    "voiceover_src" : "audio\/voiceover.mp3"
+  },
+  "branding" : {
+    "banner_src" : "images\/banner.jpg",
+    "channel_label" : "Neural Signal",
+    "logo_src" : "images\/logo.jpg"
+  },
+  "channel" : "Neural Signal",
+  "episode_number" : 6,
+  "id" : "ep06_ai_free",
+  "scenes" : [
+    {
+      "duration_in_frames" : 180,
+      "duration_sec" : 5.6500000000000004,
+      "kicker" : "01 \/ SỰ THẬT",
+      "media_src" : "images\/icon_ai.svg",
+      "on_screen_text" : "0 ĐỒNG VẪN LÀM ĐƯỢC VIỆC LỚN",
+      "order" : 1,
+      "scene_id" : "hook",
+      "section_label" : "Hook",
+      "sfx" : "impact",
+      "template" : "hook_title",
+      "visual_data" : {
+        "highlight_words" : [
+          "0 ĐỒNG",
+          "AI FREE"
+        ],
+        "title" : "0 ĐỒNG VỚI AI FREE:\nLÀM ĐƯỢC GÌ?"
+      },
+      "voiceover" : "Không cần tốn hàng triệu mỗi tháng mua gói Pro. Chỉ với AI miễn phí, bạn đã làm được tới 80% công việc thực tế rồi."
+    },
+    {
+      "duration_in_frames" : 211,
+      "duration_sec" : 6.6820000000000004,
+      "kicker" : "02 \/ FREE vs TRẢ PHÍ",
+      "on_screen_text" : "Khác biệt thật sự nằm ở đâu?",
+      "order" : 2,
+      "scene_id" : "comparison",
+      "section_label" : "So sánh",
+      "sfx" : "swoosh_fast",
+      "template" : "comparison_split",
+      "visual_data" : {
+        "left" : {
+          "image_src" : "images\/badge_check.svg",
+          "label" : "AI MIỄN PHÍ (0đ)",
+          "specs" : [
+            {
+              "key" : "Viết & Dịch",
+              "value" : "✓ Mượt, tự nhiên"
+            },
+            {
+              "key" : "Code Web \/ App",
+              "value" : "✓ Tạo nhanh gọn"
+            },
+            {
+              "key" : "Hiệu quả",
+              "value" : "Đủ 80% tác vụ"
+            }
+          ]
+        },
+        "right" : {
+          "image_src" : "images\/icon_money.svg",
+          "label" : "AI TRẢ PHÍ ($20+)",
+          "specs" : [
+            {
+              "key" : "Hạn mức gửi",
+              "value" : "Cao & ưu tiên hơn"
+            },
+            {
+              "key" : "File & Repo lớn",
+              "value" : "Xử lý sâu hơn"
+            },
+            {
+              "key" : "Phù hợp",
+              "value" : "Dùng cường độ cao"
+            }
+          ]
+        },
+        "winner" : "left"
+      },
+      "voiceover" : "Nhiều người nghĩ bản miễn phí rất yếu. Thực tế bản trả phí chỉ hơn ở hạn mức cao và xử lý file nặng, còn chất lượng cốt lõi của bản Free hiện tại đã quá đủ dùng."
+    },
+    {
+      "duration_in_frames" : 230,
+      "duration_sec" : 7.306,
+      "kicker" : "03 \/ THỰC CHIẾN",
+      "media_src" : "images\/icon_workflow.svg",
+      "on_screen_text" : "3 việc làm ngon bằng AI Free",
+      "order" : 3,
+      "scene_id" : "use_cases",
+      "section_label" : "3 Ứng dụng",
+      "sfx" : "pop",
+      "template" : "bullet_list",
+      "visual_data" : {
+        "items" : [
+          {
+            "color" : "#CFE3B2",
+            "icon" : "✦",
+            "image_src" : "images\/icon_cloud.svg",
+            "index_label" : "01",
+            "subtext" : "Tóm tắt PDF, học ngoại ngữ, phân tích dữ liệu nhanh",
+            "text" : "Nghiên cứu & Học tập"
+          },
+          {
+            "color" : "#FCDBBD",
+            "icon" : "✦",
+            "image_src" : "images\/icon_video.svg",
+            "index_label" : "02",
+            "subtext" : "Lên kịch bản, thiết kế slide, tạo ảnh minh họa",
+            "text" : "Sáng tạo Content"
+          },
+          {
+            "color" : "#E7DDF5",
+            "icon" : "✦",
+            "image_src" : "images\/icon_code.svg",
+            "index_label" : "03",
+            "subtext" : "Code web đơn giản, viết script tự động hóa hằng ngày",
+            "text" : "Lập trình & Tự động"
+          }
+        ],
+        "list_title" : "3 việc làm ngon bằng AI Free"
+      },
+      "voiceover" : "Cụ thể, bạn có thể dùng AI miễn phí để: tóm tắt tài liệu và học kỹ năng mới trong vài phút, viết kịch bản kèm tạo ảnh minh họa làm content, hoặc code luôn một công cụ nhỏ chạy ngay trên máy."
+    },
+    {
+      "duration_in_frames" : 190,
+      "duration_sec" : 5.9859999999999998,
+      "kicker" : "04 \/ MỨC ĐỘ ĐÁP ỨNG",
+      "media_src" : "images\/icon_chip.svg",
+      "on_screen_text" : "Đáp ứng tới 85% nhu cầu hàng ngày",
+      "order" : 4,
+      "scene_id" : "efficiency_chart",
+      "section_label" : "Hiệu suất",
+      "sfx" : "rise",
+      "template" : "bar_chart",
+      "visual_data" : {
+        "bars" : [
+          {
+            "color" : "#E7DDF5",
+            "label" : "Code dự án lớn",
+            "note" : "Cần context lớn",
+            "unit" : "%",
+            "value" : 45
+          },
+          {
+            "color" : "#CFE3B2",
+            "label" : "Làm Content \/ Media",
+            "note" : "Kết hợp 2-3 công cụ",
+            "unit" : "%",
+            "value" : 80
+          },
+          {
+            "color" : "#D0683A",
+            "label" : "Học tập & Văn phòng",
+            "note" : "Đáp ứng gần như toàn bộ",
+            "unit" : "%",
+            "value" : 95
+          }
+        ],
+        "chart_title" : "Mức độ đáp ứng của AI Free (%)",
+        "max_value" : 100
+      },
+      "voiceover" : "Nếu biết kết hợp luân phiên hai đến ba nền tảng miễn phí, bạn gần như không bao giờ chạm giới hạn mà vẫn giải quyết gọn gàng hầu hết công việc văn phòng lẫn sáng tạo."
+    },
+    {
+      "duration_in_frames" : 218,
+      "duration_sec" : 6.2400000000000002,
+      "kicker" : "KẾT LUẬN",
+      "media_src" : "images\/badge_trophy.svg",
+      "on_screen_text" : "Khai thác hết Free trước khi trả tiền",
+      "order" : 5,
+      "scene_id" : "outro",
+      "section_label" : "Kết luận",
+      "sfx" : "chime",
+      "template" : "outro_cta",
+      "visual_data" : {
+        "cta_subtext" : "Comment bên dưới 👇",
+        "cta_text" : "Bạn đang dùng AI miễn phí\nnào nhiều nhất?",
+        "episode_label" : "EP.06 • NEURAL SIGNAL",
+        "show_logo" : true
+      },
+      "voiceover" : "Đừng vội nâng cấp khi bạn chưa khai thác hết bản miễn phí. Theo dõi Neural Signal để xem cách kết hợp các công cụ AI tối ưu nhất nhé!"
+    }
+  ],
+  "style" : {
+    "accent" : "#D0683A",
+    "accent_soft" : "#CFE3B2",
+    "background" : "#F4EBE0",
+    "font_heading" : "Be Vietnam Pro",
+    "font_mono" : "JetBrains Mono",
+    "ink" : "#1D1B18",
+    "mode" : "light",
+    "surface" : "#F9F2E8",
+    "surface_alt" : "#F6EFE4"
+  },
+  "subtitle" : "Tech & AI Explainer",
+  "subtitles" : {
+    "enabled" : false,
+    "safe_bottom_px" : 400,
+    "style" : "line"
+  },
+  "template_version" : "1.0",
+  "title" : "Bạn có thể làm được gì với AI miễn phí?",
+  "topic" : "AI & Productivity",
+  "vfx" : {
+    "sakura" : {
+      "color" : "#FFB7C5",
+      "enabled" : false,
+      "intensity" : 0.34999999999999998
+    }
+  },
+  "video" : {
+    "fps" : 30,
+    "height" : 1920,
+    "transition_frames" : 10,
+    "width" : 1080
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 36.801
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 4,
+  "id": "ai_learn_ep04_ai_agent",
+  "scenes": [
+    {
+      "duration_in_frames": 207,
+      "kicker": "HỌC AI • TẬP 04",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "CHATBOT CHỈ NÓI, AGENT BIẾT HÀNH ĐỘNG",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "6 MẢNH GHÉP",
+          "AI AGENT"
+        ],
+        "title": "6 MẢNH GHÉP TẠO NÊN\nMỘT AI AGENT"
+      },
+      "voiceover": "Đừng nhầm lẫn giữa chát-bót thông thường và ây-ai ây-giần. Một ây-giần thực thụ có thể tự suy nghĩ, tự dùng công cụ và tự sửa lỗi nhờ 6 mảnh ghép sau.",
+      "duration_sec": 6.565
+    },
+    {
+      "duration_in_frames": 253,
+      "kicker": "01 / BỘ NÃO & TAY CHÂN",
+      "media_src": "images/icon_ai.svg",
+      "on_screen_text": "LLM Engine + System Prompt + Tools",
+      "order": 2,
+      "scene_id": "core_brain",
+      "section_label": "3 Mảnh ghép não bộ",
+      "sfx": "pop",
+      "template": "bullet_list",
+      "visual_data": {
+        "items": [
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_ai.svg",
+            "index_label": "01",
+            "subtext": "Bộ não suy luận và ra quyết định bước tiếp theo",
+            "text": "LLM Engine"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_code.svg",
+            "index_label": "02",
+            "subtext": "Quy định vai trò, mục tiêu và giới hạn an toàn",
+            "text": "System Prompt"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_workflow.svg",
+            "index_label": "03",
+            "subtext": "Các hàm thực thi giúp Agent tương tác với thế giới thật",
+            "text": "Tools"
+          }
+        ],
+        "list_title": "NHÓM 1: BỘ NÃO & CÔNG CỤ"
+      },
+      "voiceover": "Ba mảnh ghép đầu tiên gồm: Eo-eo-em en-gin đóng vai trò bộ não suy luận; Xít-tầm prôm là bản mô tả công việc và luật chơi; và Tun là đôi tay giúp ây-giần tìm kiếm web, gửi i-meo hay đọc cơ sở dữ liệu.",
+      "duration_sec": 8.074
+    },
+    {
+      "duration_in_frames": 253,
+      "kicker": "02 / TRÍ NHỚ & TỰ SỬA LỖI",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Parser + Memory + Error Retry",
+      "order": 3,
+      "scene_id": "core_ops",
+      "section_label": "3 Mảnh ghép vận hành",
+      "sfx": "whoosh",
+      "template": "bullet_list",
+      "visual_data": {
+        "items": [
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_code.svg",
+            "index_label": "04",
+            "subtext": "Đọc đầu ra của LLM để trích xuất đúng lệnh gọi Tool",
+            "text": "Parser"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_database.svg",
+            "index_label": "05",
+            "subtext": "Lưu ngữ cảnh ngắn hạn và kết quả của các bước trước",
+            "text": "Memory"
+          },
+          {
+            "color": "#F9F2E8",
+            "image_src": "images/icon_security.svg",
+            "index_label": "06",
+            "subtext": "Tự phát hiện lỗi và thử lại phương án khác không đứng hình",
+            "text": "Error Logging & Retry"
+          }
+        ],
+        "list_title": "NHÓM 2: VẬN HÀNH & ỔN ĐỊNH"
+      },
+      "voiceover": "Ba mảnh ghép còn lại quyết định độ thông minh: Pa-xơ giúp bóc tách lệnh gọi hàm từ câu chữ của ây-ai; Mêm-mơ-ri lưu lại trí nhớ các bước đã làm; và cơ chế ghi lỗi kèm thử lại giúp ây-giần tự sửa sai thay vì đứng hình.",
+      "duration_sec": 8.084
+    },
+    {
+      "duration_in_frames": 214,
+      "kicker": "03 / CÁCH AGENT CHẠY",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Suy nghĩ → Hành động → Quan sát",
+      "order": 4,
+      "scene_id": "agent_loop",
+      "section_label": "Vòng lặp Agent",
+      "sfx": "success",
+      "template": "diagram_flow",
+      "visual_data": {
+        "layout": "loop_cycle",
+        "loop_label": "↺ LẶP LẠI VÒNG NÀY CHO TỚI KHI HOÀN THÀNH MỤC TIÊU",
+        "nodes": [
+          {
+            "color": "#CFE3B2",
+            "desc": "Phân tích yêu cầu và chọn công cụ phù hợp nhất",
+            "image_src": "images/icon_ai.svg",
+            "tag": "01 THOUGHT",
+            "title": "Suy nghĩ"
+          },
+          {
+            "color": "#F6D6B8",
+            "desc": "Gọi Tool thực thi (API / Web / File) và lấy dữ liệu thật",
+            "image_src": "images/icon_workflow.svg",
+            "tag": "02 ACTION",
+            "title": "Hành động"
+          },
+          {
+            "color": "#CFE3B2",
+            "desc": "Đọc kết quả trả về, tự sửa lỗi và quyết định bước kế tiếp",
+            "image_src": "images/icon_agent.svg",
+            "tag": "03 OBSERVE",
+            "title": "Quan sát"
+          }
+        ],
+        "title": "SƠ ĐỒ VÒNG LẶP AGENT"
+      },
+      "voiceover": "Tất cả 6 thành phần này chạy theo một vòng lặp liên tục: ây-giần suy nghĩ xem cần làm gì, gọi công cụ để hành động, quan sát kết quả trả về, rồi lặp lại cho đến khi hoàn thành mục tiêu.",
+      "duration_sec": 6.786
+    },
+    {
+      "duration_in_frames": 249,
+      "kicker": "KẾT THÚC TẬP 04",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Tập 5: Tự code tay hay dùng Framework?",
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn muốn tự build AI Agent làm việc gì cho mình đầu tiên?",
+        "episode_label": "HỌC AI EP.04 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Giờ bạn đã biết bên trong một ây-ai ây-giần có gì rồi. Pho-lâu niu-rồ xích-nồ để đón xem Tập 5: Khi nào nên tự cốt tay, khi nào nên dùng phờ-rêm-uốc nhé!",
+      "duration_sec": 7.292
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 04",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 4: 6 thành phần tạo nên một AI Agent thực thụ",
+  "topic": "AI Fundamentals • Agents",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

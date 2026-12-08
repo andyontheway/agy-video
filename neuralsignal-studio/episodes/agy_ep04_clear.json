@@ -1,0 +1,217 @@
+{
+  "id": "agy_ep04_clear",
+  "title": "Antigravity Tập 4: Lệnh /clear — Cách tiết kiệm quota hiệu quả nhất",
+  "subtitle": "Series Antigravity • Tập 04",
+  "channel": "Neural Signal",
+  "episode_number": 4,
+  "topic": "Antigravity • /clear",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 47.099
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 04",
+      "template": "hook_title",
+      "sfx": "glitch",
+      "duration_in_frames": 241,
+      "on_screen_text": "1 CÂU HỎI NGẮN NGỐN SẠCH QUOTA? VÌ BẠN QUÊN /CLEAR!",
+      "voiceover": "Tại sao lúc mới mở, hỏi 10 câu vẫn còn dư đầy hạn mức, nhưng đến chiều chỉ gửi đúng 1 câu ngắn mà ngốn bay cả đống cô-ta? Thủ phạm chính là bộ nhớ phình to mà bạn quên không gõ xờ-lát cờ-lia!",
+      "visual_data": {
+        "title": "LỆNH /CLEAR:\nCỨU QUOTA TỨC THÌ",
+        "highlight_words": [
+          "/CLEAR",
+          "QUOTA"
+        ]
+      },
+      "media_src": "images/icon_money.svg",
+      "duration_sec": 7.829
+    },
+    {
+      "scene_id": "why_quota_burns",
+      "section_label": "Cơ chế đốt Token",
+      "kicker": "01 / BÍ MẬT CỬA SỔ NGỮ CẢNH",
+      "template": "stat_highlight",
+      "sfx": "impact",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Mỗi tin nhắn mới đều gửi kèm 100% lịch sử chat cũ",
+      "voiceover": "Nhiều bạn tưởng chỉ tin nhắn mới gửi đi mới tốn tô-kần. Thực tế mô hình không có trí nhớ tự nhiên — mỗi lượt bạn bấm gửi, toàn bộ hàng chục nghìn dòng cốt và lốc lỗi từ sáng đều bị nhồi gửi lại từ đầu!",
+      "visual_data": {
+        "number": 70,
+        "prefix": "-",
+        "suffix": "%",
+        "label": "Chi phí Quota tiết kiệm khi /clear đúng lúc",
+        "subtext": "Tránh gửi lặp lại hàng chục nghìn token rác qua mỗi lượt hỏi",
+        "badge": "QUOTA OPTIMIZER"
+      },
+      "order": 2,
+      "duration_sec": 8.094,
+      "duration_in_frames": 253
+    },
+    {
+      "order": 3,
+      "scene_id": "quota_chart",
+      "section_label": "Biểu đồ Token",
+      "kicker": "01 / MỨC TIÊU THỤ TOKEN",
+      "template": "bar_chart",
+      "sfx": "rise",
+      "duration_in_frames": 250,
+      "on_screen_text": "Phiên chat càng dài, chi phí mỗi lượt càng tăng vọt",
+      "voiceover": "Mỗi lần bạn gửi tin nhắn mới trong một phiên kéo dài, toàn bộ đoạn cốt và lỗi cũ đều bị gửi lại từ đầu. Dọn sạch phiên bằng xờ-lát cờ-lia khi sang tính năng mới giúp giảm tới 70 phần trăm lượng tô-kần.",
+      "visual_data": {
+        "title": "LƯỢNG TOKEN TIÊU THỤ MỖI LƯỢT (%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Sau khi /clear",
+            "value": 20,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Chat 15 lượt",
+            "value": 55,
+            "color": "#FDE68A"
+          },
+          {
+            "label": "Chat 40 lượt",
+            "value": 100,
+            "color": "#F87171"
+          }
+        ]
+      },
+      "media_src": "images/icon_ai.svg",
+      "duration_sec": 7.995
+    },
+    {
+      "scene_id": "clear_diagram",
+      "section_label": "Sơ đồ dọn phiên",
+      "kicker": "03 / KHI NÀO BẤM /CLEAR?",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Xong tính năng → Git Commit → /clear mở phiên sạch",
+      "voiceover": "Quy tắc vàng cực đơn giản: hễ làm xong một tính năng hoặc vừa sửa xong một lỗi nặng, hãy lưu gít rồi gõ ngay xờ-lát cờ-lia để đưa bộ nhớ về 0. Phiên mới vừa siêu rẻ vừa không bị nhiễu bởi lốc lỗi cũ.",
+      "visual_data": {
+        "title": "CHU TRÌNH LÀM VIỆC SẠCH QUOTA",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "XONG VIỆC",
+            "title": "Hoàn thành Feature A & Git Commit",
+            "desc": "Toàn bộ code chuẩn đã được lưu an toàn trên đĩa",
+            "code_pill": "git commit -m 'feat: done A'",
+            "image_src": "images/badge_check.svg"
+          },
+          {
+            "tag": "/CLEAR",
+            "title": "Xóa sạch Context 80K tokens thừa",
+            "desc": "Loại bỏ toàn bộ log lỗi cũ & file tạm không còn liên quan",
+            "code_pill": "Context Window: 80K → 2K",
+            "image_src": "images/icon_chip.svg"
+          },
+          {
+            "tag": "TASK MỚI",
+            "title": "Bắt đầu Feature B siêu thông minh",
+            "desc": "Model tập trung 100% trí lực và tốn ít hạn mức nhất",
+            "code_pill": "Speed ↑ • Cost -70%",
+            "image_src": "images/icon_ai.svg"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.971,
+      "duration_in_frames": 249
+    },
+    {
+      "scene_id": "clear_rules",
+      "section_label": "Lưu ý an toàn",
+      "kicker": "04 / 3 NGUYÊN TẮC TRƯỚC KHI /CLEAR",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "media_src": "images/icon_security.svg",
+      "on_screen_text": "Dọn phiên thông minh không mất dữ liệu đang làm",
+      "voiceover": "Lưu ý nhỏ: lệnh xờ-lát cờ-lia chỉ xóa lịch sử hội thoại trên khung chát, hoàn toàn không xóa file code trên máy. Tuy nhiên nếu chưa làm xong việc hiện tại mà muốn giảm bộ nhớ, hãy giữ lại bằng lệnh nén ở Tập 5.",
+      "visual_data": {
+        "title": "NHỮNG ĐIỀU CẦN NHỚ VỀ /CLEAR",
+        "items": [
+          "Không mất code: Code đã ghi xuống file vẫn còn nguyên 100%",
+          "Nên Commit trước: Chốt mốc an toàn trước khi sang task mới",
+          "Đang làm dở việc lớn: Không dùng /clear mà chuyển sang /compact"
+        ]
+      },
+      "order": 5,
+      "duration_sec": 8.25,
+      "duration_in_frames": 258
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 04",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 242,
+      "on_screen_text": "Tập 5: Lệnh /compact — Nén lịch sử mà không mất trí nhớ",
+      "voiceover": "Xong một việc là dọn phiên ngay để ây-giần vừa thông minh vừa đỡ tốn hạn mức. Đón xem Tập 5 về lệnh xờ-lát cơm-pắc — giải pháp nén lịch sử không mất trí nhớ nhé!",
+      "visual_data": {
+        "cta_text": "Bạn thường chat bao lâu mới mở phiên mới 1 lần?",
+        "episode_label": "ANTIGRAVITY EP.04 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 6.959
+    }
+  ]
+}

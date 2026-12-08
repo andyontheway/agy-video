@@ -1,0 +1,41 @@
+# macOS & Finder
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*~
+
+# Xcode / Swift Build Artifacts & Compiled App Bundle
+macos-app/build/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+NeuralSignalStudio.app/
+
+# Node & Remotion
+node_modules/
+**/node_modules/
+.remotion/
+dist/
+out/
+output/
+neuralsignal-studio/remotion-engine/output/
+
+# Python Environments & Cache
+.venv/
+.venv-whisper/
+neuralsignal-studio/.venv-tts/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Generated Voiceover Cache & Offline Piper ONNX Models (large/reproducible locally)
+neuralsignal-studio/cache/
+neuralsignal-studio/models/
+neuralsignal-studio/remotion-engine/public/audio/voiceover.mp3
+public/audio/vo/
+
+# Secrets / Local Env
+.env
+.env.*

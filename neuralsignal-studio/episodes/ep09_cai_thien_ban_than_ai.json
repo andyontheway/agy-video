@@ -1,0 +1,209 @@
+{
+  "audio" : {
+    "bgm_src" : "audio\/ambient_pad.wav",
+    "bgm_volume_during_vo" : 0.12,
+    "bgm_volume_idle" : 0.23999999999999999,
+    "playback_speed" : 1.6000000000000001,
+    "tail_padding_sec" : 1,
+    "total_duration_sec" : 32.112000000000002,
+    "voice_id" : "vi-VN-NamMinhNeural",
+    "voice_rate" : "+60%",
+    "voice_tone" : "natural",
+    "voiceover_src" : "audio\/voiceover.mp3"
+  },
+  "branding" : {
+    "banner_src" : "images\/banner.jpg",
+    "channel_label" : "Neural Signal",
+    "logo_src" : "images\/logo.jpg"
+  },
+  "channel" : "Neural Signal",
+  "episode_number" : 9,
+  "id" : "ep09_cai_thien_ban_than_ai",
+  "scenes" : [
+    {
+      "duration_in_frames" : 151,
+      "duration_sec" : 4.6219999999999999,
+      "kicker" : "01 \/ THỰC TẾ",
+      "on_screen_text" : "ĐỪNG CHỈ ĐỌC TIN AI, HÃY HÀNH ĐỘNG NGAY HÔM NAY",
+      "order" : 1,
+      "scene_id" : "hook",
+      "section_label" : "Hook",
+      "sfx" : "impact",
+      "template" : "hook_title",
+      "visual_data" : {
+        "highlight_words" : [
+          "HÔM NAY",
+          "AI BỎ LẠI"
+        ],
+        "title" : "LÀM GÌ HÔM NAY\nĐỂ KHÔNG BỊ AI BỎ LẠI?"
+      },
+      "voiceover" : "Mỗi ngày có hàng chục công cụ AI mới ra mắt, càng đọc càng thấy mình tụt hậu? Đây là 3 việc thực tế bạn nên làm ngay hôm nay để nâng cấp bản thân."
+    },
+    {
+      "duration_in_frames" : 169,
+      "duration_sec" : 5.2169999999999996,
+      "kicker" : "02 \/ ĐỔI VỊ THẾ",
+      "on_screen_text" : "Người chạy theo AI vs Người dùng AI làm đòn bẩy",
+      "order" : 2,
+      "scene_id" : "consumer_vs_builder",
+      "section_label" : "So sánh",
+      "sfx" : "whoosh",
+      "template" : "comparison_split",
+      "visual_data" : {
+        "left" : {
+          "image_src" : "images\/badge_cross.svg",
+          "label" : "Bị AI cuốn đi",
+          "specs" : [
+            {
+              "key" : "Điểm 1",
+              "value" : "Lướt tin AI mỗi ngày vì sợ lỡ"
+            },
+            {
+              "key" : "Điểm 2",
+              "value" : "Lưu 100 tool nhưng không dùng"
+            },
+            {
+              "key" : "Điểm 3",
+              "value" : "Chỉ hỏi vặt cho vui"
+            }
+          ]
+        },
+        "right" : {
+          "image_src" : "images\/icon_workflow.svg",
+          "label" : "Dùng AI nâng cấp mình",
+          "specs" : [
+            {
+              "key" : "Điểm 1",
+              "value" : "Dùng sâu 1–2 công cụ chính"
+            },
+            {
+              "key" : "Điểm 2",
+              "value" : "Áp dụng vào việc thật mỗi ngày"
+            },
+            {
+              "key" : "Điểm 3",
+              "value" : "Rèn kỹ năng gốc & tư duy"
+            }
+          ]
+        },
+        "winner" : "right"
+      },
+      "voiceover" : "Đừng rơi vào bẫy FOMO — lưu hàng trăm công cụ nhưng chẳng dùng cái nào. Người phát triển nhanh nhất chỉ chọn đúng 1 việc lặp lại mỗi ngày và dùng AI giải quyết dứt điểm nó."
+    },
+    {
+      "duration_in_frames" : 254,
+      "duration_sec" : 8.0579999999999998,
+      "kicker" : "03 \/ HÀNH ĐỘNG 30 PHÚT",
+      "on_screen_text" : "3 việc làm ngay hôm nay",
+      "order" : 3,
+      "scene_id" : "daily_actions",
+      "section_label" : "3 Việc hôm nay",
+      "sfx" : "pop",
+      "template" : "step_flow",
+      "visual_data" : {
+        "steps" : [
+          {
+            "desc" : "Chọn 1 tác vụ tốn thời gian nhất hôm nay và thử giải bằng AI",
+            "step" : "01",
+            "title" : "Tối ưu 1 việc thật"
+          },
+          {
+            "desc" : "Đóng gói câu lệnh hiệu quả để ngày mai dùng lại trong 5 giây",
+            "step" : "02",
+            "title" : "Lưu thành quy trình"
+          },
+          {
+            "desc" : "Biến AI thành gia sư đặt câu hỏi phản biện lại chính bạn",
+            "step" : "03",
+            "title" : "Học sâu 15 phút"
+          }
+        ],
+        "title" : "3 VIỆC LÀM NGAY HÔM NAY"
+      },
+      "voiceover" : "Ngay hôm nay, hãy làm 3 bước này: Một, chọn đúng 1 việc nhàm chán nhất bạn đang làm và nhờ AI rút ngắn thời gian đi một nửa. Hai, lưu lại câu lệnh hiệu quả nhất thành bộ khung dùng lại. Ba, dùng AI làm gia sư để hỏi sâu 1 kiến thức chuyên môn bạn còn yếu."
+    },
+    {
+      "duration_in_frames" : 228,
+      "duration_sec" : 7.1870000000000003,
+      "kicker" : "04 \/ THỬ NGAY LÚC NÀY",
+      "on_screen_text" : "Copy câu lệnh này để bắt đầu",
+      "order" : 4,
+      "scene_id" : "daily_prompt",
+      "section_label" : "Prompt mẫu",
+      "sfx" : "typing",
+      "template" : "prompt_terminal",
+      "visual_data" : {
+        "blocks" : [
+          {
+            "color" : "#CFE3B2",
+            "tag" : "CÔNG VIỆC",
+            "text" : "Hôm nay tôi cần làm: [viết báo cáo \/ lên kế hoạch \/ học tiếng Anh]..."
+          },
+          {
+            "color" : "#F6D6B8",
+            "tag" : "YÊU CẦU",
+            "text" : "Hãy chỉ ra 2 khâu tốn thời gian nhất tôi có thể dùng AI làm nhanh hơn."
+          },
+          {
+            "color" : "#D0683A",
+            "tag" : "ĐẦU RA",
+            "text" : "Đưa cho tôi từng bước thực hiện cụ thể trong 15 phút."
+          }
+        ],
+        "window_title" : "DAILY_UPGRADE \/\/ PROMPT"
+      },
+      "voiceover" : "Nếu chưa biết bắt đầu từ đâu, hãy mở AI lên và nhập đúng câu lệnh này: liệt kê công việc hôm nay của bạn, rồi yêu cầu AI chỉ ra bước nào có thể tự động hóa và gợi ý cách làm nhanh hơn."
+    },
+    {
+      "duration_in_frames" : 241,
+      "duration_sec" : 7.0279999999999996,
+      "kicker" : "KẾT LUẬN",
+      "on_screen_text" : "Tốt hơn 1% mỗi ngày cùng AI",
+      "order" : 5,
+      "scene_id" : "outro",
+      "section_label" : "Kết luận",
+      "sfx" : "chime",
+      "template" : "outro_cta",
+      "visual_data" : {
+        "cta_subtext" : "Comment bên dưới 👇",
+        "cta_text" : "Hôm nay bạn sẽ dùng AI để tối ưu việc gì đầu tiên?",
+        "episode_label" : "EP.09 • NEURAL SIGNAL",
+        "show_logo" : true
+      },
+      "voiceover" : "Bạn không cần giỏi hơn AI, bạn chỉ cần giỏi hơn chính mình của ngày hôm qua nhờ AI. Follow Neural Signal để cùng xây dựng thói quen dùng AI thực chiến nhé!"
+    }
+  ],
+  "style" : {
+    "accent" : "#D0683A",
+    "accent_soft" : "#CFE3B2",
+    "background" : "#F4EBE0",
+    "font_heading" : "Be Vietnam Pro",
+    "font_mono" : "JetBrains Mono",
+    "ink" : "#1D1B18",
+    "mode" : "light",
+    "surface" : "#F9F2E8",
+    "surface_alt" : "#F6EFE4"
+  },
+  "subtitle" : "Tech & AI Explainer",
+  "subtitles" : {
+    "enabled" : false,
+    "safe_bottom_px" : 400,
+    "style" : "word_highlight"
+  },
+  "template_version" : "1.0",
+  "title" : "Làm gì ngày hôm nay trong kỷ nguyên AI để nâng cấp bản thân?",
+  "topic" : "AI & Self-Improvement",
+  "vfx" : {
+    "sakura" : {
+      "color" : "#C197FB",
+      "enabled" : true,
+      "intensity" : 0.34999999999999998
+    }
+  },
+  "video" : {
+    "fps" : 30,
+    "height" : 1920,
+    "transition_frames" : 12,
+    "width" : 1080
+  }
+}

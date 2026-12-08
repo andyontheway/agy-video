@@ -1,0 +1,190 @@
+{
+  "id": "ai_learn_ep14_evals",
+  "title": "Học AI Tập 14: AI Evals — Đừng test AI bằng cảm tính nữa",
+  "subtitle": "Series Học Tập AI • Tập 14",
+  "channel": "Neural Signal",
+  "episode_number": 14,
+  "topic": "AI Fundamentals • Evaluation",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 36.003
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "bokeh_orbs",
+    "surface_effect": "bevel_emboss"
+  },
+  "branding": {
+    "channel_label": "Neural Signal",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "bokeh_glow",
+    "intensity": 0.35,
+    "color": "#CFE3B2",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.35,
+      "color": "#CFE3B2"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "HỌC AI • TẬP 14",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 207,
+      "on_screen_text": "TEST AI BẰNG CẢM TÍNH LÀ CÁCH NHANH NHẤT ĐỂ LỖI",
+      "voiceover": "Sửa một câu prôm thấy chạy ngon 2 lần đầu, nhưng đưa cho khách dùng lại lỗi tùm lum? Đó là vì bạn thiếu ây-ai i-véo — hệ thống chấm điểm tự động cho ây-ai.",
+      "visual_data": {
+        "title": "AI EVALS:\nCHẤM ĐIỂM AI BẰNG SỐ LIỆU",
+        "highlight_words": [
+          "AI EVALS",
+          "SỐ LIỆU"
+        ]
+      },
+      "media_src": "images/badge_check.svg",
+      "duration_sec": 6.688
+    },
+    {
+      "order": 2,
+      "scene_id": "eval_methods",
+      "section_label": "3 Cách chấm điểm",
+      "kicker": "01 / 3 PHƯƠNG PHÁP CHÍNH",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 224,
+      "on_screen_text": "Code Check • LLM-as-a-Judge • Human Review",
+      "voiceover": "Có 3 cách chấm điểm phổ biến: dùng cốt kiểm tra xem giây-xần có đúng định dạng không; dùng một mô hình ây-ai mạnh hơn làm giám khảo chấm điểm tự động; và cuối cùng là con người rà soát các ca khó.",
+      "visual_data": {
+        "title": "3 CẤP ĐỘ ĐÁNH GIÁ (EVALS)",
+        "items": [
+          "01. Code-based: Kiểm tra tự động JSON, độ dài, từ khóa bắt buộc",
+          "02. LLM-as-a-Judge: Dùng model mạnh chấm điểm độ chính xác hàng loạt",
+          "03. Human-in-the-loop: Chuyên gia chấm mẫu các tình huống nhạy cảm"
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.143
+    },
+    {
+      "order": 3,
+      "scene_id": "eval_workflow",
+      "section_label": "Quy trình Evals",
+      "kicker": "02 / TẠO BỘ ĐỀ THI",
+      "template": "step_flow",
+      "sfx": "whoosh",
+      "duration_in_frames": 251,
+      "on_screen_text": "Gom 20 câu hỏi thật → Chạy test → So điểm",
+      "voiceover": "Bạn không cần làm gì quá phức tạp: chỉ cần gom 20 đến 50 tình huống thực tế hay gặp lỗi nhất làm bộ đề thi. Mỗi lần đổi prôm hoặc đổi mô hình, chạy lại bộ đề đó để thấy điểm tăng hay giảm ngay.",
+      "visual_data": {
+        "title": "QUY TRÌNH EVALS ĐƠN GIẢN",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Tạo bộ Dataset (20–50 mẫu)",
+            "desc": "Gom các câu hỏi thật và các ca AI từng trả lời sai"
+          },
+          {
+            "step": "02",
+            "title": "Chạy chấm điểm tự động",
+            "desc": "Đo tỷ lệ đúng định dạng, tốc độ và độ chính xác"
+          },
+          {
+            "step": "03",
+            "title": "Cải tiến có cơ sở",
+            "desc": "Chỉ đẩy bản mới lên khi điểm trung bình tăng rõ rệt"
+          }
+        ]
+      },
+      "media_src": "images/icon_workflow.svg",
+      "duration_sec": 8.006
+    },
+    {
+      "scene_id": "evals_loop",
+      "section_label": "Vòng lặp Evals",
+      "kicker": "03 / VÒNG LẶP ĐO LƯỜNG",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/badge_check.svg",
+      "on_screen_text": "Đo lường tự động sau mỗi lần sửa Prompt",
+      "voiceover": "Quy trình i-véo chuẩn rất gọn: giữ cố định bộ 30 tình huống khó, mỗi lần bạn chỉnh sửa prôm hay đổi mô hình thì bấm chạy chấm điểm lại toàn bộ để chắc chắn tỷ lệ đúng thật sự tăng lên.",
+      "visual_data": {
+        "title": "VÒNG LẶP TỐI ƯU BẰNG AI EVALS",
+        "layout": "loop_cycle",
+        "loop_label": "↺ KHÔNG CHỈNH MÒ — MỌI THAY ĐỔI ĐỀU CÓ ĐIỂM SỐ",
+        "nodes": [
+          {
+            "tag": "01 DATASET",
+            "title": "Chốt bộ test thực tế",
+            "desc": "Gom 20–50 câu hỏi dễ sai nhất từ người dùng thật"
+          },
+          {
+            "tag": "02 CHẤM ĐIỂM",
+            "title": "Code Check + LLM Judge",
+            "desc": "Kiểm tra cả định dạng JSON lẫn chất lượng nội dung"
+          },
+          {
+            "tag": "03 SO SÁNH",
+            "title": "Đối chiếu trước & sau",
+            "desc": "Chỉ deploy bản Prompt mới khi điểm Eval tăng rõ rệt"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 6.82,
+      "duration_in_frames": 214
+    },
+    {
+      "order": 5,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 14",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 254,
+      "on_screen_text": "Không đo được thì không tối ưu được",
+      "voiceover": "Ai cũng có thể làm bản đê-mô ây-ai trong 1 tiếng, nhưng i-véo mới là thứ biến nó thành sản phẩm thật. Pho-lâu niu-rồ xích-nồ để sang Tập 15 về bảo mật ây-ai nhé!",
+      "visual_data": {
+        "cta_text": "Bạn đang test sản phẩm AI của mình bằng cách nào?",
+        "episode_label": "HỌC AI EP.14 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.347
+    }
+  ]
+}

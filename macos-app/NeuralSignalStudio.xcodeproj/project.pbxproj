@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F5816131350B535751C17D9 /* PipelineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744EA1F0128EAC79A0D7D438 /* PipelineService.swift */; };
+		29521F7D1CA7344F09E1F7E2 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6376CBC3447FB03808E0DC4 /* LogView.swift */; };
+		3D7A7AFB15CC2ACB134B4684 /* ProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F6E4CDAF5BC36424F251084 /* ProcessRunner.swift */; };
+		3F6A8D1A0AEC8619B9027CD2 /* NewVideoDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A7D864C168926E41DE5B86 /* NewVideoDraft.swift */; };
+		45583A1C188A61E9B8731BA0 /* TimelineEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A3BC9845F0F11A22C682F4 /* TimelineEditorView.swift */; };
+		5076EA7C6E875E42A1122171 /* StudioProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7365DD70782C975E1DF8F5 /* StudioProject.swift */; };
+		57E7DB479922BD0541D3CA68 /* ScriptEditorPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10F476063373D17958E3129 /* ScriptEditorPane.swift */; };
+		5E05E56E78A473783BD0AFA6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF2E0ECD3B2CF5CE3F4DA638 /* ContentView.swift */; };
+		6BCC0DA84621A5BCB7EF9650 /* ControlPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DADF6940147B02758C5BCCA /* ControlPane.swift */; };
+		74C4D48FC785CC66B84E58AF /* AudioSubtitleCheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53670FD1074D8D2AAEF57591 /* AudioSubtitleCheckView.swift */; };
+		8660876A77774B64C6FF745B /* TimelineCanvasPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1DDBAC2A59031ECDFD77F3 /* TimelineCanvasPreview.swift */; };
+		88A0B41C57987B926E728844 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22039C4B4486B809042E8E48 /* Assets.xcassets */; };
+		9133B981128FC14035FB11E2 /* AssetLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425143EABB3CA36D1A9A2248 /* AssetLibraryView.swift */; };
+		AB20AA2711BD906BDE83550F /* NeuralSignalStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FD2CC4C4AE245E1D676535 /* NeuralSignalStudioApp.swift */; };
+		DDB6FA866592AC61AB5BDCFE /* NewVideoBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7481E2916BC4C07F22E0E12D /* NewVideoBuilderView.swift */; };
+		F12448A93A384CB8107079A3 /* EpisodeManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B241D89AA75888A60717DB6 /* EpisodeManagerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F1DDBAC2A59031ECDFD77F3 /* TimelineCanvasPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineCanvasPreview.swift; sourceTree = "<group>"; };
+		11FD2CC4C4AE245E1D676535 /* NeuralSignalStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeuralSignalStudioApp.swift; sourceTree = "<group>"; };
+		1B241D89AA75888A60717DB6 /* EpisodeManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeManagerView.swift; sourceTree = "<group>"; };
+		22039C4B4486B809042E8E48 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		425143EABB3CA36D1A9A2248 /* AssetLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLibraryView.swift; sourceTree = "<group>"; };
+		53670FD1074D8D2AAEF57591 /* AudioSubtitleCheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSubtitleCheckView.swift; sourceTree = "<group>"; };
+		6E7365DD70782C975E1DF8F5 /* StudioProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioProject.swift; sourceTree = "<group>"; };
+		744EA1F0128EAC79A0D7D438 /* PipelineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineService.swift; sourceTree = "<group>"; };
+		7481E2916BC4C07F22E0E12D /* NewVideoBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewVideoBuilderView.swift; sourceTree = "<group>"; };
+		7F6E4CDAF5BC36424F251084 /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessRunner.swift; sourceTree = "<group>"; };
+		9DADF6940147B02758C5BCCA /* ControlPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPane.swift; sourceTree = "<group>"; };
+		A6376CBC3447FB03808E0DC4 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
+		B10F476063373D17958E3129 /* ScriptEditorPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptEditorPane.swift; sourceTree = "<group>"; };
+		E2A7D864C168926E41DE5B86 /* NewVideoDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewVideoDraft.swift; sourceTree = "<group>"; };
+		EF2E0ECD3B2CF5CE3F4DA638 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F1A3BC9845F0F11A22C682F4 /* TimelineEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineEditorView.swift; sourceTree = "<group>"; };
+		F31E5949111FD164205346CA /* NeuralSignalStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeuralSignalStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1325435B7461404C43EA72CA /* NeuralSignalStudio */ = {
+			isa = PBXGroup;
+			children = (
+				EF2E0ECD3B2CF5CE3F4DA638 /* ContentView.swift */,
+				11FD2CC4C4AE245E1D676535 /* NeuralSignalStudioApp.swift */,
+				47DD10EEC1DBAFC8535FE765 /* Models */,
+				C198A0D3AC9D83945F6CF649 /* Resources */,
+				AC055B9203E730E1B66249AD /* Services */,
+				8FB9B7188ACCA07BEEB854C2 /* Views */,
+			);
+			path = NeuralSignalStudio;
+			sourceTree = "<group>";
+		};
+		2B810883B304A7EA3F98A3B6 = {
+			isa = PBXGroup;
+			children = (
+				1325435B7461404C43EA72CA /* NeuralSignalStudio */,
+				71858AA74FA4916A26856250 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		47DD10EEC1DBAFC8535FE765 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E2A7D864C168926E41DE5B86 /* NewVideoDraft.swift */,
+				6E7365DD70782C975E1DF8F5 /* StudioProject.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		71858AA74FA4916A26856250 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F31E5949111FD164205346CA /* NeuralSignalStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8FB9B7188ACCA07BEEB854C2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				425143EABB3CA36D1A9A2248 /* AssetLibraryView.swift */,
+				53670FD1074D8D2AAEF57591 /* AudioSubtitleCheckView.swift */,
+				9DADF6940147B02758C5BCCA /* ControlPane.swift */,
+				1B241D89AA75888A60717DB6 /* EpisodeManagerView.swift */,
+				A6376CBC3447FB03808E0DC4 /* LogView.swift */,
+				7481E2916BC4C07F22E0E12D /* NewVideoBuilderView.swift */,
+				B10F476063373D17958E3129 /* ScriptEditorPane.swift */,
+				0F1DDBAC2A59031ECDFD77F3 /* TimelineCanvasPreview.swift */,
+				F1A3BC9845F0F11A22C682F4 /* TimelineEditorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AC055B9203E730E1B66249AD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				744EA1F0128EAC79A0D7D438 /* PipelineService.swift */,
+				7F6E4CDAF5BC36424F251084 /* ProcessRunner.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C198A0D3AC9D83945F6CF649 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				22039C4B4486B809042E8E48 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		067475E75C27A2623BA1200E /* NeuralSignalStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F94367D25A58CDDF3A2C132A /* Build configuration list for PBXNativeTarget "NeuralSignalStudio" */;
+			buildPhases = (
+				CD36E0710E167D19A6BB0CB2 /* Sources */,
+				048441BF8D5002A3D2E57C05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NeuralSignalStudio;
+			packageProductDependencies = (
+			);
+			productName = NeuralSignalStudio;
+			productReference = F31E5949111FD164205346CA /* NeuralSignalStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05AB4CA1A96F4B9BE11BD7E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 6F9D3EB2769437125B0CF201 /* Build configuration list for PBXProject "NeuralSignalStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2B810883B304A7EA3F98A3B6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 71858AA74FA4916A26856250 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				067475E75C27A2623BA1200E /* NeuralSignalStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		048441BF8D5002A3D2E57C05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88A0B41C57987B926E728844 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CD36E0710E167D19A6BB0CB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9133B981128FC14035FB11E2 /* AssetLibraryView.swift in Sources */,
+				74C4D48FC785CC66B84E58AF /* AudioSubtitleCheckView.swift in Sources */,
+				5E05E56E78A473783BD0AFA6 /* ContentView.swift in Sources */,
+				6BCC0DA84621A5BCB7EF9650 /* ControlPane.swift in Sources */,
+				F12448A93A384CB8107079A3 /* EpisodeManagerView.swift in Sources */,
+				29521F7D1CA7344F09E1F7E2 /* LogView.swift in Sources */,
+				AB20AA2711BD906BDE83550F /* NeuralSignalStudioApp.swift in Sources */,
+				DDB6FA866592AC61AB5BDCFE /* NewVideoBuilderView.swift in Sources */,
+				3F6A8D1A0AEC8619B9027CD2 /* NewVideoDraft.swift in Sources */,
+				1F5816131350B535751C17D9 /* PipelineService.swift in Sources */,
+				3D7A7AFB15CC2ACB134B4684 /* ProcessRunner.swift in Sources */,
+				57E7DB479922BD0541D3CA68 /* ScriptEditorPane.swift in Sources */,
+				5076EA7C6E875E42A1122171 /* StudioProject.swift in Sources */,
+				8660876A77774B64C6FF745B /* TimelineCanvasPreview.swift in Sources */,
+				45583A1C188A61E9B8731BA0 /* TimelineEditorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		94D3430990B59F453C8950D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9901F0A02E024E7F6B198360 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NeuralSignalStudio/NeuralSignalStudio.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "NeuralSignal Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Neural Signal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neuralsignal.studio;
+				PRODUCT_NAME = NeuralSignalStudio;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DCB3AF633C03BC7470639BBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NeuralSignalStudio/NeuralSignalStudio.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "NeuralSignal Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Neural Signal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neuralsignal.studio;
+				PRODUCT_NAME = NeuralSignalStudio;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		EF48F2B6E0797FF2DB1B18FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6F9D3EB2769437125B0CF201 /* Build configuration list for PBXProject "NeuralSignalStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF48F2B6E0797FF2DB1B18FC /* Debug */,
+				94D3430990B59F453C8950D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F94367D25A58CDDF3A2C132A /* Build configuration list for PBXNativeTarget "NeuralSignalStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB3AF633C03BC7470639BBB /* Debug */,
+				9901F0A02E024E7F6B198360 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05AB4CA1A96F4B9BE11BD7E6 /* Project object */;
+}

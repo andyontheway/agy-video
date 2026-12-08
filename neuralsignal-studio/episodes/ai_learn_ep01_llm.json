@@ -1,0 +1,298 @@
+{
+  "audio": {
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24,
+    "playback_speed": 1.6,
+    "tail_padding_sec": 1,
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_rate": "+60%",
+    "voice_tone": "natural",
+    "voiceover_src": "audio/voiceover.mp3",
+    "total_duration_sec": 80.146
+  },
+  "branding": {
+    "banner_src": "images/banner.jpg",
+    "channel_label": "Neural Signal",
+    "logo_src": "images/logo.jpg"
+  },
+  "channel": "Neural Signal",
+  "episode_number": 1,
+  "id": "ai_learn_ep01_llm",
+  "scenes": [
+    {
+      "duration_in_frames": 191,
+      "kicker": "HỌC AI • TẬP 01",
+      "media_src": "images/icon_ai.svg",
+      "on_screen_text": "HIỂU BẢN CHẤT LLM TRONG 90 GIÂY",
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "sfx": "impact",
+      "template": "hook_title",
+      "visual_data": {
+        "highlight_words": [
+          "5 CƠ CHẾ",
+          "LLM"
+        ],
+        "title": "5 CƠ CHẾ CỐT LÕI\nCỦA MỌI LLM"
+      },
+      "voiceover": "Muốn làm chủ ây-ai hay tự biu ây-ai ây-giần, bạn bắt buộc phải hiểu 5 cơ chế cốt lõi bên trong một mô hình ngôn ngữ lớn, hay còn gọi là eo-eo-em.",
+      "duration_sec": 6.002
+    },
+    {
+      "duration_in_frames": 418,
+      "kicker": "01 / DỰ ĐOÁN TOKEN",
+      "media_src": "images/icon_chip.svg",
+      "on_screen_text": "LLM không tra cứu, nó dự đoán từng Token",
+      "order": 2,
+      "scene_id": "next_token_prediction",
+      "section_label": "Next-Token Prediction",
+      "sfx": "pop",
+      "template": "step_flow",
+      "visual_data": {
+        "steps": [
+          {
+            "desc": "1 từ tiếng Anh ≈ 1–1.3 token; tiếng Việt có dấu tốn nhiều token hơn",
+            "step": "01",
+            "title": "Tách thành Token"
+          },
+          {
+            "desc": "Đọc toàn bộ chuỗi chữ đứng trước thay vì tra cứu như công cụ tìm kiếm",
+            "step": "02",
+            "title": "Tính toán xác suất"
+          },
+          {
+            "desc": "Chọn từng mảnh văn bản hợp lý nhất nối tiếp nhau tạo thành câu trả lời",
+            "step": "03",
+            "title": "Sinh Token tiếp theo"
+          }
+        ],
+        "title": "NEXT-TOKEN PREDICTION"
+      },
+      "voiceover": "Đầu tiên là cơ chế dự đoán tô-kần tiếp theo. Tô-kần là đơn vị văn bản nhỏ nhất mà eo-eo-em đọc và tạo ra — một từ tiếng Anh tốn khoảng 1 đến 1 phẩy 3 tô-kần, còn tiếng Việt có dấu sẽ tốn nhiều hơn. Eo-eo-em không tra cứu như gu-gồ, mà dựa vào toàn bộ chuỗi văn bản đứng trước để tính xác suất và sinh ra từng tô-kần tiếp theo hợp lý nhất.",
+      "duration_sec": 13.59
+    },
+    {
+      "duration_in_frames": 394,
+      "kicker": "02 / CỬA SỔ NGỮ CẢNH",
+      "media_src": "images/icon_cloud.svg",
+      "on_screen_text": "Bộ nhớ ngắn hạn của mô hình",
+      "order": 3,
+      "scene_id": "context_window",
+      "section_label": "Context Window",
+      "sfx": "whoosh",
+      "template": "bullet_list",
+      "visual_data": {
+        "items": [
+          {
+            "color": "#F9F2E8",
+            "icon": "📏",
+            "image_src": "images/icon_chip.svg",
+            "index_label": "01",
+            "subtext": "Tính bằng tổng Token Đầu vào + Đầu ra trong 1 lượt chạy",
+            "text": "Tổng giới hạn"
+          },
+          {
+            "color": "#F9F2E8",
+            "icon": "⚠️",
+            "image_src": "images/badge_warning.svg",
+            "index_label": "02",
+            "subtext": "Vượt giới hạn → AI tự động cắt bỏ thông tin ở đầu",
+            "text": "Hiện tượng quên"
+          },
+          {
+            "color": "#F9F2E8",
+            "icon": "🧹",
+            "image_src": "images/icon_workflow.svg",
+            "index_label": "03",
+            "subtext": "Luôn dọn gọn lịch sử chat và chỉ nạp dữ liệu cần thiết",
+            "text": "Lưu ý làm Agent"
+          }
+        ],
+        "list_title": "CONTEXT WINDOW (BỘ NHỚ NGẮN HẠN)"
+      },
+      "voiceover": "Thứ hai là Cửa sổ ngữ cảnh, hay con-tếch uyn-đâu. Đây là bộ nhớ ngắn hạn tối đa mà mô hình xử lý được trong một lượt chạy, tính bằng tổng tô-kần của cả đầu vào lẫn đầu ra. Nếu hội thoại quá dài vượt ngưỡng này, ây-ai sẽ quên phần đầu — đó là lý do khi làm ây-giần, bạn phải quản lý lịch sử và dữ liệu nạp vào thật gọn gàng.",
+      "duration_sec": 12.792
+    },
+    {
+      "duration_in_frames": 438,
+      "kicker": "03 / CẤU TRÚC HỘI THOẠI",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Phân vai Roles & Special Tokens",
+      "order": 4,
+      "scene_id": "chat_templates",
+      "section_label": "Chat Templates",
+      "sfx": "typing",
+      "template": "prompt_terminal",
+      "visual_data": {
+        "blocks": [
+          {
+            "color": "#CFE3B2",
+            "tag": "SYSTEM",
+            "text": "Chỉ thị nền tảng: Quy định vai trò, quy tắc & giới hạn của AI"
+          },
+          {
+            "color": "#F6D6B8",
+            "tag": "USER",
+            "text": "Câu hỏi, dữ liệu hoặc yêu cầu thực tế từ người dùng"
+          },
+          {
+            "color": "#CFE3B2",
+            "tag": "ASSISTANT",
+            "text": "Phản hồi được mô hình sinh ra dựa trên ngữ cảnh phía trên"
+          },
+          {
+            "color": "#D0683A",
+            "tag": "TOKENS",
+            "text": "<|im_start|> ... <|im_end|> giúp tách rạch ròi từng vai"
+          }
+        ],
+        "window_title": "CHAT_TEMPLATE // SPECIAL_TOKENS"
+      },
+      "voiceover": "Thứ ba là Cấu trúc hội thoại và chát tem-plết. Thay vì nhận văn bản thô, eo-eo-em giao tiếp theo từng vai rõ ràng: xít-tầm quy định luật chơi và giới hạn, diu-dơ là yêu cầu của bạn, và ờ-xít-tần là câu trả lời của ây-ai. Các ký hiệu đặc biệt gọi là xờ-pe-sồ tô-kần sẽ đánh dấu điểm đầu cuối mỗi lượt nói để ây-ai không bị nhầm lẫn giữa lệnh hệ thống và dữ liệu người dùng.",
+      "duration_sec": 14.266
+    },
+    {
+      "duration_in_frames": 416,
+      "kicker": "04 / THAM SỐ SINH CHỮ",
+      "on_screen_text": "Temperature & Max Tokens",
+      "order": 5,
+      "scene_id": "inference_params",
+      "section_label": "Inference Parameters",
+      "sfx": "whoosh",
+      "template": "comparison_split",
+      "visual_data": {
+        "left": {
+          "image_src": "images/icon_code.svg",
+          "label": "Temp Thấp (0 – 0.2)",
+          "specs": [
+            {
+              "key": "Độ ổn định",
+              "value": "Đầu ra nhất quán, chính xác"
+            },
+            {
+              "key": "Độ tin cậy",
+              "value": "Ít bịa đặt thông tin"
+            },
+            {
+              "key": "Ứng dụng",
+              "value": "Chuẩn cho Code & AI Agent"
+            }
+          ]
+        },
+        "right": {
+          "image_src": "images/icon_ai.svg",
+          "label": "Temp Cao (0.7 – 1.0)",
+          "specs": [
+            {
+              "key": "Độ biến hoá",
+              "value": "Tăng độ ngẫu nhiên, sáng tạo"
+            },
+            {
+              "key": "Ứng dụng",
+              "value": "Phù hợp viết content, ý tưởng"
+            },
+            {
+              "key": "Kiểm soát",
+              "value": "Kèm Max Tokens giới hạn độ dài"
+            }
+          ]
+        },
+        "winner": "left"
+      },
+      "voiceover": "Thứ tư là các tham số sinh văn bản. Quan trọng nhất là tem-pơ-rơ-chơ để chỉnh độ ngẫu nhiên: mức thấp từ 0 đến 0 phẩy 2 giúp câu trả lời chính xác, nhất quán — cực kỳ cần khi lập trình ây-giần; còn mức cao từ 0 phẩy 7 đến 1 phẩy 0 sẽ tăng sự sáng tạo. Bên cạnh đó, mắc tô-kần giúp bạn khóa giới hạn độ dài tối đa của mỗi lần phản hồi.",
+      "duration_sec": 13.512
+    },
+    {
+      "duration_in_frames": 376,
+      "kicker": "05 / GỌI CÔNG CỤ",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Cầu nối biến LLM thành AI Agent",
+      "order": 6,
+      "scene_id": "function_calling",
+      "section_label": "Function Calling",
+      "sfx": "success",
+      "template": "step_flow",
+      "visual_data": {
+        "steps": [
+          {
+            "desc": "LLM hiểu rằng cần lấy dữ liệu hoặc thao tác ở hệ thống bên ngoài",
+            "step": "01",
+            "title": "Nhận diện nhu cầu"
+          },
+          {
+            "desc": "Trả về tên hàm (function) và tham số chuẩn thay vì văn xuôi",
+            "step": "02",
+            "title": "Xuất cấu trúc JSON"
+          },
+          {
+            "desc": "Hệ thống chạy tool và trả kết quả — nền tảng cốt lõi của AI Agent",
+            "step": "03",
+            "title": "Thực thi hành động"
+          }
+        ],
+        "title": "FUNCTION CALLING → AI AGENT"
+      },
+      "voiceover": "Cuối cùng là phăng-sần co-ling, hay tun diu. Thay vì chỉ trả lời bằng văn xuôi, mô hình sẽ tự nhận biết khi nào cần dữ liệu bên ngoài và xuất ra một chuỗi giây-xần có cấu trúc chứa tên hàm cùng tham số cần chạy. Đây chính là cầu nối biến một eo-eo-em chỉ biết nói chuyện thành một ây-ai ây-giần có khả năng hành động thực sự.",
+      "duration_sec": 12.194
+    },
+    {
+      "duration_in_frames": 264,
+      "kicker": "KẾT THÚC TẬP 01",
+      "media_src": "images/badge_trophy.svg",
+      "on_screen_text": "Lưu lại để học tiếp Tập 2 nhé!",
+      "order": 7,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "sfx": "chime",
+      "template": "outro_cta",
+      "visual_data": {
+        "cta_subtext": "Comment bên dưới 👇",
+        "cta_text": "Bạn muốn Tập 2 giải thích về RAG hay AI Agent?",
+        "episode_label": "HỌC AI EP.01 • NEURAL SIGNAL",
+        "show_logo": true
+      },
+      "voiceover": "Nắm vững 5 khái niệm này là bạn đã đi qua nền móng quan trọng nhất của ây-ai hiện đại. Lưu lại vi-đê-ô và pho-lâu niu-rồ xích-nồ để đón xem Tập 2 của xê-ri Học ây-ai nhé!",
+      "duration_sec": 7.792
+    }
+  ],
+  "style": {
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "background": "#F4EBE0",
+    "bg_preset": "aurora_mesh",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "ink": "#1D1B18",
+    "mode": "light",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "surface_effect": "glass"
+  },
+  "subtitle": "Series Học Tập AI • Tập 01",
+  "subtitles": {
+    "enabled": false,
+    "safe_bottom_px": 400,
+    "style": "word_highlight"
+  },
+  "template_version": "1.0",
+  "title": "Học AI Tập 1: Bản chất LLM hoạt động như thế nào?",
+  "topic": "AI Fundamentals • LLM",
+  "vfx": {
+    "color": "#D0683A",
+    "intensity": 0.4,
+    "preset": "bokeh_glow",
+    "sakura": {
+      "color": "#FFB7C5",
+      "enabled": false,
+      "intensity": 0.35
+    }
+  },
+  "video": {
+    "fps": 30,
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080
+  }
+}

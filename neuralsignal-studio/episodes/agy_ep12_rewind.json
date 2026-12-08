@@ -1,0 +1,224 @@
+{
+  "id": "agy_ep12_rewind",
+  "title": "Antigravity Tập 12: Lệnh /rewind — Quay lui ngay khi Agent sửa hỏng",
+  "subtitle": "Series Antigravity • Tập 12",
+  "channel": "Neural Signal",
+  "episode_number": 12,
+  "topic": "Antigravity • /rewind",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 45.173
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 12",
+      "template": "hook_title",
+      "sfx": "glitch",
+      "duration_in_frames": 230,
+      "on_screen_text": "AGENT ĐẬP HỎNG CODE? ĐỪNG VÁ ĐÈ — HÃY /REWIND!",
+      "voiceover": "Ây-giần vừa sửa một phát làm sập luôn giao diện đang chạy ngon? Đừng hoảng rồi gõ chát bắt nó sửa đè lên vì càng vá càng nát! Hãy dùng ngay nút quay ngược thời gian xờ-lát ri-oai!",
+      "visual_data": {
+        "title": "LỆNH /REWIND:\nQUAY NGƯỢC CHECKPOINT",
+        "highlight_words": [
+          "/REWIND",
+          "CHECKPOINT"
+        ]
+      },
+      "media_src": "images/badge_warning.svg",
+      "duration_sec": 7.442
+    },
+    {
+      "scene_id": "why_not_fix_forward",
+      "section_label": "Vá đè vs Quay lui",
+      "kicker": "01 / VÌ SAO SỬA ĐÈ LÊN LẠI CÀNG RỐI?",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Cố bắt AI tự sửa hậu quả vs Quay về mốc sạch rồi viết lại lệnh",
+      "voiceover": "Khi sửa hỏng, ngữ cảnh chát đã bị ô nhiễm bởi hàng loạt đoạn cốt lỗi vừa sinh ra. Nếu bạn cứ bắt ây-giần tự dọn đống hỗn độn đó, nó rất dễ sinh thêm hàm chắp vá và đốt thêm rất nhiều tô-kần vô ích.",
+      "visual_data": {
+        "left": {
+          "title": "Cố chat bảo sửa đè",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Code rác vẫn kẹt lại trong lịch sử chat",
+            "AI vá chỗ này dễ làm lủng chỗ khác",
+            "Tốn gấp đôi quota dọn dẹp lỗi"
+          ]
+        },
+        "right": {
+          "title": "Dùng /rewind ngay",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Khôi phục nguyên vẹn cả file & Context",
+            "Xóa sạch dấu vết lượt sửa hỏng",
+            "Chỉnh lại prompt chuẩn chạy 1 phát ăn"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 8.349,
+      "duration_in_frames": 260
+    },
+    {
+      "order": 3,
+      "scene_id": "rewind_flow",
+      "section_label": "Quy trình /rewind",
+      "kicker": "01 / 3 BƯỚC CỨU DỰ ÁN",
+      "template": "step_flow",
+      "sfx": "pop",
+      "duration_in_frames": 239,
+      "on_screen_text": "Gọi /rewind → Chọn mốc an toàn → Viết lại lệnh rõ hơn",
+      "voiceover": "Gõ xờ-lát ri-oai hoặc ăn-đu để chọn đúng mốc trước khi ây-giần sửa sai. Toàn bộ file cốt và ngữ cảnh sẽ quay về nguyên vẹn, sau đó bạn chỉ cần viết lại câu lệnh rõ ràng hơn là xong.",
+      "visual_data": {
+        "title": "CÁCH XỬ LÝ KHI AGENT SỬA HỎNG",
+        "steps": [
+          {
+            "step": "01",
+            "title": "Dừng ngay việc sửa đè",
+            "desc": "Không tiếp tục chat sửa lỗi nối tiếp làm loãng ngữ cảnh"
+          },
+          {
+            "step": "02",
+            "title": "Chạy /rewind (hoặc /undo)",
+            "desc": "Khôi phục toàn bộ file về đúng Checkpoint an toàn trước đó"
+          },
+          {
+            "step": "03",
+            "title": "Chỉnh lại Prompt rõ hơn",
+            "desc": "Bổ sung ràng buộc cụ thể rồi cho Agent chạy lại từ mốc sạch"
+          }
+        ]
+      },
+      "media_src": "images/icon_code.svg",
+      "duration_sec": 7.618
+    },
+    {
+      "scene_id": "rewind_diagram",
+      "section_label": "Cơ chế Snapshot",
+      "kicker": "03 / CƠ CHẾ SNAPSHOT CỦA /REWIND",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_database.svg",
+      "on_screen_text": "Lưu điểm chốt trước mỗi lần sửa → Hoàn tác cả Code lẫn Trí nhớ",
+      "voiceover": "An-ti-gờ-ra-vi-ti tự động chụp ảnh trạng thái trước mỗi lượt bạn gửi lệnh. Nhờ vậy khi gọi xờ-lát ri-oai, cả tệp trên ổ cứng lẫn trí nhớ bên trong cuộc hội thoại đều lùi chính xác về điểm an toàn đó.",
+      "visual_data": {
+        "title": "VÒNG QUAY LUI AN TOÀN /REWIND",
+        "layout": "loop_cycle",
+        "loop_label": "↺ LÙI 1 BƯỚC ĐỂ TIẾN CHẮC 10 BƯỚC",
+        "nodes": [
+          {
+            "tag": "01 SNAPSHOT",
+            "title": "Điểm chụp tự động trước mỗi lượt",
+            "desc": "Lưu đồng thời nội dung file code và lịch sử hội thoại"
+          },
+          {
+            "tag": "02 /REWIND",
+            "title": "Chọn mốc sạch ngay trước khi gãy",
+            "desc": "Hoàn tác sạch mọi thay đổi lỗi trong tích tắc"
+          },
+          {
+            "tag": "03 REPROMPT",
+            "title": "Bổ sung ràng buộc & Chạy lại",
+            "desc": "Lần này AI đi đúng hướng ngay từ đầu"
+          }
+        ]
+      },
+      "order": 4,
+      "duration_sec": 7.961,
+      "duration_in_frames": 248
+    },
+    {
+      "scene_id": "rewind_tips",
+      "section_label": "Mẹo thực chiến",
+      "kicker": "04 / 3 QUY TẮC QUAY LUI THÔNG MINH",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "media_src": "images/badge_check.svg",
+      "on_screen_text": "Biết dừng đúng lúc mới là kỹ năng dùng Agent giỏi",
+      "voiceover": "Kinh nghiệm xương máu là: hễ thấy ây-giần sửa sai hướng quá 2 lượt liên tiếp, đừng tiếc công mà hãy bấm xờ-lát ri-oai ngay, bổ sung thêm file tham chiếu rồi chạy lại từ mốc sạch.",
+      "visual_data": {
+        "title": "MẸO DÙNG /REWIND KHÔNG TỐN CÔNG",
+        "items": [
+          "Quy tắc 2 lượt: Thấy sửa lạc hướng quá 2 lần → /rewind ngay lập tức",
+          "Sửa lại Prompt gốc: Thêm tên file cụ thể hoặc chỉ dẫn @ để AI không lặp sai",
+          "Kết hợp Git: Những mốc lớn xong hẳn vẫn nên git commit khóa cứng"
+        ]
+      },
+      "order": 5,
+      "duration_sec": 6.511,
+      "duration_in_frames": 206
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 12",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 252,
+      "on_screen_text": "Tập 13: Lệnh /context — Soi dung lượng bộ nhớ & Token",
+      "voiceover": "Quay lui về mốc sạch luôn nhanh và đỡ tốn tô-kần hơn cố vá lỗi chồng lỗi. Đón xem Tập 13 về lệnh xờ-lát con-tếch để soi xem thứ gì đang ngốn bộ nhớ của bạn nhé!",
+      "visual_data": {
+        "cta_text": "Bạn từng phải quay lui code bao nhiêu lần trong 1 ngày?",
+        "episode_label": "ANTIGRAVITY EP.12 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 7.292
+    }
+  ]
+}

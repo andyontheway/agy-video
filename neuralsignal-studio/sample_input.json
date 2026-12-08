@@ -1,0 +1,189 @@
+{
+  "id": "ep04_mac_mini_vs_pc",
+  "episode_number": 4,
+  "channel": "Neural Signal",
+  "title": "Tại sao thời điểm này nên mua Mac mini thay vì tự build PC?",
+  "subtitle": "Mac mini M4 vs Custom PC Build — AI & Creative Workflow",
+  "topic": "AI Hardware & Tech Buying Guide",
+  "template_version": "1.0",
+
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "transition_frames": 10
+  },
+
+  "style": {
+    "mode": "light",
+    "background": "#F4EBE0",
+    "surface": "#F9F2E8",
+    "surface_alt": "#F6EFE4",
+    "accent": "#D0683A",
+    "accent_soft": "#CFE3B2",
+    "ink": "#1D1B18",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono"
+  },
+
+  "audio": {
+    "voiceover_src": "audio/voiceover.mp3",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.12,
+    "bgm_volume_idle": 0.24
+  },
+
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+
+  "vfx": {
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.3,
+      "color": "#FFB7C5"
+    }
+  },
+
+  "branding": {
+    "logo_src": "media/ep04/logo.jpg",
+    "banner_src": "media/ep04/banner.jpg",
+    "channel_label": "Neural Signal"
+  },
+
+  "social": {
+    "hashtags": ["#NeuralSignal", "#MacMini", "#BuildPC", "#AI", "#CongNghe", "#M4"],
+    "pinned_comment": "Bạn đang dùng Mac hay PC? Nhu cầu chính là gì — code, dựng video hay chạy AI local? Comment bên dưới!",
+    "hook_text": "Tầm giá 15 triệu lúc này, tự build PC rất khó thắng nổi Mac mini.",
+    "alternative_hooks": [
+      "Trước khi xuống tiền build thùng PC to đùng, hãy xem chiếc hộp nhỏ này.",
+      "Tại sao dân công nghệ và AI đang chuyển sang mua Mac mini thay vì build PC?"
+    ]
+  },
+
+  "scenes": [
+    {
+      "scene_id": "hook",
+      "order": 1,
+      "template": "hook_title",
+      "section_label": "Hook",
+      "kicker": "SO SÁNH TẦM GIÁ 15 TRIỆU",
+      "voiceover": "Tầm giá 15 triệu lúc này, tự build một bộ PC mới... rất khó thắng nổi một chiếc Mac mini.",
+      "on_screen_text": "15 TRIỆU: MAC MINI vs. BUILD PC",
+      "sfx": "whoosh",
+      "visual_data": {
+        "title": "15 TRIỆU:\nMAC MINI vs. BUILD PC",
+        "highlight_words": ["MAC MINI", "BUILD PC", "15 TRIỆU"]
+      }
+    },
+    {
+      "scene_id": "reason_1_vram_cost",
+      "order": 2,
+      "template": "bar_chart",
+      "section_label": "Lý do 1: Giá & Bộ nhớ thời AI",
+      "kicker": "01 / CHI PHÍ LINH KIỆN",
+      "voiceover": "Ngày xưa, build PC luôn rẻ và mạnh hơn. Nhưng trong thời đại AI, cuộc chơi đã đổi. Để chạy AI ngay trên máy hay dựng video mượt, bạn cần bộ nhớ GPU cực lớn — mà riêng một chiếc card đồ họa có nhiều VRAM bây giờ đã đắt ngang cả bộ máy.",
+      "on_screen_text": "Card đồ họa nhiều VRAM = Quá đắt",
+      "sfx": "tick",
+      "visual_data": {
+        "chart_title": "Chi phí Build PC vs. Mac mini (~15 triệu VNĐ)",
+        "max_value": 35,
+        "bars": [
+          { "label": "CPU", "value": 4.5, "unit": "tr", "color": "#CFE3B2" },
+          { "label": "Mainboard", "value": 3.0, "unit": "tr", "color": "#CFE3B2" },
+          { "label": "RAM 32GB", "value": 2.5, "unit": "tr", "color": "#CFE3B2" },
+          { "label": "GPU (VRAM)", "value": 18.0, "unit": "tr", "color": "#D0683A", "note": "RTX 4070 Ti 16GB VRAM" },
+          { "label": "Case+PSU+SSD", "value": 4.0, "unit": "tr", "color": "#E7DDF5" },
+          { "label": "Mac mini M4", "value": 15.0, "unit": "tr", "color": "#1D1B18", "note": "16GB Unified / 256GB SSD" }
+        ]
+      }
+    },
+    {
+      "scene_id": "reason_2_architecture",
+      "order": 3,
+      "template": "bullet_list",
+      "section_label": "Lý do 2: Kiến trúc & Điện năng",
+      "kicker": "02 / KIẾN TRÚC HỢP NHẤT",
+      "voiceover": "Trong khi đó, Mac mini dùng bộ nhớ hợp nhất — CPU và GPU dùng chung thẳng một bể RAM tốc độ cao, nên chạy các mô hình AI nhỏ hay dựng phim cực kỳ tối ưu. Chưa kể: nó nhỏ bằng bàn tay, gần như không tiếng ồn và ăn điện chỉ bằng một phần nhỏ so với PC. Bạn có thể bật 24/7 làm máy chủ AI tại nhà mà không lo tiền điện.",
+      "on_screen_text": "• Bộ nhớ hợp nhất\n• Siêu êm, nhỏ gọn\n• Tiết kiệm điện 24/7",
+      "sfx": "tick",
+      "visual_data": {
+        "list_title": "Lợi thế kiến trúc Mac mini",
+        "items": [
+          {
+            "index_label": "01",
+            "text": "Unified Memory",
+            "subtext": "CPU + GPU dùng chung bể RAM tốc độ cao — tối ưu cho AI inference & video editing",
+            "icon": "🧠",
+            "color": "#CFE3B2"
+          },
+          {
+            "index_label": "02",
+            "text": "Silent & Compact",
+            "subtext": "Nhỏ bằng bàn tay, gần như không tiếng ồn — đặt bàn làm việc thoải mái",
+            "icon": "🤫",
+            "color": "#FCDBBD"
+          },
+          {
+            "index_label": "03",
+            "text": "Power Draw: ~15W idle",
+            "subtext": "Bật 24/7 làm server AI tại nhà — tiền điện gần như không đáng kể so với PC Tower ~150W",
+            "icon": "⚡",
+            "color": "#E7DDF5"
+          }
+        ]
+      }
+    },
+    {
+      "scene_id": "fair_view",
+      "order": 4,
+      "template": "comparison_split",
+      "section_label": "Góc nhìn công bằng",
+      "kicker": "03 / ĐÁNH GIÁ KHÁCH QUAN",
+      "voiceover": "Tất nhiên, Mac mini không dành cho tất cả. Nếu bạn ưu tiên chơi game nặng, cần nâng cấp linh kiện liên tục hay cày đồ họa 3D chuyên sâu dùng nhân CUDA — build PC vẫn là chân ái. Nhưng nếu bạn làm việc, code, dựng video và vọc AI hằng ngày, Mac mini đang quá hời.",
+      "on_screen_text": "Chơi game / 3D nặng → Build PC\nLàm việc / Code / AI → Mac mini",
+      "sfx": "tick",
+      "visual_data": {
+        "left": {
+          "label": "BUILD PC",
+          "specs": [
+            { "key": "Gaming AAA", "value": "✓ Tối ưu" },
+            { "key": "Nâng cấp linh kiện", "value": "✓ Linh hoạt" },
+            { "key": "3D / CUDA", "value": "✓ Bắt buộc" },
+            { "key": "Giá tổng", "value": "~25-35 triệu" }
+          ]
+        },
+        "right": {
+          "label": "MAC MINI",
+          "specs": [
+            { "key": "Work / Code", "value": "✓ Xuất sắc" },
+            { "key": "Video Editing", "value": "✓ ProRes HW" },
+            { "key": "Local AI 24/7", "value": "✓ 15W idle" },
+            { "key": "Giá tổng", "value": "~15 triệu" }
+          ]
+        },
+        "winner": "none"
+      }
+    },
+    {
+      "scene_id": "outro",
+      "order": 5,
+      "template": "outro_cta",
+      "section_label": "Kết luận & CTA",
+      "kicker": "KẾT LUẬN",
+      "voiceover": "Nếu bạn đang phân vân, hãy tự hỏi: mình mua máy để làm gì? Game nặng thì build PC. Còn làm việc, sáng tạo, chạy AI — Mac mini tầm giá 15 triệu đang rất khó bị đánh bại. Theo dõi Neural Signal để xem thêm những so sánh công nghệ khách quan nhé!",
+      "on_screen_text": "Bạn chọn MAC MINI hay BUILD PC? 👇",
+      "sfx": "chime",
+      "visual_data": {
+        "cta_text": "Bạn chọn MAC MINI\nhay BUILD PC?",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true,
+        "episode_label": "EP.04 • NEURAL SIGNAL"
+      }
+    }
+  ]
+}

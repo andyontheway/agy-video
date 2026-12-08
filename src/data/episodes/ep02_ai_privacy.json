@@ -1,0 +1,143 @@
+{
+  "id": "ep02",
+  "episodeNumber": 2,
+  "channel": "Neural Signal",
+  "title": "Đoạn chat của bạn có đang dạy AI khôn hơn?",
+  "subtitle": "Bảo mật dữ liệu & Quyền riêng tư AI",
+  "topic": "AI Privacy & Security",
+  "location": "Neural Signal • EP.02",
+  "aspectRatio": "9:16",
+  "template": "CyberExplainer",
+  "fps": 30,
+  "transitionFrames": 10,
+  "showSubtitles": false,
+  "subtitlesSafeBottom": 390,
+  "cyberTheme": true,
+  "voiceRate": "+60%",
+  "playbackSpeed": 1.6,
+  "accentColor": "#00F0FF",
+  "theme": {
+    "mode": "dark",
+    "background": "#050811",
+    "surface": "#0F172A",
+    "surfaceAlt": "#070B12",
+    "accent": "#00F0FF",
+    "accentSoft": "#FF0055",
+    "ink": "#F8FAFC"
+  },
+  "brandLogo": "media/ep02/logo.jpg",
+  "brandBanner": "media/ep02/banner.jpg",
+  "socialMetadata": {
+    "hashtags": [
+      "#NeuralSignal",
+      "#AIPrivacy",
+      "#CyberSecurity",
+      "#BaoMatAI",
+      "#TechNoir"
+    ],
+    "pinnedComment": "Bạn đã tắt mục 'Cải thiện mô hình' trong app AI của mình chưa?"
+  },
+  "audio": {
+    "bgmSrc": "audio/music/ambient_pad.wav",
+    "bgmVolumeDuringVo": 0.12,
+    "bgmVolumeIdle": 0.24,
+    "sfx": {
+      "whoosh": "audio/sfx/whoosh.wav",
+      "tick": "audio/sfx/tick.wav",
+      "chime": "audio/sfx/chime.wav"
+    }
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "order": 1,
+      "section": "Hook",
+      "kicker": "01 / HOOK",
+      "headline": "Mọi dữ liệu bạn gửi đều có thể dạy AI khôn hơn",
+      "onScreenText": "ĐOẠN CHAT CỦA BẠN = DỮ LIỆU DẠY AI?",
+      "voiceover": "Mọi thứ bạn từng tâm sự, hay tài liệu bạn gửi cho AI... có thể đang được dùng để dạy nó khôn hơn?",
+      "narration": "Mọi thứ bạn từng tâm sự, hay tài liệu bạn gửi cho AI... có thể đang được dùng để dạy nó khôn hơn?",
+      "visualComponent": "ChatToBrainFlow",
+      "visualDescription": "Terminal chat tối giản tan thành hạt dữ liệu cyan chảy vào bộ não AI hologram.",
+      "audioSrc": "audio/vo/ep02/scene_1.mp3",
+      "audioDurationSec": 4.032,
+      "durationInFrames": 131,
+      "media": {
+        "type": "video",
+        "src": "media/ep02/scene1_cyber_brain.mp4"
+      },
+      "sfxCue": "whoosh"
+    },
+    {
+      "id": "2",
+      "order": 2,
+      "section": "Tin mới & Thực tế",
+      "kicker": "02 / THỰC TẾ",
+      "headline": "Tùy chọn tắt huấn luyện AI bỗng dưng biến mất",
+      "onScreenText": "Nút tắt chia sẻ dữ liệu biến mất?",
+      "voiceover": "Gần đây, cộng đồng công nghệ đang xôn xao khi nhiều người dùng phát hiện nút tắt chế độ 'Dùng dữ liệu để huấn luyện AI' bỗng nhiên biến mất trên giao diện cài đặt của một nền tảng AI lớn.",
+      "narration": "Gần đây, cộng đồng công nghệ đang xôn xao khi nhiều người dùng phát hiện nút tắt chế độ 'Dùng dữ liệu để huấn luyện AI' bỗng nhiên biến mất trên giao diện cài đặt của một nền tảng AI lớn.",
+      "visualComponent": "MissingToggleUI",
+      "visualDescription": "Security HUD Settings UI; con trỏ quét tới 'Cải thiện mô hình AI', nút gạt chớp đỏ #FF0055, glitch và biến mất hiện [MISSING_OPTION].",
+      "audioSrc": "audio/vo/ep02/scene_2.mp3",
+      "audioDurationSec": 6.24,
+      "durationInFrames": 198,
+      "media": null,
+      "sfxCue": "tick"
+    },
+    {
+      "id": "3",
+      "order": 3,
+      "section": "Giải thích dễ hiểu",
+      "kicker": "03 / CƠ CHẾ DỮ LIỆU",
+      "headline": "Dữ liệu nhạy cảm có nguy cơ nằm lại trên máy chủ",
+      "onScreenText": "Mặc định: AI có thể học từ chat của bạn",
+      "voiceover": "Thực tế là hầu hết các ứng dụng AI miễn phí hiện nay đều có chế độ mặc định: cho phép hệ thống học lại từ chính những cuộc trò chuyện của bạn. Nghĩa là nếu bạn dán thẳng mật khẩu, số tài khoản, hay bí mật công ty vào khung chat... dữ liệu đó có nguy cơ nằm lại trên máy chủ và được dùng để huấn luyện các phiên bản sau.",
+      "narration": "Thực tế là hầu hết các ứng dụng AI miễn phí hiện nay đều có chế độ mặc định: cho phép hệ thống học lại từ chính những cuộc trò chuyện của bạn. Nghĩa là nếu bạn dán thẳng mật khẩu, số tài khoản, hay bí mật công ty vào khung chat... dữ liệu đó có nguy cơ nằm lại trên máy chủ và được dùng để huấn luyện các phiên bản sau.",
+      "visualComponent": "DataToServerStream",
+      "visualDescription": "Bản đồ mạch node số; gói tin đỏ KEY, CONTRACT, BANK_ID chạy dọc mạch PCB từ smartphone lên lõi AI Server.",
+      "audioSrc": "audio/vo/ep02/scene_3.mp3",
+      "audioDurationSec": 11.04,
+      "durationInFrames": 342,
+      "media": {
+        "type": "video",
+        "src": "media/ep02/scene3_server_core.mp4"
+      },
+      "sfxCue": "tick"
+    },
+    {
+      "id": "4",
+      "order": 4,
+      "section": "Cách tự bảo vệ",
+      "kicker": "04 / TỰ BẢO VỆ",
+      "headline": "2 bước khóa thông tin nhạy cảm trước khi bấm gửi",
+      "onScreenText": "1. Tắt 'Cải thiện mô hình'\n2. Xóa thông tin nhạy cảm",
+      "voiceover": "Vậy cần làm gì ngay bây giờ? Thứ nhất, vào ngay phần Cài đặt → Kiểm soát dữ liệu trên app AI bạn hay dùng để tắt mục 'Cải thiện mô hình'. Thứ hai, tập thói quen xóa tên riêng, số điện thoại và thông tin nhạy cảm trước khi bấm gửi.",
+      "narration": "Vậy cần làm gì ngay bây giờ? Thứ nhất, vào ngay phần Cài đặt → Kiểm soát dữ liệu trên app AI bạn hay dùng để tắt mục 'Cải thiện mô hình'. Thứ hai, tập thói quen xóa tên riêng, số điện thoại và thông tin nhạy cảm trước khi bấm gửi.",
+      "visualComponent": "PrivacyChecklistAndRedact",
+      "visualDescription": "Checklist terminal 2 bước ở trên và khung prompt mẫu bị laser cyan quét bôi đen [REDACTED] tên riêng & SĐT.",
+      "audioSrc": "audio/vo/ep02/scene_4.mp3",
+      "audioDurationSec": 9.144,
+      "durationInFrames": 285,
+      "media": null,
+      "sfxCue": "tick"
+    },
+    {
+      "id": "5",
+      "order": 5,
+      "section": "Outro_CTA",
+      "kicker": "05 / LÁ CHẮN BẢO MẬT",
+      "headline": "Theo dõi Neural Signal để dùng AI an toàn mỗi ngày",
+      "onScreenText": "Tắt ngay để bảo vệ dữ liệu 🔒",
+      "voiceover": "Chỉ một thao tác gạt tắt đơn giản là bạn đã dựng lên lá chắn bảo vệ thông tin cá nhân. Lưu lại ngay và theo dõi Neural Signal để dùng AI an toàn hơn mỗi ngày!",
+      "narration": "Chỉ một thao tác gạt tắt đơn giản là bạn đã dựng lên lá chắn bảo vệ thông tin cá nhân. Lưu lại ngay và theo dõi Neural Signal để dùng AI an toàn hơn mỗi ngày!",
+      "visualComponent": "ToggleOffAndLogoOutro",
+      "visualDescription": "Nút gạt trượt sang OFF, khiên/ổ khóa hologram cyan khóa chặt kèm sóng radar, kết thúc bằng logo & banner Neural Signal cùng glitch nhẹ ở 2s cuối.",
+      "audioSrc": "audio/vo/ep02/scene_5.mp3",
+      "audioDurationSec": 6.48,
+      "durationInFrames": 205,
+      "media": null,
+      "sfxCue": "chime"
+    }
+  ]
+}

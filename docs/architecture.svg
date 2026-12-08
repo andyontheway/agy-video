@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="videoantigravity-arch-title videoantigravity-arch-desc" id="architecture-root">
+        <title id="videoantigravity-arch-title">VideoAntigravity System Architecture</title>
+        <desc id="videoantigravity-arch-desc">Data and media flow from episode JSON scripts through Python edge-tts audio synthesis and Blender 3D plus FFmpeg rendering into Remotion templates and MP4 deliverables.</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #architecture-root { --color-paper:      #f5f5f5;
+      --color-paper-2:    #ececec;
+      --color-ink:        #2d3142;
+      --color-muted:      #4f5d75;
+      --color-soft:       #5a6580;
+      --color-rule:       rgba(45, 49, 66, 0.12);
+      --color-accent:     #bf4520;
+      --color-link:       #2e5aa8;
+      --font-sans:        'Geist', system-ui, sans-serif;
+      --font-serif:       'Instrument Serif', 'Noto Serif', serif;
+      --font-mono:        'Geist Mono', ui-monospace, monospace; }
+      #architecture-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #architecture-root .subtitle { font-family: var(--font-sans);
+      font-size: 0.95rem;
+      color: var(--color-muted);
+      margin-bottom: 1.75rem; }
+      #architecture-root .diagram-container { width: 100%;
+      overflow-x: auto;
+      margin-bottom: 1.75rem; }
+      @media print {
+#architecture-root .diagram-container { overflow-x: visible; }
+}
+      #architecture-root .summary-grid { display: grid;
+      grid-template-columns: 1.1fr 1fr 0.9fr;
+      gap: 1.25rem;
+      margin-bottom: 1.75rem; }
+      @media (max-width: 860px) {
+#architecture-root .summary-grid { grid-template-columns: 1fr; }
+}
+      #architecture-root .card-header { display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem; }
+      #architecture-root .card-dot { width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0; }
+      #architecture-root .card-dot.coral { background: var(--color-accent); }
+      #architecture-root .card-dot.ink { background: var(--color-ink); }
+      #architecture-root .card-dot.link { background: var(--color-link); }</style>
+          <marker id="architecture-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/>
+          </marker>
+          <marker id="architecture-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#bf4520"/>
+          </marker>
+          <marker id="architecture-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/>
+          </marker>
+        </defs>
+
+        <!-- Clean Paper Background -->
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <!-- ZONES (drawn before arrows and nodes) -->
+        <!-- Zone 1: Local Data & Asset Pipeline -->
+        <rect x="40" y="52" width="356" height="572" rx="8" fill="#2d3142" stroke="#2d3142" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.12"/>
+        <rect x="52" y="56" width="164" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="134" y="65" fill="#5a6580" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.14em">DATA &amp; LOCAL PIPELINE</text>
+
+        <!-- Zone 2: Remotion Studio Engine -->
+        <rect x="444" y="52" width="448" height="572" rx="8" fill="#2d3142" stroke="#2d3142" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.12"/>
+        <rect x="456" y="56" width="176" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="544" y="65" fill="#5a6580" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.14em">REMOTION STUDIO ENGINE</text>
+
+        <!-- Zone 3: Deliverables -->
+        <rect x="940" y="52" width="300" height="572" rx="8" fill="#2d3142" stroke="#2d3142" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.12"/>
+        <rect x="952" y="56" width="104" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="1004" y="65" fill="#5a6580" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.14em">DELIVERABLES</text>
+
+        <!-- CONNECTORS (drawn before nodes; orthogonal with r=8; opaque masks with 6-10px gap) -->
+
+        <!-- 1. Episode JSON -> Asset Sync CLI (vertical) -->
+        <line x1="236" y1="168" x2="236" y2="220" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+        <rect x="244" y="188" width="44" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="266" y="197" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">READS</text>
+
+        <!-- 2. Asset Sync CLI -> Public Assets (left-side channel inside Zone 1) -->
+        <path d="M 116,264 H 64 Q 56,264 56,272 V 544 Q 56,552 64,552 H 116" fill="none" stroke="#bf4520" stroke-width="1.4" marker-end="url(#architecture-arrow-accent)"/>
+        <rect x="64" y="332" width="48" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="88" y="341" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">VO + SFX</text>
+
+        <!-- 3. Blender + FFmpeg -> Public Assets (vertical) -->
+        <line x1="236" y1="452" x2="236" y2="512" stroke="#2e5aa8" stroke-width="1.2" marker-end="url(#architecture-arrow-link)"/>
+        <rect x="244" y="476" width="52" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="270" y="485" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">3D MP4</text>
+
+        <!-- 4. Episode JSON -> Composition Router (horizontal focal path) -->
+        <line x1="356" y1="128" x2="484" y2="128" stroke="#bf4520" stroke-width="1.4" marker-end="url(#architecture-arrow-accent)"/>
+        <rect x="396" y="108" width="48" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="420" y="117" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">PROPS</text>
+
+        <!-- 5. Public Assets -> Visual & Audio Mix (orthogonal elbow across open gutter) -->
+        <path d="M 356,552 H 412 Q 420,552 420,544 V 448 Q 420,440 428,440 H 484" fill="none" stroke="#2e5aa8" stroke-width="1.2" marker-end="url(#architecture-arrow-link)"/>
+        <rect x="372" y="488" width="40" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="392" y="497" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">MEDIA</text>
+
+        <!-- 6. Composition Router -> Template Library (vertical) -->
+        <line x1="668" y1="168" x2="668" y2="220" stroke="#bf4520" stroke-width="1.4" marker-end="url(#architecture-arrow-accent)"/>
+        <rect x="676" y="188" width="52" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="702" y="197" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">ROUTES</text>
+
+        <!-- 7. Template Library -> Visual & Audio Mix (vertical) -->
+        <line x1="668" y1="312" x2="668" y2="392" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+        <rect x="676" y="346" width="60" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="706" y="355" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">COMPOSES</text>
+
+        <!-- 8. Template Library -> Studio & MP4 Out (horizontal focal path) -->
+        <line x1="852" y1="264" x2="972" y2="264" stroke="#bf4520" stroke-width="1.4" marker-end="url(#architecture-arrow-accent)"/>
+        <rect x="888" y="244" width="52" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="914" y="253" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">FRAMES</text>
+
+        <!-- 9. Visual & Audio Mix -> Studio & MP4 Out (single-bend L-path into bottom edge) -->
+        <path d="M 852,440 H 1084 Q 1092,440 1092,432 V 324" fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#architecture-arrow)"/>
+        <rect x="944" y="420" width="64" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="976" y="429" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">MIX AUDIO</text>
+
+        <!-- NODES (8 total <= 9 budget; max 2 coral focal; all on 4px grid) -->
+
+        <!-- Node 1: Episode JSON (input) -->
+        <rect x="116" y="88" width="240" height="80" rx="6" fill="#f5f5f5"/>
+        <rect x="116" y="88" width="240" height="80" rx="6" fill="#4f5d75" stroke="#5a6580" stroke-width="1" fill-opacity="0.10"/>
+        <rect x="124" y="96" width="44" height="12" rx="2" fill="none" stroke="#5a6580" stroke-width="0.8" stroke-opacity="0.45"/>
+        <text x="146" y="105" fill="#5a6580" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">INPUT</text>
+        <text x="236" y="128" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Episode JSON Scripts</text>
+        <text x="236" y="148" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">ep01.json · ep02_ai_privacy.json</text>
+
+        <!-- Node 2: Asset Sync CLI (FOCAL #1) -->
+        <rect x="116" y="220" width="240" height="88" rx="6" fill="#f5f5f5"/>
+        <rect x="116" y="220" width="240" height="88" rx="6" fill="#bf4520" stroke="#bf4520" stroke-width="1.2" fill-opacity="0.08"/>
+        <rect x="124" y="228" width="56" height="12" rx="2" fill="none" stroke="#bf4520" stroke-width="0.8" stroke-opacity="0.45"/>
+        <text x="152" y="237" fill="#bf4520" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">SYNC CLI</text>
+        <text x="236" y="264" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Python Audio &amp; Sync</text>
+        <text x="236" y="284" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">generate_assets.py · edge-tts</text>
+
+        <!-- Node 3: Blender + FFmpeg (external / local CLI) -->
+        <rect x="116" y="368" width="240" height="84" rx="6" fill="#f5f5f5"/>
+        <rect x="116" y="368" width="240" height="84" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <rect x="124" y="376" width="60" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.35"/>
+        <text x="154" y="385" fill="#4f5d75" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">3D + FX</text>
+        <text x="236" y="410" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Blender 5.3 &amp; FFmpeg 9.1</text>
+        <text x="236" y="430" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">render_cyber_3d.py · blender_mcp</text>
+
+        <!-- Node 4: Public Assets (store) -->
+        <rect x="116" y="512" width="240" height="80" rx="6" fill="#f5f5f5"/>
+        <rect x="116" y="512" width="240" height="80" rx="6" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+        <rect x="124" y="520" width="44" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8" stroke-opacity="0.45"/>
+        <text x="146" y="529" fill="#4f5d75" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STORE</text>
+        <text x="236" y="552" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Static Media &amp; Audio</text>
+        <text x="236" y="572" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">public/{audio,media}/ep01..ep02</text>
+
+        <!-- Node 5: Composition Router (FOCAL #2) -->
+        <rect x="484" y="88" width="368" height="80" rx="6" fill="#f5f5f5"/>
+        <rect x="484" y="88" width="368" height="80" rx="6" fill="#bf4520" stroke="#bf4520" stroke-width="1.2" fill-opacity="0.08"/>
+        <rect x="492" y="96" width="56" height="12" rx="2" fill="none" stroke="#bf4520" stroke-width="0.8" stroke-opacity="0.45"/>
+        <text x="520" y="105" fill="#bf4520" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">ROUTER</text>
+        <text x="668" y="128" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Root &amp; EpisodeComposition</text>
+        <text x="668" y="148" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">30fps · TransitionSeries · Google Fonts</text>
+
+        <!-- Node 6: Template Library (backend) -->
+        <rect x="484" y="220" width="368" height="92" rx="6" fill="#f5f5f5"/>
+        <rect x="484" y="220" width="368" height="92" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <rect x="492" y="228" width="68" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+        <text x="526" y="237" fill="#2d3142" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">TEMPLATES</text>
+        <text x="668" y="264" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Responsive Scene Templates</text>
+        <text x="668" y="286" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">TechExplainer · CyberExplainer · Nature/City/Travel</text>
+
+        <!-- Node 7: Visual & Audio Mix (backend) -->
+        <rect x="484" y="392" width="368" height="96" rx="6" fill="#f5f5f5"/>
+        <rect x="484" y="392" width="368" height="96" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <rect x="492" y="400" width="76" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+        <text x="530" y="409" fill="#2d3142" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">COMPONENTS</text>
+        <text x="668" y="438" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">10 Animated Diagrams &amp; Audio</text>
+        <text x="668" y="460" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">src/components/{tech,cyber}/ · 0.12x BGM duck</text>
+
+        <!-- Node 8: Studio & MP4 Output (store / deliverable) -->
+        <rect x="972" y="212" width="240" height="112" rx="6" fill="#f5f5f5"/>
+        <rect x="972" y="212" width="240" height="112" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1.2" fill-opacity="0.05"/>
+        <rect x="980" y="220" width="56" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+        <text x="1008" y="229" fill="#2d3142" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OUTPUT</text>
+        <text x="1092" y="264" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Studio Preview &amp; MP4</text>
+        <text x="1092" y="284" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">localhost:3100 · 1080x1920 H.264</text>
+        <text x="1092" y="302" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Ep01 (41.2s) · Ep02 (37.4s)</text>
+
+        <!-- ANNOTATION CALLOUT -->
+        <text x="1092" y="196" fill="#bf4520" font-size="14" font-style="italic" font-family="'Instrument Serif', 'Noto Serif', serif" text-anchor="middle">100% local rendering, zero paid APIs</text>
+
+        <!-- LEGEND STRIP (horizontal strip at bottom inside viewBox) -->
+        <line x1="40" y1="652" x2="1240" y2="652" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.12"/>
+        <text x="40" y="672" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" letter-spacing="0.14em">LEGEND</text>
+
+        <rect x="120" y="662" width="16" height="12" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1.2" fill-opacity="0.08"/>
+        <text x="144" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">FOCAL ORCHESTRATOR</text>
+
+        <rect x="300" y="662" width="16" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="324" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">REACT / REMOTION MODULE</text>
+
+        <rect x="500" y="662" width="16" height="12" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+        <text x="524" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">LOCAL ASSET STORE</text>
+
+        <line x1="680" y1="668" x2="716" y2="668" stroke="#bf4520" stroke-width="1.4" marker-end="url(#architecture-arrow-accent)"/>
+        <text x="724" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">PRIMARY PIPELINE</text>
+
+        <line x1="868" y1="668" x2="904" y2="668" stroke="#2e5aa8" stroke-width="1.2" marker-end="url(#architecture-arrow-link)"/>
+        <text x="912" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">MEDIA / 3D ASSET</text>
+
+        <line x1="1044" y1="668" x2="1080" y2="668" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#architecture-arrow)"/>
+        <text x="1088" y="672" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace">AUDIO MIX / SYNC</text>
+      </svg>

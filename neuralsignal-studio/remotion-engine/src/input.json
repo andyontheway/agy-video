@@ -1,0 +1,216 @@
+{
+  "id": "agy_ep15_rules",
+  "title": "Antigravity Tập 15: Lệnh /rules — Dạy luật 1 lần, Agent nhớ mãi",
+  "subtitle": "Series Antigravity • Tập 15",
+  "channel": "Neural Signal",
+  "episode_number": 15,
+  "topic": "Antigravity • /rules",
+  "template_version": "1.1",
+  "audio": {
+    "voice_id": "vi-VN-NamMinhNeural",
+    "voice_tone": "natural",
+    "voice_rate": "+60%",
+    "playback_speed": 1.6,
+    "voiceover_src": "audio/voiceover.mp3",
+    "bgm_src": "audio/ambient_pad.wav",
+    "bgm_volume_during_vo": 0.11,
+    "bgm_volume_idle": 0.24,
+    "tail_padding_sec": 1.0,
+    "total_duration_sec": 49.892
+  },
+  "video": {
+    "height": 1920,
+    "transition_frames": 10,
+    "width": 1080,
+    "fps": 30
+  },
+  "subtitles": {
+    "enabled": false,
+    "style": "word_highlight",
+    "safe_bottom_px": 400
+  },
+  "style": {
+    "mode": "dark",
+    "background": "#060913",
+    "surface": "#0F1629",
+    "surface_alt": "#17223B",
+    "accent": "#38BDF8",
+    "accent_soft": "#A7F3D0",
+    "ink": "#F8FAFC",
+    "font_heading": "Be Vietnam Pro",
+    "font_mono": "JetBrains Mono",
+    "bg_preset": "orbital_antigravity",
+    "surface_effect": "orbital_hud"
+  },
+  "branding": {
+    "channel_label": "ANTIGRAVITY • ORBITAL LAB",
+    "banner_src": "images/banner.jpg",
+    "logo_src": "images/logo.jpg"
+  },
+  "vfx": {
+    "preset": "antigravity_float",
+    "intensity": 0.42,
+    "color": "#38BDF8",
+    "sakura": {
+      "enabled": false,
+      "intensity": 0.42,
+      "color": "#38BDF8"
+    }
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "scene_id": "hook",
+      "section_label": "Hook",
+      "kicker": "ANTIGRAVITY • TẬP 15",
+      "template": "hook_title",
+      "sfx": "impact",
+      "duration_in_frames": 235,
+      "on_screen_text": "NHẮC MỒM HOÀI KHÔNG NHỚ? KHÓA LUẬT BẰNG /RULES!",
+      "voiceover": "Bực mình vì cứ sang phiên mới là phải dặn đi dặn lại ây-giần: 'đừng cài thư viện lạ', 'nhớ dùng tiếng Việt', 'đừng sửa file cũ'? Hãy chấm dứt cảnh nhắc mồm vĩnh viễn bằng lệnh xờ-lát ru!",
+      "visual_data": {
+        "title": "LỆNH /RULES:\nDẠY LUẬT 1 LẦN, NHỚ MÃI",
+        "highlight_words": [
+          "/RULES",
+          "NHỚ MÃI"
+        ]
+      },
+      "media_src": "images/icon_security.svg",
+      "duration_sec": 7.618
+    },
+    {
+      "scene_id": "why_rules_stick",
+      "section_label": "Nhắc miệng vs Rules",
+      "kicker": "01 / BIẾN LỜI NHẮC THÀNH LUẬT HỆ THỐNG",
+      "template": "comparison_split",
+      "sfx": "whoosh",
+      "media_src": "images/icon_agent.svg",
+      "on_screen_text": "Dặn trong chat dễ quên vs Ghi vào /rules nhớ vĩnh viễn",
+      "voiceover": "Lời dặn trong khung chát sẽ trôi tuột đi mỗi khi bạn gõ xờ-lát cờ-lia. Còn những nguyên tắc ghi bằng lệnh xờ-lát ru được ghim thẳng vào phần chỉ thị nền, ép ây-giần tự đọc thuộc trước khi làm bất kỳ việc gì.",
+      "visual_data": {
+        "left": {
+          "title": "Dặn miệng mỗi phiên",
+          "image": "images/badge_cross.svg",
+          "items": [
+            "Chạy /clear là quên sạch sẽ",
+            "Chat dài là bị trôi lời dặn ở trên",
+            "Đồng đội dùng máy khác không biết luật"
+          ]
+        },
+        "right": {
+          "title": "Ghi vào /rules",
+          "image": "images/badge_check.svg",
+          "items": [
+            "Tự nạp 100% ở mọi phiên mới",
+            "Ghim ở độ ưu tiên cao nhất của Agent",
+            "Cả team dùng chung chuẩn code đồng nhất"
+          ]
+        },
+        "winner": "right"
+      },
+      "order": 2,
+      "duration_sec": 7.608,
+      "duration_in_frames": 238
+    },
+    {
+      "order": 3,
+      "scene_id": "rules_tips",
+      "section_label": "Cách viết Rules chuẩn",
+      "kicker": "01 / 3 NGUYÊN TẮC VIẾT RULES",
+      "template": "bullet_list",
+      "sfx": "pop",
+      "duration_in_frames": 247,
+      "on_screen_text": "Ngắn gọn • Gạch đầu dòng rõ ràng • Cập nhật khi gặp lỗi mới",
+      "voiceover": "Mỗi khi thấy ây-giần mắc một thói quen sai, gõ ngay xờ-lát ru hoặc xờ-lát mêm-mơ-ri để thêm đúng 1 dòng luật ngắn gọn. Nhớ giữ file quy tắc dưới 100 dòng để không làm tốn tô-kần ở mọi lượt chát.",
+      "visual_data": {
+        "title": "3 MẸO VIẾT /RULES HIỆU QUẢ",
+        "items": [
+          "Cực kỳ ngắn gọn: Chỉ ghi quy tắc cốt lõi, tránh viết văn dài dòng",
+          "Cấm rõ ràng: Ghi thẳng những thứ Agent tuyệt đối không được tự ý sửa",
+          "Cập nhật dần: Gặp lỗi lặp lại 2 lần → Ghi ngay 1 dòng vào /rules"
+        ]
+      },
+      "media_src": "images/icon_database.svg",
+      "duration_sec": 7.907
+    },
+    {
+      "scene_id": "rules_good_vs_bad",
+      "section_label": "Cách viết Rule",
+      "kicker": "03 / VIẾT LUẬT CHUNG CHUNG VS VIẾT LUẬT SẮC BÉN",
+      "template": "code_diff",
+      "sfx": "swoosh_fast",
+      "media_src": "images/icon_code.svg",
+      "on_screen_text": "Viết càng cụ thể, AI càng ít lách luật",
+      "voiceover": "Đừng viết kiểu chung chung như 'hãy code thật sạch đẹp' vì ây-ai không biết thế nào là đẹp. Hãy viết luật kiểm tra được cụ thể: dùng trình quản lý gói nào, giữ hàm dưới bao nhiêu dòng, và tuyệt đối cấm đụng thư mục nào.",
+      "visual_data": {
+        "title": "NÂNG CẤP CÁCH VIẾT TRONG /RULES",
+        "before_label": "LUẬT MƠ HỒ (AI HAY PHỚT LỜ)",
+        "before_text": "- Code cho sạch đẹp và cẩn thận.\n- Đừng sửa nhầm chỗ khác.",
+        "after_label": "LUẬT SẮC BÉN (AGENT TUÂN THỦ 100%)",
+        "after_text": "- Luôn dùng uv cho Python; không chạy pip hệ thống.\n- Mọi chỉnh sửa phải qua npx tsc --noEmit trước khi báo xong."
+      },
+      "order": 4,
+      "duration_sec": 8.88,
+      "duration_in_frames": 277
+    },
+    {
+      "scene_id": "rules_evolution_diagram",
+      "section_label": "Vòng tiến hóa",
+      "kicker": "04 / BIẾN MỌI LỖI ĐAU ĐỚN THÀNH TÀI SẢN DỰ ÁN",
+      "template": "diagram_flow",
+      "sfx": "pop",
+      "media_src": "images/icon_workflow.svg",
+      "on_screen_text": "Gặp lỗi 1 lần → Ghi vào /rules → Không bao giờ lặp lại",
+      "voiceover": "Bí quyết của các cao thủ dùng an-ti-gờ-ra-vi-ti là coi file quy tắc như bộ nhớ tiến hóa: mỗi lần ây-giần vấp một lỗi ngớ ngẩn, thêm ngay đúng 1 dòng luật cấm vào đó để từ nay về sau lỗi đó biến mất vĩnh viễn.",
+      "visual_data": {
+        "title": "CHU TRÌNH TIẾN HÓA BỘ LUẬT /RULES",
+        "layout": "vertical_flow",
+        "nodes": [
+          {
+            "tag": "PHÁT HIỆN",
+            "title": "Agent lặp lại thói quen sai",
+            "desc": "Ví dụ: Dùng nhầm công cụ cũ hoặc sửa đè comment tài liệu",
+            "code_pill": "Pain Point Caught!",
+            "image_src": "images/badge_warning.svg"
+          },
+          {
+            "tag": "/RULES",
+            "title": "Thêm ngay 1 gạch đầu dòng ngắn gọn",
+            "desc": "Ghi rõ nguyên tắc mới ngay tại thời điểm vừa phát hiện",
+            "code_pill": "+ Never overwrite unrelated comments",
+            "image_src": "images/icon_code.svg"
+          },
+          {
+            "tag": "VĨNH VIỄN",
+            "title": "Agent càng dùng lâu càng thông minh",
+            "desc": "File luật giữ dưới 100 dòng nhưng khóa chặt 99% lỗi vặt",
+            "code_pill": "Zero Repeated Mistakes ✓",
+            "image_src": "images/badge_trophy.svg"
+          }
+        ]
+      },
+      "order": 5,
+      "duration_sec": 7.795,
+      "duration_in_frames": 244
+    },
+    {
+      "order": 6,
+      "scene_id": "outro",
+      "section_label": "Kết luận",
+      "kicker": "KẾT THÚC TẬP 15",
+      "template": "outro_cta",
+      "sfx": "chime",
+      "duration_in_frames": 336,
+      "on_screen_text": "Hoàn thành trọn bộ 15 lệnh Slash mạnh nhất Antigravity!",
+      "voiceover": "Vậy là bạn đã nắm trọn bộ 15 lệnh gạch chéo mạnh nhất để làm chủ hoàn toàn an-ti-gờ-ra-vi-ti — từ khóa mục tiêu, soi bộ nhớ đến tự rèn trí nhớ dự án. Lưu lại cả xê-ri và pho-lâu niu-rồ xích-nồ để đón chờ những mẹo thực chiến tiếp theo nhé!",
+      "visual_data": {
+        "cta_text": "Trong 15 lệnh Slash vừa rồi, bạn thấy lệnh nào cứu cánh nhất?",
+        "episode_label": "ANTIGRAVITY EP.15 • NEURAL SIGNAL",
+        "cta_subtext": "Comment bên dưới 👇",
+        "show_logo": true
+      },
+      "media_src": "images/badge_trophy.svg",
+      "duration_sec": 10.083
+    }
+  ]
+}

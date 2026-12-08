@@ -1,0 +1,77 @@
+{
+  "id": "ep03",
+  "episodeNumber": 3,
+  "channel": "Neural Signal",
+  "title": "Mua máy tính thời đại AI: Đừng tốn tiền oan vì mác 'AI PC'",
+  "subtitle": "Designed-to-Scale Hardware Buying Guide",
+  "topic": "AI Hardware & Buying Guide",
+  "aspectRatio": "9:16",
+  "template": "ScaleEditorial",
+  "showSubtitles": false,
+  "voiceRate": "+60%",
+  "playbackSpeed": 1.6,
+  "transitionFrames": 10,
+  "socialMetadata": {
+    "hashtags": [
+      "#NeuralSignal",
+      "#AI",
+      "#AIPC",
+      "#MuaMayTinh",
+      "#CongNghe",
+      "#PhanCung"
+    ],
+    "pinnedComment": "Bạn đang định mua máy để dùng AI trên web hay chạy AI local / làm đồ họa nặng? Comment nhu cầu bên dưới để mọi người cùng góp ý cấu hình nhé!"
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "order": 1,
+      "section": "Hook",
+      "visualComponent": "AiPcBadgeAudit",
+      "onScreenText": "ĐỪNG VỘI MUA \"AI PC\"!",
+      "voiceover": "Đừng vội mua một chiếc 'AI PC' đắt tiền nếu bạn chưa biết sự thật này.",
+      "visualDescription": "Card laptop tối giản trên lưới Swiss hairline với nhãn AI PC; đường gạch ngang dứt khoát + badge tactile [AUDIT: HYPE] xuất hiện mượt mà.",
+      "sfxCue": "whoosh"
+    },
+    {
+      "id": "2",
+      "order": 2,
+      "section": "CloudReality",
+      "visualComponent": "CloudVsLocalLoadDiagram",
+      "onScreenText": "AI trên web = Chạy trên Cloud",
+      "voiceover": "Ra cửa hàng bây giờ, máy nào cũng dán mác AI. Nhưng sự thật là: nếu bạn chỉ dùng ChatGPT, Gemini hay Claude trên trình duyệt... toàn bộ việc tính toán đều chạy trên máy chủ đám mây. Máy tính của bạn thực ra chỉ đang mở một trang web mà thôi.",
+      "visualDescription": "Sơ đồ kiến trúc vector 1px nối BROWSER (LOCAL) (CPU: 5%) qua mũi tên luồng dữ liệu hairline lên CLOUD SERVER (100% COMPUTE // LLM INFERENCE).",
+      "sfxCue": "tick"
+    },
+    {
+      "id": "3",
+      "order": 3,
+      "section": "LocalAiPriority",
+      "visualComponent": "HardwarePriorityStack",
+      "onScreenText": "Ưu tiên AI trên máy:\n01. RAM / VRAM\n02. GPU\n03. SSD tốc độ cao",
+      "voiceover": "Bạn chỉ thực sự cần cấu hình mạnh khi muốn chạy AI ngay trên máy — để bảo mật dữ liệu, dùng offline hoặc xử lý đồ họa, video nặng. Lúc này, đừng nhìn tên CPU đầu tiên. Hãy ưu tiên đúng thứ tự: Bộ nhớ RAM hoặc VRAM càng lớn càng tốt, tiếp theo là GPU, và cuối cùng là SSD tốc độ cao để chứa các mô hình nặng hàng chục GB.",
+      "visualDescription": "3 bento-card xếp dọc đánh số monospace 01, 02, 03 trượt lên tuần tự: 01 RAM / VRAM (featured sage), 02 GPU (warm peach), 03 NVMe SSD (soft violet).",
+      "sfxCue": "tick"
+    },
+    {
+      "id": "4",
+      "order": 4,
+      "section": "BuyingFormula",
+      "visualComponent": "TwoTrackDecisionMatrix",
+      "onScreenText": "Web AI: Mỏng nhẹ, Pin trâu\nLocal AI: RAM 32GB+, GPU mạnh",
+      "voiceover": "Nên công thức chọn máy rất đơn giản: Chỉ dùng AI trên web thì cứ chọn máy mỏng nhẹ, pin trâu, màn hình đẹp. Còn muốn chạy AI tại chỗ hay làm việc sáng tạo nặng, hãy dồn tiền vào RAM từ 24 đến 32GB trở lên và chip có GPU mạnh.",
+      "visualDescription": "Ma trận so sánh 2 cột hairline: Trái WEB AI (Mỏng nhẹ · Pin trâu · Màn hình đẹp) vs Phải LOCAL AI / PRO (RAM 24–32GB+ · GPU mạnh · SSD nhanh).",
+      "sfxCue": "tick"
+    },
+    {
+      "id": "5",
+      "order": 5,
+      "section": "Outro_CTA",
+      "visualComponent": "HypeFadeAndLogoOutro",
+      "onScreenText": "Bạn mua máy để làm gì? 👇",
+      "voiceover": "Đừng trả tiền cho những nhãn mác quảng cáo mà bạn không dùng tới. Bạn đang định mua máy để làm công việc gì? Bình luận bên dưới nhé!",
+      "visualDescription": "Nhãn AI PC HYPE thu nhỏ và mờ dần; câu hỏi CTA trung tâm 'Bạn mua máy để làm gì?' hiện sắc nét, chuyển sang logo lockup Neural Signal tối giản ở ~2 giây cuối.",
+      "sfxCue": "chime"
+    }
+  ]
+}

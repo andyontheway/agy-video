@@ -1,0 +1,601 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://neuralsignal.studio/schema/input.v1.json",
+  "title": "NeuralSignal Studio Input",
+  "description": "Schema chuẩn cho file JSON đầu vào của NeuralSignal Studio. Mỗi file mô tả đầy đủ 1 episode video dọc 9:16.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "template_version",
+    "video",
+    "audio",
+    "scenes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "ID duy nhất của episode (vd: ep04, ep05_mac_mini)."
+    },
+    "episode_number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Số tập."
+    },
+    "channel": {
+      "type": "string",
+      "default": "Neural Signal",
+      "description": "Tên kênh."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Tiêu đề episode hiển thị trong metadata."
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "Phụ đề / tagline."
+    },
+    "topic": {
+      "type": "string",
+      "description": "Chủ đề phân loại (vd: AI Hardware, Privacy, Workflow)."
+    },
+    "template_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Phiên bản schema. Hiện tại luôn là '1.0'."
+    },
+
+    "video": {
+      "type": "object",
+      "required": ["width", "height", "fps"],
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "type": "integer",
+          "default": 1080,
+          "description": "Chiều rộng khung hình (px)."
+        },
+        "height": {
+          "type": "integer",
+          "default": 1920,
+          "description": "Chiều cao khung hình (px)."
+        },
+        "fps": {
+          "type": "integer",
+          "default": 30,
+          "description": "Frames per second."
+        },
+        "transition_frames": {
+          "type": "integer",
+          "default": 10,
+          "minimum": 0,
+          "description": "Số frame chồng lấp giữa 2 scene (fade transition)."
+        }
+      }
+    },
+
+    "style": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Hệ thống thiết kế và bảng màu.",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["dark", "light"],
+          "default": "dark",
+          "description": "Chế độ sáng/tối."
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "default": "#070B10",
+          "description": "Màu nền chính."
+        },
+        "surface": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Màu bề mặt card."
+        },
+        "surface_alt": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Màu bề mặt phụ."
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "default": "#00FFC8",
+          "description": "Màu nhấn chính."
+        },
+        "accent_soft": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Màu nhấn phụ / mềm."
+        },
+        "ink": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "default": "#FFFFFF",
+          "description": "Màu chữ chính."
+        },
+        "font_heading": {
+          "type": "string",
+          "default": "Be Vietnam Pro",
+          "description": "Font tiêu đề (sans-serif, hỗ trợ tiếng Việt)."
+        },
+        "font_mono": {
+          "type": "string",
+          "default": "JetBrains Mono",
+          "description": "Font monospace cho nhãn chỉ mục, số liệu."
+        },
+        "bg_preset": {
+          "type": "string",
+          "enum": ["minimal_grid", "aurora_mesh", "cyber_matrix", "satin_waves", "tactile_paper", "bokeh_orbs"],
+          "default": "minimal_grid",
+          "description": "Mẫu nền động của video."
+        },
+        "surface_effect": {
+          "type": "string",
+          "enum": ["none", "glass", "neumorphism", "drop_shadow", "glow", "gradient_overlay", "outer_glow", "inner_shadow", "bevel_emboss", "satin", "texture_overlay"],
+          "default": "none",
+          "description": "Hiệu ứng đồ họa bề mặt thẻ (10 Graphic Effects)."
+        }
+      }
+    },
+
+    "audio": {
+      "type": "object",
+      "required": ["voice_rate"],
+      "additionalProperties": false,
+      "description": "Cấu hình âm thanh toàn cục.",
+      "properties": {
+        "voiceover_src": {
+          "type": "string",
+          "default": "audio/voiceover.mp3",
+          "description": "Đường dẫn file voiceover tổng duy nhất (tương đối từ public/, mặc định audio/voiceover.mp3)."
+        },
+        "voice_id": {
+          "type": "string",
+          "default": "vi-VN-NamMinhNeural",
+          "description": "ID giọng đọc mặc định (Edge ShortName hoặc piper:<model>)."
+        },
+        "voice_tone": {
+          "type": "string",
+          "enum": ["natural", "podcast_warm", "energetic", "crisp"],
+          "default": "natural",
+          "description": "Sắc thái xử lý giọng đọc cục bộ qua ffmpeg."
+        },
+        "voice_rate": {
+          "type": "string",
+          "default": "+60%",
+          "description": "Tốc độ giọng đọc edge-tts (vd: '+60%', '-5%')."
+        },
+        "playback_speed": {
+          "type": "number",
+          "default": 1.6,
+          "minimum": 0.5,
+          "maximum": 3.0,
+          "description": "Tốc độ phát lại video (1.0 = chuẩn, 1.6 = nhanh)."
+        },
+        "total_duration_sec": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Tổng thời lượng thật của voiceover (giây) để đảm bảo video không kết thúc trước khi đọc xong."
+        },
+        "tail_padding_sec": {
+          "type": "number",
+          "default": 1.0,
+          "minimum": 0,
+          "description": "Khoảng đệm (giây) sau khi voiceover kết thúc."
+        },
+        "bgm_src": {
+          "type": "string",
+          "description": "Đường dẫn file nhạc nền (tương đối từ public/)."
+        },
+        "bgm_volume_during_vo": {
+          "type": "number",
+          "default": 0.12,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Volume nhạc nền khi có voiceover."
+        },
+        "bgm_volume_idle": {
+          "type": "number",
+          "default": 0.24,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Volume nhạc nền khi không có voiceover."
+        }
+      }
+    },
+
+    "subtitles": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Cấu hình phụ đề.",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Bật/tắt phụ đề."
+        },
+        "style": {
+          "type": "string",
+          "enum": ["word_highlight", "line", "karaoke"],
+          "default": "word_highlight",
+          "description": "Kiểu hiển thị phụ đề."
+        },
+        "safe_bottom_px": {
+          "type": "integer",
+          "default": 400,
+          "description": "Vùng an toàn phía dưới (px) — tránh che nội dung."
+        }
+      }
+    },
+
+    "vfx": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Cấu hình hiệu ứng VFX overlay.",
+      "properties": {
+        "preset": {
+          "type": "string",
+          "enum": ["none", "sakura", "cyber_rain", "bokeh_glow", "film_grain"],
+          "default": "none",
+          "description": "Kiểu hiệu ứng hạt phủ VFX."
+        },
+        "intensity": {
+          "type": "number",
+          "default": 0.4,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Cường độ hiệu ứng VFX."
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "default": "#FFB7C5",
+          "description": "Màu hạt VFX."
+        },
+        "sakura": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "default": false,
+              "description": "Bật/tắt hiệu ứng Sakura particles."
+            },
+            "intensity": {
+              "type": "number",
+              "default": 0.5,
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Mật độ hạt (0 = không, 1 = dày đặc)."
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "default": "#FFB7C5",
+              "description": "Màu hạt Sakura."
+            }
+          }
+        }
+      }
+    },
+
+    "branding": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Logo và banner kênh.",
+      "properties": {
+        "logo_src": {
+          "type": "string",
+          "description": "Đường dẫn logo (tương đối từ public/ hoặc assets/)."
+        },
+        "banner_src": {
+          "type": "string",
+          "description": "Đường dẫn banner."
+        },
+        "channel_label": {
+          "type": "string",
+          "default": "Neural Signal",
+          "description": "Nhãn kênh hiển thị ở outro."
+        }
+      }
+    },
+
+    "social": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Metadata cho mạng xã hội.",
+      "properties": {
+        "hashtags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Danh sách hashtag."
+        },
+        "pinned_comment": {
+          "type": "string",
+          "description": "Bình luận ghim."
+        },
+        "hook_text": {
+          "type": "string",
+          "description": "Câu hook chính đã chọn."
+        },
+        "alternative_hooks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Các câu hook dự phòng."
+        }
+      }
+    },
+
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "description": "Danh sách các scene theo thứ tự xuất hiện.",
+      "items": {
+        "type": "object",
+        "required": ["scene_id", "template", "voiceover"],
+        "additionalProperties": false,
+        "properties": {
+          "scene_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$",
+            "description": "ID duy nhất của scene (vd: hook, reason_1, outro)."
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Thứ tự scene (auto-infer từ vị trí trong mảng nếu bỏ trống)."
+          },
+          "template": {
+            "type": "string",
+            "enum": [
+              "hook_title",
+              "comparison_split",
+              "bar_chart",
+              "bullet_list",
+              "outro_cta",
+              "prompt_terminal",
+              "step_flow",
+              "stat_highlight",
+              "code_diff",
+              "diagram_flow"
+            ],
+            "description": "Template scene sử dụng."
+          },
+          "section_label": {
+            "type": "string",
+            "description": "Nhãn phần (vd: 'Hook', 'Lý do 1', 'Kết luận')."
+          },
+          "kicker": {
+            "type": "string",
+            "description": "Dòng kicker nhỏ phía trên tiêu đề (vd: '01 / SO SÁNH GIÁ')."
+          },
+          "voiceover": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Lời đọc tiếng Việt cho scene này. Dùng để tạo TTS audio."
+          },
+          "voice_override": {
+            "type": "string",
+            "description": "Ghi đè giọng đọc riêng cho scene này."
+          },
+          "on_screen_text": {
+            "type": "string",
+            "description": "Text lớn hiển thị trên màn hình."
+          },
+          "sfx": {
+            "type": "string",
+            "enum": [
+              "none",
+              "whoosh",
+              "swoosh_fast",
+              "impact",
+              "pop",
+              "chime",
+              "click",
+              "rise",
+              "glitch",
+              "error",
+              "success",
+              "typing",
+              "notification"
+            ],
+            "default": "none",
+            "description": "Hiệu ứng âm thanh chuẩn (tương ứng file .wav trong public/sfx/). Tên lạ sẽ tự fallback về 'whoosh'."
+          },
+
+          "visual_data": {
+            "type": "object",
+            "description": "Dữ liệu riêng cho từng template. Cấu trúc phụ thuộc vào giá trị `template`.",
+            "properties": {
+
+              "title": {
+                "type": "string",
+                "description": "[hook_title] Tiêu đề lớn chính."
+              },
+              "highlight_words": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "[hook_title] Các từ được tô màu accent."
+              },
+
+              "left": {
+                "type": "object",
+                "description": "[comparison_split] Dữ liệu cột trái.",
+                "properties": {
+                  "label": { "type": "string" },
+                  "image_src": {
+                    "type": "string",
+                    "description": "Đường dẫn ảnh hoặc 14 icon SVG chuẩn (vd: images/icon_ai.svg, images/icon_chip.svg, images/icon_code.svg, images/icon_cloud.svg, images/icon_security.svg, images/icon_money.svg, images/icon_workflow.svg, images/icon_mac.svg, images/icon_pc.svg, images/icon_video.svg, images/badge_check.svg, images/badge_cross.svg, images/badge_warning.svg, images/badge_trophy.svg)."
+                  },
+                  "specs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "key": { "type": "string" },
+                        "value": { "type": "string" }
+                      }
+                    }
+                  }
+                }
+              },
+              "right": {
+                "type": "object",
+                "description": "[comparison_split] Dữ liệu cột phải.",
+                "properties": {
+                  "label": { "type": "string" },
+                  "image_src": {
+                    "type": "string",
+                    "description": "Đường dẫn ảnh hoặc 14 icon SVG chuẩn (vd: images/icon_mac.svg, images/icon_pc.svg, images/icon_ai.svg...)."
+                  },
+                  "specs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "key": { "type": "string" },
+                        "value": { "type": "string" }
+                      }
+                    }
+                  }
+                }
+              },
+              "winner": {
+                "type": "string",
+                "enum": ["left", "right", "none"],
+                "description": "[comparison_split] Bên nào chiến thắng (highlight)."
+              },
+
+              "bars": {
+                "type": "array",
+                "description": "[bar_chart] Danh sách cột biểu đồ.",
+                "items": {
+                  "type": "object",
+                  "required": ["label", "value"],
+                  "properties": {
+                    "label": { "type": "string" },
+                    "value": { "type": "number" },
+                    "unit": { "type": "string", "default": "" },
+                    "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+                    "note": { "type": "string" }
+                  }
+                }
+              },
+              "chart_title": {
+                "type": "string",
+                "description": "[bar_chart] Tiêu đề biểu đồ."
+              },
+              "max_value": {
+                "type": "number",
+                "description": "[bar_chart] Giá trị max để scale (auto nếu bỏ trống)."
+              },
+
+              "items": {
+                "type": "array",
+                "description": "[bullet_list] Danh sách bullet points.",
+                "items": {
+                  "type": "object",
+                  "required": ["text"],
+                  "properties": {
+                    "index_label": { "type": "string", "description": "Nhãn số thứ tự (vd: '01', '[A]')." },
+                    "text": { "type": "string" },
+                    "subtext": { "type": "string" },
+                    "icon": { "type": "string", "description": "Emoji hoặc icon key." },
+                    "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+                  }
+                }
+              },
+              "list_title": {
+                "type": "string",
+                "description": "[bullet_list] Tiêu đề danh sách."
+              },
+
+              "cta_text": {
+                "type": "string",
+                "description": "[outro_cta] Câu kêu gọi hành động chính."
+              },
+              "cta_subtext": {
+                "type": "string",
+                "description": "[outro_cta] Dòng phụ bên dưới CTA."
+              },
+              "show_logo": {
+                "type": "boolean",
+                "default": true,
+                "description": "[outro_cta] Hiển thị logo kênh ở cuối."
+              },
+              "episode_label": {
+                "type": "string",
+                "description": "[outro_cta] Nhãn tập (vd: 'EP.04 • NEURAL SIGNAL')."
+              }
+            }
+          },
+
+          "subtitle_timestamps": {
+            "type": "array",
+            "description": "Timestamps phụ đề (do mlx-whisper tạo, hoặc nhập tay). App sẽ tự điền nếu bỏ trống.",
+            "items": {
+              "type": "object",
+              "required": ["word", "start", "end"],
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "Từ hiển thị."
+                },
+                "start": {
+                  "type": "number",
+                  "description": "Thời điểm bắt đầu (giây)."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Thời điểm kết thúc (giây)."
+                }
+              }
+            }
+          },
+
+          "audio_src": {
+            "type": "string",
+            "description": "Đường dẫn file audio VO (auto-fill bởi pipeline)."
+          },
+          "audio_duration_sec": {
+            "type": "number",
+            "description": "Thời lượng audio tính bằng giây (auto-fill bởi pipeline)."
+          },
+          "duration_sec": {
+            "type": "number",
+            "description": "Thời lượng scene tính bằng giây."
+          },
+          "duration_in_frames": {
+            "type": "integer",
+            "description": "Thời lượng scene tính bằng frame (auto-fill bởi pipeline)."
+          },
+          "media_src": {
+            "type": "string",
+            "description": "Ảnh/video minh họa (tùy chọn, đường dẫn tương đối từ assets/)."
+          },
+          "ui_layout": {
+            "type": "object",
+            "description": "Vị trí & tỷ lệ giao diện kéo thả từ Timeline Editor.",
+            "properties": {
+              "content_offset_x": { "type": "number", "default": 0 },
+              "content_offset_y": { "type": "number", "default": 0 },
+              "media_offset_x": { "type": "number", "default": 0 },
+              "media_offset_y": { "type": "number", "default": 0 },
+              "media_scale": { "type": "number", "default": 1 },
+              "text_scale": { "type": "number", "default": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}
